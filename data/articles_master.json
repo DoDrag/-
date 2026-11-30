@@ -1,7 +1,527 @@
 {
-  "updated_at": "2026-11-29T15:41:57.986143+09:00",
+  "updated_at": "2026-11-30T16:23:41.257856+09:00",
   "count": 1500,
   "articles": [
+    {
+      "title": "‘스시자로' 원정길…같은 비만약인데 한국만 6배 비싼 이유 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XR2xfVTNXWk1xdkdXVTV3OFV1LU04UUxycDVYQTQ3OENaVnFKSFhGQXFUdlV6VWFSaVVqMWJKUklJY1cwQUVWbVEzQWF2OXZYWTZaTUtR?oc=5",
+      "source": "데일리팜",
+      "summary": "‘스시자로' 원정길…같은 비만약인데 한국만 6배 비싼 이유 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-30T15:58:58+09:00",
+      "pub_display": "2026-11-30 15:58",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "상용화에 돌입한 비만치료 ‘에페’..국내 시장 반응은? - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50c25MeGpOdFdkZ1JpcEZaRXY1V3lCT01PVXFLNjRzNjBKV2lLOHhvTHJ5WjN6a0taN2dtN2JpZmdfTGU1eGRHQV9NeG9yT3NiWVRIR2l6eEM2ZmJwNzhUOURkQU5fSldaQWhsd1BvUm4?oc=5",
+      "source": "위키리크스한국",
+      "summary": "상용화에 돌입한 비만치료 ‘에페’..국내 시장 반응은? &nbsp;&nbsp; 위키리크스한국",
+      "pub_iso": "2026-11-30T14:41:39+09:00",
+      "pub_display": "2026-11-30 14:41",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "한미약품 비만 신약",
+      "is_new": true
+    },
+    {
+      "title": "연말 시한 한 달 앞둔 일동제약 경구용 GLP-1…‘연내 기술이전’ 약속 현실화할까 - 경인방송 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tNG1BdjhLOU9QYU1BR1NWWjRlSTcwb05mT1l5bUxGZHRTeDYzSVZsN3J4c25LNndpbW13RjI5ZDNJSUQ1aWtyZlRtNVc5U0trT1lGeGY1aFVaVkJvcUd1bXlwbVfSAWhBVV95cUxORWZjczNYMzdFVGo0d2xGNnZiWUdiNTg4NXNGQkJyeDZyUm82c1hkM3N4Y0hocjZzbTFXeWRISkEwMkNzc3o5RmQtam5VV04xc1YxX1JxcC03b1NVRFotOV9GQlcwWlVYaA?oc=5",
+      "source": "경인방송 뉴스",
+      "summary": "연말 시한 한 달 앞둔 일동제약 경구용 GLP-1…‘연내 기술이전’ 약속 현실화할까 &nbsp;&nbsp; 경인방송 뉴스",
+      "pub_iso": "2026-11-30T14:40:33+09:00",
+      "pub_display": "2026-11-30 14:40",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
+    {
+      "title": "대한약사회, 439일간의 한약사 문제 해결 촉구 릴레이 집회 공식 마무리 - 한국의약통신",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SZVFUSjI0b1ZramRrUjVFdVpzZHd0bEVldEUwbER5ZlhXUE01cDFfd2dkWHdDM0hLWklwdE0xTG9fYkZPNnV4QmNhclo2a242eTZweG9TY2hvQkpFbF9EVm9iN3EzWG5kc0hJ?oc=5",
+      "source": "한국의약통신",
+      "summary": "대한약사회, 439일간의 한약사 문제 해결 촉구 릴레이 집회 공식 마무리 &nbsp;&nbsp; 한국의약통신",
+      "pub_iso": "2026-11-30T14:34:00+09:00",
+      "pub_display": "2026-11-30 14:34",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": true
+    },
+    {
+      "title": "신성장 식품 시장 ‘성숙기·인식 확산기’ 양분…20대 고령친화식품 인지도 급상승 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSlVGMld2WW00TVFMS1lWR0hPd0xJcGlOOXBCSURhNkhPWUVleWJWaUI5cndMWmxSWWR3bXFpZWpnMXQ1QW83OHFLQkdVS0lCYmc2SWo2OXM3OTJjeXE3WFpZQXVpOF9FelI3RmZrOA?oc=5",
+      "source": "식품음료신문",
+      "summary": "신성장 식품 시장 ‘성숙기·인식 확산기’ 양분…20대 고령친화식품 인지도 급상승 &nbsp;&nbsp; 식품음료신문",
+      "pub_iso": "2026-11-30T14:29:09+09:00",
+      "pub_display": "2026-11-30 14:29",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
+      "is_new": true
+    },
+    {
+      "title": "[영상] 439일간의 외침, 약사회 릴레이 집회 마무리 - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRWlPZEZ0OG5XVTZQSmFhSWdqZWdUbWxuWXdnNzVRWmZ3R21YLU5LWDdWM2ZTMWlYdlNnN3RyZmZFdWVZYzBRb2RsTWw2bDEtWmxfa1JFYTVqN2NwYldUTlI5bHpValZxM1FEZA?oc=5",
+      "source": "약사공론",
+      "summary": "[영상] 439일간의 외침, 약사회 릴레이 집회 마무리 &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-30T14:19:06+09:00",
+      "pub_display": "2026-11-30 14:19",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": true
+    },
+    {
+      "title": "Keeping pace with the obesity market: what a year of constant change teaches intelligence teams - BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWJJNXpYdnJfbTRhbkZySTh2bUF1M0IwUWt3QnR3VnI2dXNoTDRpejVYZUpMcHFla3dsSFhzejFXa3pINHhaRnBzOS15TnZPNS0zLXJucmxTdl9jYlNJS2ljOU40UU1lUE41aHpkRkdhNFFVYTIzWkhpWTdIdUFMeUV2VGhLaWxSdTlNblk0TzREQlVDQ3J3WUtaRzdHTHdaSlRaaHdTWHAtQkRLVkxObUhUTFo5TjFUTVhB?oc=5",
+      "source": "BioSpace",
+      "summary": "Keeping pace with the obesity market: what a year of constant change teaches intelligence teams &nbsp;&nbsp; BioSpace",
+      "pub_iso": "2026-11-30T14:16:25+09:00",
+      "pub_display": "2026-11-30 14:16",
+      "group_id": "glp1_intl",
+      "group_label": "GLP-1 글로벌 트렌드",
+      "badge": "intl",
+      "keyword": "GLP-1 weight loss 2026",
+      "is_new": true
+    },
+    {
+      "title": "비만치료제! 안전하게 사용하자! - 전체 | 카드/한컷 - 대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUWkp1MDhhUjFGcHVVQnUwQjNMdnM4OW5aNzhxaXRlWnZYVVYxdTB0MTJrNjFHOFVXYW02ZVF4akhGVHJIWTl1SXA5NXl6bWxnVUdHdXNjZEN4d3drLVBiUkZ5RU5kNW41S3F2eFd3?oc=5",
+      "source": "대한민국 정책브리핑",
+      "summary": "비만치료제! 안전하게 사용하자! - 전체 | 카드/한컷 &nbsp;&nbsp; 대한민국 정책브리핑",
+      "pub_iso": "2026-11-30T14:15:00+09:00",
+      "pub_display": "2026-11-30 14:15",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
+    {
+      "title": "439일간 릴레이 집회 마친 약사회…\"한약사 문제 대응 전환\" - 의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cDFQZEx6bmlkVnBXWmhxOFpQY2EtQXVCTHRXNFRScERUOHlBc1BxTDZlUGxPeXlsbXk4a3ZJaDVVSUlTNmhPSktfSVJYaWtzZzdLN09mTkVIYTR1cXRLQlFndkF1QnRyQmc?oc=5",
+      "source": "의학신문",
+      "summary": "439일간 릴레이 집회 마친 약사회…\"한약사 문제 대응 전환\" &nbsp;&nbsp; 의학신문",
+      "pub_iso": "2026-11-30T13:57:55+09:00",
+      "pub_display": "2026-11-30 13:57",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": true
+    },
+    {
+      "title": "[남기두의 눈] 한미약품의 '건강한 감량' 도전…결국 임상으로 증명해야 - 알티케이뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jd2dfUWFaejdiSWtEWjVGSTh6Y0RNMkZodlR3V1AxdXlScDJGNHBCd0wyMGFtTm1TbjNrajd3TDBEZUNSWlY1WTIyYi1TTkNGdjNUbjQ5bHJPempNRExLcmszekZCUnpPcHNSSQ?oc=5",
+      "source": "알티케이뉴스",
+      "summary": "[남기두의 눈] 한미약품의 '건강한 감량' 도전…결국 임상으로 증명해야 &nbsp;&nbsp; 알티케이뉴스",
+      "pub_iso": "2026-11-30T13:51:36+09:00",
+      "pub_display": "2026-11-30 13:51",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
+    {
+      "title": "약국 전문약사, 넉 달째 수련 지연…'본인 약국 실습'도 쟁점 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mVmxDR0NfdnBZZmVNYWpuQjJBVU9MRmt4VjdPb25yR2pLczZhOFhkX01GbW5XaVhJSUdLUkg4R3BZWU43Mi12MzNhb2NIbWNxU0dSNkN3?oc=5",
+      "source": "데일리팜",
+      "summary": "약국 전문약사, 넉 달째 수련 지연…'본인 약국 실습'도 쟁점 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-30T13:50:13+09:00",
+      "pub_display": "2026-11-30 13:50",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "대한약사회",
+      "is_new": true
+    },
+    {
+      "title": "당뇨병 치료제 '마운자로' 구매 위해 일본 방문하는 한국인 증가 - 굿모닝베트남미디어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjbV9qcVN1TllaeFdvWWRNTUVUY052cWtQQnpfWnVDUnh2Xy1WcjVMUG5ROF9LRWZaYXFlcnRuRGVHOHBWVkJBcnRRRlZvZFZ5UGE0b0hORVdtMlNuT3V6bUc3RS1OeldiYkUxWW4tSmc?oc=5",
+      "source": "굿모닝베트남미디어",
+      "summary": "당뇨병 치료제 '마운자로' 구매 위해 일본 방문하는 한국인 증가 &nbsp;&nbsp; 굿모닝베트남미디어",
+      "pub_iso": "2026-11-30T13:43:49+09:00",
+      "pub_display": "2026-11-30 13:43",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "[이슈체크] 마운자로 성지된 '대마도'…몰려든 원정대에 '스시자로 성지' 결국 문 닫나 - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbFJUNV8xdDVwdFliV1VBX3lHdFV6T1RkYWs3dmlqX19hUFhoTnRPUGpscXlRRU9pUi11UGtrczQ1QjhtcVlHRzNOZllnZ0x5UTFB0gFYQVVfeXFMTjFIbzV5d0JMNmNnM2hVQkptZmxtd1dic0k2U1BnNVUxRkZYaWNKMk5JUEpnQmFMYV94ZnhRdC1KWERaQ1pwWEpka01VWG81ZUkwc21oamFlWg?oc=5",
+      "source": "SBS Biz",
+      "summary": "[이슈체크] 마운자로 성지된 '대마도'…몰려든 원정대에 '스시자로 성지' 결국 문 닫나 &nbsp;&nbsp; SBS Biz",
+      "pub_iso": "2026-11-30T13:27:00+09:00",
+      "pub_display": "2026-11-30 13:27",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
+    {
+      "title": "439일간의 외침, 끝이 아닌 새로운 시작…약사회 릴레이 집회 마무리 - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjUzQ3ZE5Fc3Fjcm9TcjZtcmRPczhJdEhnTDJWeDBEUE42NXRjTDhlb3RuWFRjVnRsTkw4Q0loY0VMbnZJSFNUa05CdG91NGQ3a3k3V0ZhN2N6R0VZTnVMbkdWSHRqS2xvSXlNTw?oc=5",
+      "source": "약사공론",
+      "summary": "439일간의 외침, 끝이 아닌 새로운 시작…약사회 릴레이 집회 마무리 &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-30T12:30:25+09:00",
+      "pub_display": "2026-11-30 12:30",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": true
+    },
+    {
+      "title": "칼 뽑는 일본 정부…한국 '마운자로 원정대'에 규제 본격화 - 땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UdGl0eHUxbk43TlVyeHphd1U1V3ZDcnZMWkVhckl3Nk1oSUlVRkVOc2tNVTlHNUp1dnE1c09sR3lTZFc4NUxiQXhvd3Y3bUdkZ2pQTWVXV3FVRGVoVTdQQ08wOVNoQ2dPcHZ6RXI2MVFKdTdpVUNPNEZoWGVhUTTSAXNBVV95cUxQVDltWUdTYWcwWGR2aDlzVXRwaTFOUGdYY2hkMW1zYTJDUzhoS081MzNQaE1RdDFLOXJRR2JoMUctUVYxZmNvMWppTWFMOGhpcG42cW9JejRxQnI0WU5Wcl9NbHdMRWFqSGdLREV6OVBOcFdZ?oc=5",
+      "source": "땅집고",
+      "summary": "칼 뽑는 일본 정부…한국 '마운자로 원정대'에 규제 본격화 &nbsp;&nbsp; 땅집고",
+      "pub_iso": "2026-11-30T11:29:01+09:00",
+      "pub_display": "2026-11-30 11:29",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "\"마운자로, 처방보다 자주 맞았나요?\"…약사 상담 포인트는? - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EVm0tTHNuUHBpWlZJRlVnaVJPaWRGRFdTNGU2Q3ctem8xTVNwMDNRMWFOU1p3RkdaNmlaX3RMalRIVl8ydGluQ0R2RzZseWZ3Q3VSWExn?oc=5",
+      "source": "데일리팜",
+      "summary": "\"마운자로, 처방보다 자주 맞았나요?\"…약사 상담 포인트는? &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-30T10:35:16+09:00",
+      "pub_display": "2026-11-30 10:35",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "“AI 시대, 약사 전문성 어떻게 키울까”…약사 학술제 개막 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tdm12V2NDaGQ5d1Bad1pQdS1uaS12MDNpUUNQTWRLdHYtUXpiRXRMUTBjVm9uM0ZCMHQ3SFNxTnduYTlucm1hMk9ZREg3ejBlVTFXZWN3?oc=5",
+      "source": "데일리팜",
+      "summary": "“AI 시대, 약사 전문성 어떻게 키울까”…약사 학술제 개막 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-30T10:35:11+09:00",
+      "pub_display": "2026-11-30 10:35",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "대한약사회",
+      "is_new": true
+    },
+    {
+      "title": "의료법엔 ‘진료 비율 제한’만 있는데…복지부, 시행규칙에 ‘500건 상한’ 신설 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMS01TXpscXk3RTd3NEJaQ1VmTUhkaDgwQVBDdFRrMF96djR4YUJvWkU3QkRKSU1qWHFGXzhZVmd1TTA2ZlVGQVlOUmNWNGZYZjZrbWtSeHRUUQ?oc=5",
+      "source": "한국경제",
+      "summary": "의료법엔 ‘진료 비율 제한’만 있는데…복지부, 시행규칙에 ‘500건 상한’ 신설 &nbsp;&nbsp; 한국경제",
+      "pub_iso": "2026-11-30T10:05:20+09:00",
+      "pub_display": "2026-11-30 10:05",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "비대면진료 제도화",
+      "is_new": true
+    },
+    {
+      "title": "위고비·마운자로 효과 유전자검사로 분석… 엔젠바이오, 공급 확대 - 현대경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qWEMwMGFtZmgwcTY3cnhUN1F6cjJueGNDR0MxX0dwM3FvaFlCWkJxVDJMbE9GSjdpajJSM0ZwVjhUb2JxQnNqX3JiUFZlMTNjdmxWaHZPRGEyazJBWHRnUWh1SHhyeE5uZS1z?oc=5",
+      "source": "현대경제",
+      "summary": "위고비·마운자로 효과 유전자검사로 분석… 엔젠바이오, 공급 확대 &nbsp;&nbsp; 현대경제",
+      "pub_iso": "2026-11-30T09:53:32+09:00",
+      "pub_display": "2026-11-30 09:53",
+      "group_id": "glp1_side",
+      "group_label": "GLP-1 부작용·임상 리스크",
+      "badge": "dom",
+      "keyword": "위고비 부작용",
+      "is_new": true
+    },
+    {
+      "title": "엔젠바이오, 비만약 유전자검사 공급 확대···위고비 열풍 속 ‘투약 전 검사’ 정조준 - 바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WVG5BWFJPLThNblRoOGR2NjlWelhkcWRtcGIyejc3d3Q4TllkaVdqYmF5b0lKN3dPMGtrTEJNVDRKZ1pNOWYxYXNWVFA4U1hGQWEzNHd5ZXlxc2dob1VwZFRXa0NrcWxDVHoweQ?oc=5",
+      "source": "바이오타임즈",
+      "summary": "엔젠바이오, 비만약 유전자검사 공급 확대···위고비 열풍 속 ‘투약 전 검사’ 정조준 &nbsp;&nbsp; 바이오타임즈",
+      "pub_iso": "2026-11-30T09:50:23+09:00",
+      "pub_display": "2026-11-30 09:50",
+      "group_id": "glp1_side",
+      "group_label": "GLP-1 부작용·임상 리스크",
+      "badge": "dom",
+      "keyword": "위고비 부작용",
+      "is_new": true
+    },
+    {
+      "title": "“약값 아끼고 일본 여행도 하면 좋은 거 아냐?”…마운자로 원정 처방에 비만약 급여화 논의 주목 - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41RVY0NTl5SnpMOXhkVS1xMGZyWnBtbTBBOGJxLWotbFdqTERvWXhSa2pMV2FxbTVtQV9PcTZCR1hLZGc3Zk4yOFFVM2tURi010gFUQVVfeXFMTlVNS0phSUVQQUE3a3JSTTU2MUJCczFKVmZXUk5JVTRLOHFEcFhBU3F0dnF3TGt1R1FJT2hUOEJtdFVpMzN1WEhhMkFSRDl4anl2RjVs?oc=5",
+      "source": "세계일보",
+      "summary": "“약값 아끼고 일본 여행도 하면 좋은 거 아냐?”…마운자로 원정 처방에 비만약 급여화 논의 주목 &nbsp;&nbsp; 세계일보",
+      "pub_iso": "2026-11-30T09:21:26+09:00",
+      "pub_display": "2026-11-30 09:21",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "이소영 중기부 장관, 비대면진료 '규제 중재' 나서…\"제도화가 신산업 발목 잡아선 안 돼\" - 남북경협뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54ellEZDc4MlZmWUt0OXpSWDJHOTFLUTBzMTFBNTBvWVgtZElIQVBXakhsdnNBWU1iOHJ2bnl0M0psTXdyV01DUmhJNWxBdG9pSVJkY3JDMzU4N2x0ajdTNXQxUzFidw?oc=5",
+      "source": "남북경협뉴스",
+      "summary": "이소영 중기부 장관, 비대면진료 '규제 중재' 나서…\"제도화가 신산업 발목 잡아선 안 돼\" &nbsp;&nbsp; 남북경협뉴스",
+      "pub_iso": "2026-11-30T09:12:06+09:00",
+      "pub_display": "2026-11-30 09:12",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "비대면진료 제도화",
+      "is_new": true
+    },
+    {
+      "title": "Clinical Nutrition Market Outlook Report Including Segment Evaluation and Strategic Industry Insights - EIN News",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWwyZ01RUkJqS1dPbkpnR2syaXFiTXg0cEw3MUQ0a29UbktDM3MzTG80YVNjWlNkQV9rUjlLZzh1Z00tSENZekV2N1Q5VTJ6Zm1MQ0d3U1N6LXpwbnF3c1QycFoyVWhLMkJuYmo3TngtT1JnRXVPN2dNYUpDWW80OTdBTktiUXFwbkR2WDUwUWNWM25GamE0ZUdkRFk0TGZZOWJXNnl0b3hLUFpkNGFZM3otZWJvVnNFaUVSSndiQVNocmxhcTBXS2JEd0ZBZndVR0tvY2QwV1Y3Vk0?oc=5",
+      "source": "EIN News",
+      "summary": "Clinical Nutrition Market Outlook Report Including Segment Evaluation and Strategic Industry Insights &nbsp;&nbsp; EIN News",
+      "pub_iso": "2026-11-30T09:00:00+09:00",
+      "pub_display": "2026-11-30 09:00",
+      "group_id": "medfood_intl",
+      "group_label": "메디컬푸드 글로벌",
+      "badge": "intl",
+      "keyword": "therapeutic nutrition market",
+      "is_new": true
+    },
+    {
+      "title": "Vision loss lawsuits target weight-loss drugs - KCRG",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHBSeHVzbzluTHhISHNzTk9JLVdaYVhsTFBlS2doNmtaQzZranJWMGhxUFFlMEJTQWVONWlzbnNmTmN3MncxbTFmcldZQi1fVWFHZ19QTEpiMmpROEZtM3dQazcyM3BRc2VJeFZjWFl5c1FuSGk3MmJJQWN1V3k1MHFycWVGTExzdUQxRg?oc=5",
+      "source": "KCRG",
+      "summary": "Vision loss lawsuits target weight-loss drugs &nbsp;&nbsp; KCRG",
+      "pub_iso": "2026-11-30T08:38:00+09:00",
+      "pub_display": "2026-11-30 08:38",
+      "group_id": "glp1_intl",
+      "group_label": "GLP-1 글로벌 트렌드",
+      "badge": "intl",
+      "keyword": "GLP-1 weight loss 2026",
+      "is_new": true
+    },
+    {
+      "title": "한미약품, 비만치료제 '에페' 내년 1월 약국 공급 확대 추진 - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzWHN6b25EQTRGdEtvNWxyS3hIMFBXc2RRZjd4SWlWZndZczcxNEJ1c21GRUlWeWdtcUhTYWNlTzFYeFBCY05rVXlzWlp2dFk4d0tSMnVnQzJicmV3bS1nYjc3alRPc2luUk1JMFd5QW5UaGFt?oc=5",
+      "source": "파이낸셜포스트",
+      "summary": "한미약품, 비만치료제 '에페' 내년 1월 약국 공급 확대 추진 &nbsp;&nbsp; 파이낸셜포스트",
+      "pub_iso": "2026-11-30T08:36:13+09:00",
+      "pub_display": "2026-11-30 08:36",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "한미약품 비만 신약",
+      "is_new": true
+    },
+    {
+      "title": "日 원정 관광 '스시자로' 확산…복지부, 비만치료제 건보 급여 검토 - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnRWpYRk1sbWRkZEhzeWtENmhJMlBQQjFoNnN6b2o4WFZnUjBLbE9nVjV5bHUxb1NIelNuR19FQjZwTm16MERIYjJRa1ZLRjVLcGxFQlV5MkN3TlItRDdEUEFLZzQyY2RWRkd4RHRBdXVLeExm?oc=5",
+      "source": "파이낸셜포스트",
+      "summary": "日 원정 관광 '스시자로' 확산…복지부, 비만치료제 건보 급여 검토 &nbsp;&nbsp; 파이낸셜포스트",
+      "pub_iso": "2026-11-30T08:35:55+09:00",
+      "pub_display": "2026-11-30 08:35",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
+      "is_new": true
+    },
+    {
+      "title": "`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 - 뉴스맥",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpdkNvbGd5eDUyU3d1djdEWmVxQms4VmM0UGdsMTlIRkZJMGFHTnc2NFVseG5OZjR1OE56bUtINmJod1ha?oc=5",
+      "source": "뉴스맥",
+      "summary": "`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 &nbsp;&nbsp; 뉴스맥",
+      "pub_iso": "2026-11-30T06:32:00+09:00",
+      "pub_display": "2026-11-30 06:32",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "비대면진료 제도화",
+      "is_new": true
+    },
+    {
+      "title": "일본 원정 '스시자로' 열풍…비만약 건보 급여화 논의 주목 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wT2FmV1ZUZi1MdG1xVjlvOG0tdmNxdWZjX3NIVVVYU1JzM1FfV0U3N1NtRVVIdk1MX2N3SE4zNkgzNG9ZOWJfQjdXS2RYOHRWWEFQQXZDQWh0M2_SAWBBVV95cUxQYmpsX01DV0Uxb0lUdXlNS3RtNE9scTdvMHRmXzMxU3oyNkFGUTMzeVozd1NhUXNuYjdEdzNnaWtqSEwzRTYyUVlXZTE3UG5yUVA1aWtoVWVRVlJVZG55U3g?oc=5",
+      "source": "연합뉴스",
+      "summary": "일본 원정 '스시자로' 열풍…비만약 건보 급여화 논의 주목 &nbsp;&nbsp; 연합뉴스",
+      "pub_iso": "2026-11-30T06:11:01+09:00",
+      "pub_display": "2026-11-30 06:11",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "쓸 수 있는 패가 늘어나는 의미 - 메디칼업저버",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00UXRaQlprblZhMU9SWnRsSnhiUWU2N1FkMk1MZnZJZjZMSkJDNHRsdEctUlVDNndlNmpMVFd4MGJVWmdjVUd0RnBwTlRGb25XTGtwZER1WHZxQjRvMWVOODFXNXZoYm1TSHNR?oc=5",
+      "source": "메디칼업저버",
+      "summary": "쓸 수 있는 패가 늘어나는 의미 &nbsp;&nbsp; 메디칼업저버",
+      "pub_iso": "2026-11-30T06:00:48+09:00",
+      "pub_display": "2026-11-30 06:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "한미약품 비만 신약",
+      "is_new": true
+    },
+    {
+      "title": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\" - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adVlqaFdiaE16TmtpTXI4NXhta19WOExRdkRTempYQlMwdEZMOWhLcnBnVHlqUjU0WGU2MEloRzR6NGNKYVhMSld5czRyMFk5U0h6VkxRenVyU2hLbXpvWGVkMDExSXNEQVIxSQ?oc=5",
+      "source": "약사공론",
+      "summary": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\" &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-30T05:50:00+09:00",
+      "pub_display": "2026-11-30 05:50",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "[영상] AX 시대, 의료의 미래와 기회를 조망하다 - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJROG01RzNLR2l3bGYyWWh5WlZOalZ2Q2l5VzViSGpHX0RNa2dmQkVKRjU2bE56WUxIMEhTRVlqRU44bnBnbWNjVDR6bEdJejVMUmFLa1ZtalcyYlZCRDU5cmtfWnRzSjRvTA?oc=5",
+      "source": "약사공론",
+      "summary": "[영상] AX 시대, 의료의 미래와 기회를 조망하다 &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-30T05:50:00+09:00",
+      "pub_display": "2026-11-30 05:50",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "대한약사회",
+      "is_new": true
+    },
+    {
+      "title": "Milk Protein Hydrolysate Market Forecast to 2035 on Clinical Nutrition Demand - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVhobURkQ05GRU5TNzZIcmdlTHNjbHlvYkdsc21uUFZDSE1EWkY4NG9iSE1mZlhpbVhyOEdFdnlZbVYxQzdmYmIyaG82Mm81T0tOMW9pRkw4ZGN0UzI3d0N5UmR2c1hiV19ibXRZY1NsaGhGNnJBOEhQWUhwTFNOOFlrMlZaNFJQNHk5YkFQd0ktSkRGTC0tQXl3c2Y5LVhBSnctc2xzWjdpNjZTQ1E?oc=5",
+      "source": "IndexBox",
+      "summary": "Milk Protein Hydrolysate Market Forecast to 2035 on Clinical Nutrition Demand - News and Statistics &nbsp;&nbsp; IndexBox",
+      "pub_iso": "2026-11-30T05:36:07+09:00",
+      "pub_display": "2026-11-30 05:36",
+      "group_id": "medfood_intl",
+      "group_label": "메디컬푸드 글로벌",
+      "badge": "intl",
+      "keyword": "therapeutic nutrition market",
+      "is_new": true
+    },
+    {
+      "title": "특수의료용도식품 제조 전 신고…기존 업체엔 6개월 경과조치 - 메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wTm9udzhLaVlfaUNEM09JUkJrRVRST2ROckU4UVc3dUNEQjhIdUgzd1VLOURfSHZUYzhGVTFUdFdRSFpUNWtJVVZJamlOVVpTbm9CTjNvaDBsQXpvX0NVTl9lUGI?oc=5",
+      "source": "메디포뉴스",
+      "summary": "특수의료용도식품 제조 전 신고…기존 업체엔 6개월 경과조치 &nbsp;&nbsp; 메디포뉴스",
+      "pub_iso": "2026-11-30T01:03:56+09:00",
+      "pub_display": "2026-11-30 01:03",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
+      "is_new": true
+    },
+    {
+      "title": "3 surprising benefits of GLP-1 drugs — that are just for men - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEtURU5wN01teDZSM01JeG1nWm15Mnp6UHlyMFdDZklIV1QwRERjWjZ3MC13Zkl5SENqNDNEOFRqbGp3cVlZS1VSU1hpMXdBVXpKLUd1bUJ3ZzI4Yjh4T180enlKMlQ0ZmtVTEhOWXhxVWJZRDhuRU9uUVpOUDlmMGZ0V19YeFJ6TUF3Vy0xVEVjd0JIbkZpVFdtYWQ?oc=5",
+      "source": "New York Post",
+      "summary": "3 surprising benefits of GLP-1 drugs — that are just for men &nbsp;&nbsp; New York Post",
+      "pub_iso": "2026-11-30T00:43:00+09:00",
+      "pub_display": "2026-11-30 00:43",
+      "group_id": "glp1_intl",
+      "group_label": "GLP-1 글로벌 트렌드",
+      "badge": "intl",
+      "keyword": "GLP-1 weight loss 2026",
+      "is_new": true
+    },
+    {
+      "title": "식약처·해썹인증원, 면류·레토르트식품 등 HACCP 관리 지침 제공 - 한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEMkhKMFY0eWwwdGJIaVlkdEtQOHREYVM5WUV6XzhSVHM2RmgwMXdTbWhXY1BUc0VWTU5OVmhMOHhINDJKQTB4aVpPQW1HOFdFTmpsR29lY1JhM0RyckVjcThMekV2NV9WR3kxUV9B?oc=5",
+      "source": "한국영농신문",
+      "summary": "식약처·해썹인증원, 면류·레토르트식품 등 HACCP 관리 지침 제공 &nbsp;&nbsp; 한국영농신문",
+      "pub_iso": "2026-11-29T21:59:14+09:00",
+      "pub_display": "2026-11-29 21:59",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
+      "is_new": true
+    },
+    {
+      "title": "‘스시자로’ 원정대 탓…일본 당뇨병 환자는 “제때 처방 못 받아” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PVXR3Nks1WVNFVFVWNDdWWm5DbWJBQkZJblg1dTJueDU0OG92U21CNUxwSENnUzVlZkw3QjZTajN5bHhqTzNfaHhqVmp1OWJFOW4xdGE1ZWhSZ9IBX0FVX3lxTE9KOGltUHN0MVRrSkdhYndDUVNoYU05N3A2NXRWSkljZG5uYU52dHJtVTZNWE02eEhVUm85Y2tZSWZrckdMNlhNQzBsbXJaWXdITGg4NjY3VUZKckw5T25j?oc=5",
+      "source": "경향신문",
+      "summary": "‘스시자로’ 원정대 탓…일본 당뇨병 환자는 “제때 처방 못 받아” &nbsp;&nbsp; 경향신문",
+      "pub_iso": "2026-11-29T20:43:00+09:00",
+      "pub_display": "2026-11-29 20:43",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": true
+    },
+    {
+      "title": "대한약사회, AI 역량강화 교육…\"약사 대체 아닌 전문성 넓히는 도구\" - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemFmNzJOWTBEeFZ4RVdtUC1SblJ6XzFDbURqcW9XNV9hc0t6V1oyaGtEZU5XNmRMVVBBa1hPR3p2d2dUNGMwMXV0ejFNSVc0Yl8wb1NDbENJT0ZMMEh2bWNsMW9Ka0p6TVN3NC1BbnBJVlpRRTBZcldkeGtLTFhIbjB5ZEYwVVBfa0lhRWxQRlNKNGtDNDFZZmtsd2JJdw?oc=5",
+      "source": "약업신문",
+      "summary": "대한약사회, AI 역량강화 교육…\"약사 대체 아닌 전문성 넓히는 도구\" &nbsp;&nbsp; 약업신문",
+      "pub_iso": "2026-11-29T18:45:22+09:00",
+      "pub_display": "2026-11-29 18:45",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "대한약사회",
+      "is_new": true
+    },
+    {
+      "title": "How GLP-1s Are Changing the Way We Eat, Work and Spend - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmpTeS1uLXd2elZaeHJGTFpCODRSRHMxUUlJRVp4d0F0SjFGcnlISVFSWFVNOXpfWkJDMW5UUV9nUDllTmxBTHA5TFJzSjFvVkt1UnRjV3E0RDYzVlExU3p5aW1tODBwdVc5VFhoaEl6T2cwNF92VHRYdDdHZ1FucnFqaG01YTVnTTh0ekQzaEZaaWpxRHBZYzdfUmhTMVFJdHc1RFQ3SGY2UEx0cG9GcFJYYWdIVjRDWXF0WkRyc0tkUQ?oc=5",
+      "source": "Bloomberg",
+      "summary": "How GLP-1s Are Changing the Way We Eat, Work and Spend &nbsp;&nbsp; Bloomberg",
+      "pub_iso": "2026-11-29T18:00:01+09:00",
+      "pub_display": "2026-11-29 18:00",
+      "group_id": "glp1_intl",
+      "group_label": "GLP-1 글로벌 트렌드",
+      "badge": "intl",
+      "keyword": "GLP-1 weight loss 2026",
+      "is_new": true
+    },
+    {
+      "title": "첫 국산 GLP-1 비만약 '에페' 출시 한 달‥초도 물량 완판 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oNml4cW5DQ3N0SW5ISUYyN3lwMU10V3RJWld6RVRIdWlfdnBUd0JiU1pJc3NKXzV4ZXJyOWM0Z19Idk5EeVhyb1pkS1d0S0NMbkZuUWVIdG1BQ083a3o1OGNTZFNfWlRUOC1BeWQ0NV9RaG1xcDd30gF3QVVfeXFMT3d6ZTlVMVZ2eUxNaDhxQktiZmJHYlowQV95QzFTYzdrTkZGdlhYYVdZUlBRVVJUQk9mSkxWaGs2V1kwLU5kcVpUSTBpUjJ3alFxX3lkOVhScndGRHlrd0FyNmRPYnJFRUUxV3RsUWJUZnRid2ZISUE?oc=5",
+      "source": "MBC 뉴스",
+      "summary": "첫 국산 GLP-1 비만약 '에페' 출시 한 달‥초도 물량 완판 &nbsp;&nbsp; MBC 뉴스",
+      "pub_iso": "2026-11-29T17:05:28+09:00",
+      "pub_display": "2026-11-29 17:05",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
+    {
+      "title": "GLP-1 시대 약사의 역할…\"체중감량 그 이상\" - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xR2wwYjEwSnMtX1VpS0hNVVVXVGs4RjhKcHk1NU1ZZVcwb2hJb2llVXZNNlBiV01RN0F2OHFUclMwTldNaGw4YjI4a1lvbzAwSWRub3dQbVY0TFBPTy1rSkV5aHRodVMzb3BCRQ?oc=5",
+      "source": "약사공론",
+      "summary": "GLP-1 시대 약사의 역할…\"체중감량 그 이상\" &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-29T17:03:58+09:00",
+      "pub_display": "2026-11-29 17:03",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "GLP-1 비만치료제",
+      "is_new": true
+    },
     {
       "title": "국산 비만약 에페 출시 한 달…초도물량 다팔렸다 - 부산일보",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LckFsRVpaWUY1Z1hQQmdWSVc3UUh0N3BhV1A0SE40ODduUEJUaFRuTmJWR2NzRHNLRXdMUDdRcEpmWWEyaGdZZ2VaeXpiNEpBWkVMczdpUDNkS1c5RVNaNkx4UG9GNkI5Wmk3QVJNTFgwT08w?oc=5",
@@ -26,19 +546,6 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "대한약사회",
-      "is_new": true
-    },
-    {
-      "title": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0wM1I1SHNCcENKbjV0WXlJTUNOUG5uV05IYndDdw?oc=5",
-      "source": "한겨레",
-      "summary": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 &nbsp;&nbsp; 한겨레",
-      "pub_iso": "2026-11-29T14:31:29+09:00",
-      "pub_display": "2026-11-29 14:31",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
       "is_new": true
     },
     {
@@ -169,7 +676,7 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "대한약사회",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "대마도 택배점 앞 한국인 장사진⋯마운자로 수령 결국 중단 - 국민일보",
@@ -221,7 +728,7 @@
       "group_label": "GLP-1 글로벌 트렌드",
       "badge": "intl",
       "keyword": "GLP-1 weight loss 2026",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Quinoa Protein Hydrolysate Market To 2035: Clinical Nutrition Demand Drives Growth - News and Statistics - IndexBox",
@@ -247,7 +754,7 @@
       "group_label": "GLP-1 글로벌 트렌드",
       "badge": "intl",
       "keyword": "Mounjaro Zepbound market",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "식약처, 특수의료용도식품 관리 강화 - 농어업경제귀농신문",
@@ -260,7 +767,33 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "특수의료용도식품",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0wM1I1SHNCcENKbjV0WXlJTUNOUG5uV05IYndDdw?oc=5",
+      "source": "한겨레",
+      "summary": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 &nbsp;&nbsp; 한겨레",
+      "pub_iso": "2026-11-28T21:54:00+09:00",
+      "pub_display": "2026-11-28 21:54",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "마운자로 처방",
+      "is_new": false
+    },
+    {
+      "title": "위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBweTFLVkJra2YtR05JM0xwY3c3SUwwbVBBRm9vLWhTQWdzQ2RNOXRsMk5CaTRjWURjN1RhZ1otZG5tcGo2MmwzaUZQYWxlT3pTaDZKV1p2Uk5ZQnVhOVh6RmhkUQ?oc=5",
+      "source": "쿠키뉴스",
+      "summary": "위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 &nbsp;&nbsp; 쿠키뉴스",
+      "pub_iso": "2026-11-28T20:58:54+09:00",
+      "pub_display": "2026-11-28 20:58",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "오남용 우려 의약품 비만치료제",
+      "is_new": false
     },
     {
       "title": "日 '스시자로' 이어 中 '마라자로' 열풍…주의사항은? - 연합뉴스",
@@ -442,7 +975,7 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "대한약사회",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "위고비 6개월에 체중 9.6% 감소…투약 지속은 평균 5개월 - OBC 뉴스",
@@ -494,7 +1027,7 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "비대면진료 제도화",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "내년 본수가 ‘비대면진료’…30% 가산 폐지 - 데일리메디",
@@ -534,6 +1067,19 @@
       "badge": "dom",
       "keyword": "케어푸드",
       "is_new": false
+    },
+    {
+      "title": "초고령사회가 바꾼 급식시장⋯ 실버•헬스케어로 판 넓힌다 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCM19YeWVsak9jQTdoVVZ0eDdCRkdIR1pPNnVjX0NrQTFfTUJTVDRpa3lCUHd1NENUVU41aEVneUVGTHdjOEhLN0lzU0xMR2tIV1U4bGxwNXNvUQ?oc=5",
+      "source": "브릿지경제",
+      "summary": "초고령사회가 바꾼 급식시장⋯ 실버•헬스케어로 판 넓힌다 &nbsp;&nbsp; 브릿지경제",
+      "pub_iso": "2026-11-27T17:00:00+09:00",
+      "pub_display": "2026-11-27 17:00",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "케어푸드",
+      "is_new": true
     },
     {
       "title": "비대면 진료 30% 가산 사라진다…내년 1월부터 본수가 적용 - 청년의사",
@@ -624,6 +1170,19 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "비대면진료 제도화",
+      "is_new": true
+    },
+    {
+      "title": "약사회 권영희 회장, 강청희 건보공단 신임 이사장 면담… 6대 약계 현안 건의 - 보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRYUJkNU5zOVdGM09aMDAtRC0tV1dYdU1yVUZib1ZNLVhfbEQ4cUZnSUhPQWFSRmRpLXhVazRwam1MNWthejdpblo1NTFjQ0tDREZOcTR4cmRDRVBFQXF0S3NyLVM?oc=5",
+      "source": "보건신문",
+      "summary": "약사회 권영희 회장, 강청희 건보공단 신임 이사장 면담… 6대 약계 현안 건의 &nbsp;&nbsp; 보건신문",
+      "pub_iso": "2026-11-27T16:31:55+09:00",
+      "pub_display": "2026-11-27 16:31",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "공적 전자처방전",
       "is_new": true
     },
     {
@@ -832,7 +1391,7 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "특수의료용도식품",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "한미사이언스 ‘케어미’, 액티브 시니어 공략…케어푸드 시장 고객 접점 확대 - Korea IT Times",
@@ -858,7 +1417,7 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "케어푸드",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "\"당장 약 어디서 받나\"...'대마도 마운자로 원정' 서비스 중단 [자막뉴스] - YTN",
@@ -911,6 +1470,19 @@
       "badge": "dom",
       "keyword": "특수의료용도식품",
       "is_new": false
+    },
+    {
+      "title": "식약처, 특수의료용도식품 관리 강화…스마트 해썹 도입 시 행정처분 2분의 1 감면 - 충청뉴스큐",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aUVJXYy1Kay1yNlE0dXdfNUNNYXd3QWZJQlBidDJqSnRQODVMV29OTGFycnVYbW1wcGE0T0hQU2owVFJ0UFNfS1dNMmZ4NWk3bHJZeExlaDVjUW1oUlE?oc=5",
+      "source": "충청뉴스큐",
+      "summary": "식약처, 특수의료용도식품 관리 강화…스마트 해썹 도입 시 행정처분 2분의 1 감면 &nbsp;&nbsp; 충청뉴스큐",
+      "pub_iso": "2026-11-27T11:05:12+09:00",
+      "pub_display": "2026-11-27 11:05",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
+      "is_new": true
     },
     {
       "title": "식품위생 관리체계 정비로 안전은 강화하고 영업자 부담은 낮춘다 - 메가충청뉴스",
@@ -1212,6 +1784,19 @@
       "is_new": false
     },
     {
+      "title": "국산 비만약 더 나온다...동아에스티 파이프라인 확대 속도 - 메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0Q0k0azA5cFNycTQ1MkN2ejFOdnliOWN2SnU2Vl9uQ3JXYmVsN2FfSTN3MDI5N2FIZWNicDd3Qk5JeFY4eUtPYjhfcG9tVXE5N1hINXMzWnNXWlQzTE5hMkVLQU9vOHNIUUNkT1ctaWo?oc=5",
+      "source": "메디칼타임즈",
+      "summary": "국산 비만약 더 나온다...동아에스티 파이프라인 확대 속도 &nbsp;&nbsp; 메디칼타임즈",
+      "pub_iso": "2026-11-27T05:30:00+09:00",
+      "pub_display": "2026-11-27 05:30",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "동아ST DA-1726",
+      "is_new": true
+    },
+    {
       "title": "한미약품, 美 학회서 '에페' 등 비만신약 3종 최신 연구 공개 - 비즈월드",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMHpqZ1Q0TnBBWnR4TWJGcVRKMW9pZmtqNzNPR0hHbl9VTWthVEU0YTZzMnJvU0llaFNtWTlSYWQ5aW1yWHJpX1Vvdjd2NFEtUjlMTUU0ekphaWFVNk42d0pNMC15VThHT3p3?oc=5",
       "source": "비즈월드",
@@ -1469,7 +2054,7 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "한미약품 비만 신약",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "[바이오스냅] 한미약품, 미국비만학회서 신약 연구결과 발표 - 연합뉴스",
@@ -1478,6 +2063,19 @@
       "summary": "[바이오스냅] 한미약품, 미국비만학회서 신약 연구결과 발표 &nbsp;&nbsp; 연합뉴스",
       "pub_iso": "2026-11-26T16:44:37+09:00",
       "pub_display": "2026-11-26 16:44",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "한미약품 비만 신약",
+      "is_new": true
+    },
+    {
+      "title": "한미약품, 비만신약 3종 연구 성과 공개…개발 속도 - 메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5Z2JreDYySWIxZnRXMDhBYUc0dGtoX3pVYkVqNnhjWkoxT2dnb3IwVV9SaEFtdjFEYm1QSzVfTGtNaVZGM3JBQndfSVN3dmNRaWZnQWpzTnlLRlVoYVNGOUhaV19uWjJzMTMtcFBGV1JJMGs?oc=5",
+      "source": "메디칼타임즈",
+      "summary": "한미약품, 비만신약 3종 연구 성과 공개…개발 속도 &nbsp;&nbsp; 메디칼타임즈",
+      "pub_iso": "2026-11-26T16:26:35+09:00",
+      "pub_display": "2026-11-26 16:26",
       "group_id": "glp1_dom",
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
@@ -1755,6 +2353,19 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "위고비 처방",
+      "is_new": false
+    },
+    {
+      "title": "약사·한약사 업무구분 약사법 개정안 상임위 논의 '늦춰졌다' - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNjhONW85dFp0UDRxc0xEZjd3VXpHU3k2dkdQcWZ6Vm1SQUR1cXY2MDU0Y29sVGNvckF1NVl4VkZDel9wSENRQXhGYkw1OVRYRFU2Wk14RGF6X0FvVlJQSml0T1plRVpRM0Yxag?oc=5",
+      "source": "약사공론",
+      "summary": "약사·한약사 업무구분 약사법 개정안 상임위 논의 '늦춰졌다' &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-26T12:00:00+09:00",
+      "pub_display": "2026-11-26 12:00",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "약사법 개정",
       "is_new": true
     },
     {
@@ -2431,7 +3042,7 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "약사법 개정",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "“8만원 청구할 수도”…마운자로 상자 무단 폐기 한국인들에 일본 병원 경고 - 아시아투데이",
@@ -2458,19 +3069,6 @@
       "badge": "policy",
       "keyword": "한약사 일반의약품",
       "is_new": true
-    },
-    {
-      "title": "'허가 전 생산약 판매' 법안 발의…약사법 개정 속도 내나 - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15SGRUQWVGRzQxVy04MkZyRXRyVjBMbXh1aC1yMEljdV9ma3U3dnhBZXYtMVlHdGVJdlptV01BSGdTLWNDdk1zRzJhYUlqRUdWSnRhNDlB?oc=5",
-      "source": "데일리팜",
-      "summary": "'허가 전 생산약 판매' 법안 발의…약사법 개정 속도 내나 &nbsp;&nbsp; 데일리팜",
-      "pub_iso": "2026-11-25T10:20:14+09:00",
-      "pub_display": "2026-11-25 10:20",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "약사법 개정",
-      "is_new": false
     },
     {
       "title": "'약사·한약사 교차고용 금지법', 국회 법안소위 통과…직역 갈등 지속 - 뉴스웍스",
@@ -2768,7 +3366,7 @@
       "group_id": "pharm_dispute",
       "group_label": "약사 vs 한약사 분쟁",
       "badge": "policy",
-      "keyword": "한약사 일반의약품",
+      "keyword": "한약사 약국 개설",
       "is_new": false
     },
     {
@@ -3381,6 +3979,19 @@
       "badge": "policy",
       "keyword": "대한약사회",
       "is_new": true
+    },
+    {
+      "title": "'허가 전 생산약 판매' 법안 발의…약사법 개정 속도 내나 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15SGRUQWVGRzQxVy04MkZyRXRyVjBMbXh1aC1yMEljdV9ma3U3dnhBZXYtMVlHdGVJdlptV01BSGdTLWNDdk1zRzJhYUlqRUdWSnRhNDlB?oc=5",
+      "source": "데일리팜",
+      "summary": "'허가 전 생산약 판매' 법안 발의…약사법 개정 속도 내나 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-24T11:59:54+09:00",
+      "pub_display": "2026-11-24 11:59",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "약사법 개정",
+      "is_new": false
     },
     {
       "title": "해외 처방 마운자로, 보험 고지·검증 ‘깜깜이’ - 헤럴드경제",
@@ -4748,19 +5359,6 @@
       "is_new": false
     },
     {
-      "title": "위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 - 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBweTFLVkJra2YtR05JM0xwY3c3SUwwbVBBRm9vLWhTQWdzQ2RNOXRsMk5CaTRjWURjN1RhZ1otZG5tcGo2MmwzaUZQYWxlT3pTaDZKV1p2Uk5ZQnVhOVh6RmhkUQ?oc=5",
-      "source": "쿠키뉴스",
-      "summary": "위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 &nbsp;&nbsp; 쿠키뉴스",
-      "pub_iso": "2026-11-21T19:42:32+09:00",
-      "pub_display": "2026-11-21 19:42",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
-      "is_new": false
-    },
-    {
       "title": "한미약품 ‘에페’ 출격 임박…가격 넘어 경쟁력 입증할까 - 쿠키뉴스",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtTmFIdEpKVHBCU0d3Nk5VRi1Bdk5ad2xnN1pBcC1ZLUJBVWo2SGQ0WGNsYVczQjVpYy1VOHRGa1pVckgxd1FMbkJXNDh1bkhUWVhJMjlkd0oyazFIVzRrT0VqUQ?oc=5",
       "source": "쿠키뉴스",
@@ -4901,7 +5499,7 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "약사법 개정",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "On a GLP-1 This Holiday? How to Enjoy the Big Feast Without Side Effects - U.S. News & World Report",
@@ -6724,19 +7322,6 @@
       "is_new": false
     },
     {
-      "title": "[릴레이집회-426일차] \"단순 판매 보다 전문적 약료서비스 중요\" - 약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adFNHdk12VU8zN2toZEFoNzVuRDFsaTVfRWEyM2dfRldWQndKdjdwdGpKcHRwSHFVczFNYzA4RTAtNy1vbC01ZkFWUzZXMVRZSmRzM2Y3cTZCanpHQVo4N19CUHVRY2dYSnJ5LQ?oc=5",
-      "source": "약사공론",
-      "summary": "[릴레이집회-426일차] \"단순 판매 보다 전문적 약료서비스 중요\" &nbsp;&nbsp; 약사공론",
-      "pub_iso": "2026-11-18T17:00:00+09:00",
-      "pub_display": "2026-11-18 17:00",
-      "group_id": "pharm_dispute",
-      "group_label": "약사 vs 한약사 분쟁",
-      "badge": "policy",
-      "keyword": "대한약사회 집회",
-      "is_new": false
-    },
-    {
       "title": "US FDA Issues Proposed Rule on NAC Products as Dietary Supplements - CIRS Group",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUozbFdrV29XMVY2OVROYkc4OFdsdXl0Q0ExaHB3OEhUbUtnQWRYbmh0MkxJc1h3Q3JhcVVpYkNocTlWTkRkS3dQNldwQVBPTVJKS0dEMUpIbmxQZ3AtNmI0MGI4ZG5lMnBUWi1ZV2hSaG9Sd0VRTlRUN09LSjNPdWc0YTR0RWdEM1ZkOXdubWJ2dFk5WFVzTnkxbTJ5dw?oc=5",
       "source": "CIRS Group",
@@ -6747,6 +7332,19 @@
       "group_label": "메디컬푸드 글로벌",
       "badge": "intl",
       "keyword": "FDA medical food regulation",
+      "is_new": false
+    },
+    {
+      "title": "[릴레이집회-426일차] \"단순 판매 보다 전문적 약료서비스 중요\" - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adFNHdk12VU8zN2toZEFoNzVuRDFsaTVfRWEyM2dfRldWQndKdjdwdGpKcHRwSHFVczFNYzA4RTAtNy1vbC01ZkFWUzZXMVRZSmRzM2Y3cTZCanpHQVo4N19CUHVRY2dYSnJ5LQ?oc=5",
+      "source": "약사공론",
+      "summary": "[릴레이집회-426일차] \"단순 판매 보다 전문적 약료서비스 중요\" &nbsp;&nbsp; 약사공론",
+      "pub_iso": "2026-11-18T17:00:00+09:00",
+      "pub_display": "2026-11-18 17:00",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "대한약사회 집회",
       "is_new": false
     },
     {
@@ -7296,19 +7894,6 @@
       "is_new": true
     },
     {
-      "title": "동아에스티 비만신약 물질, 릴리와 감량 ‘비슷’ - 데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8weFVLRXhzalE4eWVvU2Fra1pfUjVSZVoxdUI3N2lQUURJU1hIMjJBWWUtdVN0bkxTQmFEdnNCU2pSbmQwOF9hTHBXcnNwbWV0OFBTNVBleklaaWtyUzNCUV9Qcw?oc=5",
-      "source": "데일리메디",
-      "summary": "동아에스티 비만신약 물질, 릴리와 감량 ‘비슷’ &nbsp;&nbsp; 데일리메디",
-      "pub_iso": "2026-11-17T17:00:00+09:00",
-      "pub_display": "2026-11-17 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "동아ST DA-1726",
-      "is_new": false
-    },
-    {
       "title": "동아ST-메타비아, ObesityWeek 2026서 DA-1726·레타트루타이드 비교 전임상 연구 결과 발표 - 디지털비즈온",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TUS1oQWhJTU92VktlajB1a1lJMzFGZlZzbG5aSVFKWGZac3pKeXh3akNlbEw5X0ttZmw5QVgySTJBRFBuLWZCVUtsYmNHRnZ3ckVzb3N4YXo5UmtPakdZR0dvLU40VlV2bUdxMjYzQ3XSAXRBVV95cUxOaFRoTy1nMURuTlpVZG8zV3FlN2VYemxoWGota0FsTEVBN1BPY2pSUEpROEtTV2VFeGdubUNRV1ZQQUNhUE5Fck5yNXByRFZmZldDYW02c2F1WWJRUDlYcTNSMlRKcTV5OUM5ZDNGcFNVSEtITQ?oc=5",
       "source": "디지털비즈온",
@@ -7348,19 +7933,6 @@
       "is_new": false
     },
     {
-      "title": "약사회, 윤리기준 위반 약사 4명 자격정지 처분 의뢰 - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXazR5aF8yR1hVYjhWQWlCTWJLb2xLOHE4WlhlNlpRaFVqS2Uwc0xVYW5tSk1pMExkQ0xVZXk1Sng3bko4a0phV1lWX0RyVWRkbE1wZVFR?oc=5",
-      "source": "데일리팜",
-      "summary": "약사회, 윤리기준 위반 약사 4명 자격정지 처분 의뢰 &nbsp;&nbsp; 데일리팜",
-      "pub_iso": "2026-11-17T17:00:00+09:00",
-      "pub_display": "2026-11-17 17:00",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "대한약사회",
-      "is_new": false
-    },
-    {
       "title": "동아ST·메타비아, ‘DA-1726’ 전임상서 레타트루타이드 대비 혈당 감소폭↑ - 더바이오",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ud012UWxlUWg2bllOTDRqV09Md2xOdjZtNU4tNHMweExPZnhmdmxjTnQxd0dHWk5aMkozLVJNUG5tM05ocE00TFRZNlYyY3o3SWdEUjdveFBkcnNoQ2E0N1NfQmhVYU01UE5zSNIBcEFVX3lxTE04SzRpek9ZTEE0X0xfcTV1ckplekdnRHZQNm1Ua2xmZHM1LTJodWdUb1R0RHZsNmlYcUFFZXBfS0R0TWxpRm5fN0w1c05LNjFrUzgxX2ZtTzNLV0FnY0F2eDYtN01PVk02ZWhIeGt6ZE8?oc=5",
       "source": "더바이오",
@@ -7371,6 +7943,45 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "동아ST DA-1726",
+      "is_new": false
+    },
+    {
+      "title": "살 빼려다 근육까지 ‘쏙’… 비만치료제의 역설 - 서울신문",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSWXlxX2I2R0kwcnlweFJ5U2JEbXpaZ3VZcVJYemtyUjJBN0pQODc2dU1oWV83UERMdGdaemJxcWhEdUszd3puemRXS19HcDhsQ1RMYWVRY2lrTTY5WGVUd3FSd3FNUmEyTUsyeUtoNV9EdlMzSF84dm5vSQ?oc=5",
+      "source": "서울신문",
+      "summary": "살 빼려다 근육까지 ‘쏙’… 비만치료제의 역설 &nbsp;&nbsp; 서울신문",
+      "pub_iso": "2026-11-17T17:00:00+09:00",
+      "pub_display": "2026-11-17 17:00",
+      "group_id": "glp1_side",
+      "group_label": "GLP-1 부작용·임상 리스크",
+      "badge": "dom",
+      "keyword": "비만치료제 위마비",
+      "is_new": true
+    },
+    {
+      "title": "동아에스티 비만신약 물질, 릴리와 감량 ‘비슷’ - 데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8weFVLRXhzalE4eWVvU2Fra1pfUjVSZVoxdUI3N2lQUURJU1hIMjJBWWUtdVN0bkxTQmFEdnNCU2pSbmQwOF9hTHBXcnNwbWV0OFBTNVBleklaaWtyUzNCUV9Qcw?oc=5",
+      "source": "데일리메디",
+      "summary": "동아에스티 비만신약 물질, 릴리와 감량 ‘비슷’ &nbsp;&nbsp; 데일리메디",
+      "pub_iso": "2026-11-17T17:00:00+09:00",
+      "pub_display": "2026-11-17 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "동아ST DA-1726",
+      "is_new": false
+    },
+    {
+      "title": "약사회, 윤리기준 위반 약사 4명 자격정지 처분 의뢰 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXazR5aF8yR1hVYjhWQWlCTWJLb2xLOHE4WlhlNlpRaFVqS2Uwc0xVYW5tSk1pMExkQ0xVZXk1Sng3bko4a0phV1lWX0RyVWRkbE1wZVFR?oc=5",
+      "source": "데일리팜",
+      "summary": "약사회, 윤리기준 위반 약사 4명 자격정지 처분 의뢰 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-17T17:00:00+09:00",
+      "pub_display": "2026-11-17 17:00",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "대한약사회",
       "is_new": false
     },
     {
@@ -8258,6 +8869,19 @@
       "is_new": false
     },
     {
+      "title": "비대면진료는 내달 시행, 공적 처방전은 내년…113억 투입에도 엇박자 - 메디팜스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qc1lwZnpNTEJjU2gtdWtBdnh4Zk13WnZ1MndkQzhrYWwxZ2xGOHhtSTdVZENEa29oZlJocVIzWmxRMEczRGtrWGpBeENoMTU2d2hkd08xUE84T0ZFbmR4c0x0bEFLdHU0?oc=5",
+      "source": "메디팜스투데이",
+      "summary": "비대면진료는 내달 시행, 공적 처방전은 내년…113억 투입에도 엇박자 &nbsp;&nbsp; 메디팜스투데이",
+      "pub_iso": "2026-11-16T17:00:00+09:00",
+      "pub_display": "2026-11-16 17:00",
+      "group_id": "pharm_policy",
+      "group_label": "약사회 정책 (비대면진료·약 배송)",
+      "badge": "policy",
+      "keyword": "공적 전자처방전",
+      "is_new": false
+    },
+    {
       "title": "‘스시자로’ 원정 처방 열풍...日 개원가 한국인 유치 혈안 - 의학신문",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SEtqbElqTUljT2UzQUZJV3IxbU5yQ0FfLXV5dG01SmZWZGtISVlWak5qNFNlRUpqOUZvbjRSb0xfYm5TY0h4YnZ4bVBQSUJQMlBQNEFqUW82ZzhmV3BTVWVIS3QySTlybFE?oc=5",
       "source": "의학신문",
@@ -8386,19 +9010,6 @@
       "badge": "policy",
       "keyword": "비대면진료 제도화",
       "is_new": true
-    },
-    {
-      "title": "비대면진료는 내달 시행, 공적 처방전은 내년…113억 투입에도 엇박자 - 메디팜스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qc1lwZnpNTEJjU2gtdWtBdnh4Zk13WnZ1MndkQzhrYWwxZ2xGOHhtSTdVZENEa29oZlJocVIzWmxRMEczRGtrWGpBeENoMTU2d2hkd08xUE84T0ZFbmR4c0x0bEFLdHU0?oc=5",
-      "source": "메디팜스투데이",
-      "summary": "비대면진료는 내달 시행, 공적 처방전은 내년…113억 투입에도 엇박자 &nbsp;&nbsp; 메디팜스투데이",
-      "pub_iso": "2026-11-16T05:55:00+09:00",
-      "pub_display": "2026-11-16 05:55",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "공적 전자처방전",
-      "is_new": false
     },
     {
       "title": "비대면 처방금지약 3년 새 32개 감소…신규 추가는 비만약이 주도 - 약사공론",
@@ -9571,29 +10182,29 @@
       "is_new": false
     },
     {
-      "title": "[숏폼] 해외서 처방받은 마운자로·위고비, 국내 반입 허용 - 히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tZlVKczEwblBYa2wwa3ZwOEFjb3FyNnZTeTFkQlotaU92RUE4OWl5NnVOd3lBRHA0MzNOUFd0OW85bEpXYUpaNWRNYWN6Yml4MXhLTGZ2ekVWdFJySWxwOTFyRjZvT283ZUlv?oc=5",
-      "source": "히트뉴스",
-      "summary": "[숏폼] 해외서 처방받은 마운자로·위고비, 국내 반입 허용 &nbsp;&nbsp; 히트뉴스",
+      "title": "마운자로 일본 원정 처방 열풍 부나…커지는 오남용 우려 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSlVSM0NLMXNvaF9WRW5vcnVFUlRtSnlIbXQxUzJCXzdmaE1HTmNZU1NoeEkxUHVlQk1kUnNTcEt1dFRNc1FPR1Z3WFFacWxER2tjX21MQTk3SlnSAWBBVV95cUxPeGNwVTlzRFlpZlVPMEVJdG1hNlpFSnVBS1UtZjFnRnl5Q0x4Z1lPcVVpaGZMWUQ1LTBCVUlWYkM3Qy1ZT1EyTEJXTVpFbE0tMmZaU2lPNWRWeE5BQ21VTFM?oc=5",
+      "source": "연합뉴스",
+      "summary": "마운자로 일본 원정 처방 열풍 부나…커지는 오남용 우려 &nbsp;&nbsp; 연합뉴스",
       "pub_iso": "2026-11-12T17:00:00+09:00",
       "pub_display": "2026-11-12 17:00",
       "group_id": "glp1_dom",
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
-      "keyword": "위고비 처방",
+      "keyword": "오남용 우려 의약품 비만치료제",
       "is_new": false
     },
     {
-      "title": "위고비·마운자로 해외서 사와도 된다…원정 처방 늘까 - DongA Science",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RNFJldWgxV09NaTRFRUphWk5wN1hVenVQdFlQaHo4d25VRlFPSmV2eE1mNXhLbkF1cWtfZHhUSkx6dVE3c3R0N3ZJQ3lhZi1aNUdQSA?oc=5",
-      "source": "DongA Science",
-      "summary": "위고비·마운자로 해외서 사와도 된다…원정 처방 늘까 &nbsp;&nbsp; DongA Science",
+      "title": "비만치료제·사후피임약은 안 되고 탈모약은 된다… 비대면진료 처방 제한 규정 마련 - 한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tZXFUZFJkb1RWU2ZsNEZpbkNxblh6dlI0WXZjSmRDSzlTaFpvSnZ6dlFyVUpmUFB3cEhsWjc0aTYtVTNHOHB3MVpuTVhZWnZCeHpRc1czRW5BbUl0SDRaMG9XRERlQWFLWnBmdTR30gFzQVVfeXFMTTlxd21tUmtHUng4M1NGS25MWHlZRnotdXVYeklDam9lMDBPLXYyYXVhSFdzSW1UMjQ2VFh4cWdocTlFanNfWVEya3c5MjkyQkJDN2dvbmtieDloX3VLLTBiZmZqaVo3TUZXcVk4OG1oY1IyZw?oc=5",
+      "source": "한국일보",
+      "summary": "비만치료제·사후피임약은 안 되고 탈모약은 된다… 비대면진료 처방 제한 규정 마련 &nbsp;&nbsp; 한국일보",
       "pub_iso": "2026-11-12T17:00:00+09:00",
       "pub_display": "2026-11-12 17:00",
       "group_id": "glp1_dom",
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
-      "keyword": "위고비 처방",
+      "keyword": "오남용 우려 의약품 비만치료제",
       "is_new": false
     },
     {
@@ -9623,19 +10234,6 @@
       "is_new": false
     },
     {
-      "title": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략 - 농축유통신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BWE5Iemc4SGZWTzlYMjcxNHhHNGFaS2d2N2xZSnpkU1IzVnNmWmRmb2p0NmJaZVVFMkJZT0stY01LZkpmM2EySGYyVk54SFE4OUNJTEp6V1VZWldwQ3lkWU0wUzQwbnRMYWc?oc=5",
-      "source": "농축유통신문",
-      "summary": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략 &nbsp;&nbsp; 농축유통신문",
-      "pub_iso": "2026-11-12T17:00:00+09:00",
-      "pub_display": "2026-11-12 17:00",
-      "group_id": "medfood_dom",
-      "group_label": "메디컬푸드 / 케어푸드 국내",
-      "badge": "dom",
-      "keyword": "특수의료용도식품",
-      "is_new": false
-    },
-    {
       "title": "“공항·격오지 부대서 약 찾기 쉬워진다”… 복지부, 약사법 개정 추진 - 경기일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kdnkzZkNibEVwTVQ2bzU5ajQzSDRpNUs0M1VVOXBkNW9IYWVGZjNqU1RPek93VEI2b241MDR6UXFHazZ3cWI1OXVodGhBWVdKc2ZyZmVYV2JBRzA?oc=5",
       "source": "경기일보",
@@ -9646,6 +10244,45 @@
       "group_label": "약사회 정책 (비대면진료·약 배송)",
       "badge": "policy",
       "keyword": "약사법 개정",
+      "is_new": false
+    },
+    {
+      "title": "[숏폼] 해외서 처방받은 마운자로·위고비, 국내 반입 허용 - 히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tZlVKczEwblBYa2wwa3ZwOEFjb3FyNnZTeTFkQlotaU92RUE4OWl5NnVOd3lBRHA0MzNOUFd0OW85bEpXYUpaNWRNYWN6Yml4MXhLTGZ2ekVWdFJySWxwOTFyRjZvT283ZUlv?oc=5",
+      "source": "히트뉴스",
+      "summary": "[숏폼] 해외서 처방받은 마운자로·위고비, 국내 반입 허용 &nbsp;&nbsp; 히트뉴스",
+      "pub_iso": "2026-11-12T17:00:00+09:00",
+      "pub_display": "2026-11-12 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
+      "is_new": false
+    },
+    {
+      "title": "위고비·마운자로 해외서 사와도 된다…원정 처방 늘까 - DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RNFJldWgxV09NaTRFRUphWk5wN1hVenVQdFlQaHo4d25VRlFPSmV2eE1mNXhLbkF1cWtfZHhUSkx6dVE3c3R0N3ZJQ3lhZi1aNUdQSA?oc=5",
+      "source": "DongA Science",
+      "summary": "위고비·마운자로 해외서 사와도 된다…원정 처방 늘까 &nbsp;&nbsp; DongA Science",
+      "pub_iso": "2026-11-12T17:00:00+09:00",
+      "pub_display": "2026-11-12 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
+      "is_new": false
+    },
+    {
+      "title": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략 - 농축유통신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BWE5Iemc4SGZWTzlYMjcxNHhHNGFaS2d2N2xZSnpkU1IzVnNmWmRmb2p0NmJaZVVFMkJZT0stY01LZkpmM2EySGYyVk54SFE4OUNJTEp6V1VZWldwQ3lkWU0wUzQwbnRMYWc?oc=5",
+      "source": "농축유통신문",
+      "summary": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략 &nbsp;&nbsp; 농축유통신문",
+      "pub_iso": "2026-11-12T17:00:00+09:00",
+      "pub_display": "2026-11-12 17:00",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
       "is_new": false
     },
     {
@@ -9662,19 +10299,6 @@
       "is_new": false
     },
     {
-      "title": "마운자로 일본 원정 처방 열풍 부나…커지는 오남용 우려 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSlVSM0NLMXNvaF9WRW5vcnVFUlRtSnlIbXQxUzJCXzdmaE1HTmNZU1NoeEkxUHVlQk1kUnNTcEt1dFRNc1FPR1Z3WFFacWxER2tjX21MQTk3SlnSAWBBVV95cUxPeGNwVTlzRFlpZlVPMEVJdG1hNlpFSnVBS1UtZjFnRnl5Q0x4Z1lPcVVpaGZMWUQ1LTBCVUlWYkM3Qy1ZT1EyTEJXTVpFbE0tMmZaU2lPNWRWeE5BQ21VTFM?oc=5",
-      "source": "연합뉴스",
-      "summary": "마운자로 일본 원정 처방 열풍 부나…커지는 오남용 우려 &nbsp;&nbsp; 연합뉴스",
-      "pub_iso": "2026-11-12T17:00:00+09:00",
-      "pub_display": "2026-11-12 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
-      "is_new": true
-    },
-    {
       "title": "\"곤충 단백질, 메디푸드로 키운다\"…농진청, 산학연관 공동연구 성과 공유 - 데일리안",
       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYmRBeTVCLVMtbXEtdFBCWTh4Y1RxYzl0eHlaR0tPXzdzMnJTbXZ2TjFnWkFjWEJrX2llTXlIQXZSSnc2elRWcGFyRVdPRENQSEY0dncyaGk1VEc5NW8wcjVwZW1KQkxYS2l1aVpYbjl4dGZYUXNRZjlpWG9nSm9Cd25CaUloM0dYcmNqZ2QwQ083M3Mwa21SLUk0SThXejN3OVRfdUg2c2tLTVdObVI0dXZ3ZDYwNXZBalJiQjM1UlFKUGxvSmlZbksyNzU3bGhPYVMyZGt1NzM4d1JtbXJKYnpUNUhpRVBjeWpwa0hPSG5vc0h6UnNHZmFVWmw1V2ZQMUhSZ0tkSkpQN2J3Q1lzcVNiM2VsYnV5UFdmaldlWExMQQ?oc=5",
       "source": "데일리안",
@@ -9685,19 +10309,6 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "메디푸드",
-      "is_new": false
-    },
-    {
-      "title": "비만치료제·사후피임약은 안 되고 탈모약은 된다… 비대면진료 처방 제한 규정 마련 - 한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tZXFUZFJkb1RWU2ZsNEZpbkNxblh6dlI0WXZjSmRDSzlTaFpvSnZ6dlFyVUpmUFB3cEhsWjc0aTYtVTNHOHB3MVpuTVhZWnZCeHpRc1czRW5BbUl0SDRaMG9XRERlQWFLWnBmdTR30gFzQVVfeXFMTTlxd21tUmtHUng4M1NGS25MWHlZRnotdXVYeklDam9lMDBPLXYyYXVhSFdzSW1UMjQ2VFh4cWdocTlFanNfWVEya3c5MjkyQkJDN2dvbmtieDloX3VLLTBiZmZqaVo3TUZXcVk4OG1oY1IyZw?oc=5",
-      "source": "한국일보",
-      "summary": "비만치료제·사후피임약은 안 되고 탈모약은 된다… 비대면진료 처방 제한 규정 마련 &nbsp;&nbsp; 한국일보",
-      "pub_iso": "2026-11-12T17:00:00+09:00",
-      "pub_display": "2026-11-12 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
       "is_new": false
     },
     {
@@ -10260,32 +10871,6 @@
       "is_new": true
     },
     {
-      "title": "위고비·마운자로 외국서 가져와도 된다…내일부터 3개월치 허용 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWUmpuNHZRdjFpaE1GaEhoRm5VMk1sdjRkUXBNSFF6ZWx0ck5Fd1kxNDN2MnlOMmt5V1hkc3VKVG1KdmFZTGZtMUE3azV0WklhdTZncnZiSDRnSWhWaHlCdEQtanNiZw?oc=5",
-      "source": "한겨레",
-      "summary": "위고비·마운자로 외국서 가져와도 된다…내일부터 3개월치 허용 &nbsp;&nbsp; 한겨레",
-      "pub_iso": "2026-11-11T17:00:00+09:00",
-      "pub_display": "2026-11-11 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
-      "title": "복지부 비대면진료 고시보니 사후피임약·비만치료제 처방 금지 - 의협신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IRXNWcDZJU1FCY0s1MWZEYjNHSlppVHd4SFhXdl9iUExFT1hjX0hvd00wZ05QcTBaa3ZpeDkwUXByX0ozNDYydDNVT1E4MWpqTEJyMi1rOGFlZm4zamNmWERkV3VxSE8xX21vcDRvNS0xQQ?oc=5",
-      "source": "의협신문",
-      "summary": "복지부 비대면진료 고시보니 사후피임약·비만치료제 처방 금지 &nbsp;&nbsp; 의협신문",
-      "pub_iso": "2026-11-11T17:00:00+09:00",
-      "pub_display": "2026-11-11 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
       "title": "마운자로 오남용약품 지정 본심의 연기에도 학계 우려...“급여화 등 근본 대책 우선” - 의학신문",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VQUF0bDJ6b1Q3WldDQ2J5Sm9QSlcxaURZX1JNNVlKbE1kbG1VUzUzWFotM1VTZ0FqX0dScjNhX3dUTW9NcmxsbUs0b3p6STlGWnFUcnpCRUlhdmYycmgtWTh6bC1JVEdXd0E?oc=5",
       "source": "의학신문",
@@ -10296,6 +10881,19 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "오남용 우려 의약품 비만치료제",
+      "is_new": false
+    },
+    {
+      "title": "살 빼려다 시력 잃을 수도 있다···‘비만 치료제’ 위고비·마운자로, 시신경 손상 위험 ‘비상’ - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fTUNKUFU0NzNOSUxFZXpESm5ZMVU2dWhTaU1KdjlENG9oZmszQXZyY3ZqQkdEbkdyNlJYalFwSkt4aFBrSERvamlGeFYtV0xCQ1JiS21STHdtQdIBX0FVX3lxTE9QYzJUWlRLYUM0MHd4RWNIUklTM0RiVUxSMGlLcDRYb1BaUEMwdEVRUkxxNGsyT1paSTJYNDRrNEVGUF9xYW96WEM0bU03THpiUUtkeEEzQnJEWHNlTm9N?oc=5",
+      "source": "경향신문",
+      "summary": "살 빼려다 시력 잃을 수도 있다···‘비만 치료제’ 위고비·마운자로, 시신경 손상 위험 ‘비상’ &nbsp;&nbsp; 경향신문",
+      "pub_iso": "2026-11-11T17:00:00+09:00",
+      "pub_display": "2026-11-11 17:00",
+      "group_id": "glp1_side",
+      "group_label": "GLP-1 부작용·임상 리스크",
+      "badge": "dom",
+      "keyword": "위고비 부작용",
       "is_new": false
     },
     {
@@ -10403,6 +11001,19 @@
       "is_new": false
     },
     {
+      "title": "대한한약사회, 한약사 제도개선 촉구 규탄대회 개최 外 - 의약뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1dnpzUHhiblJFUEhtWHVvNDZQYXFCNUVvT01nYXJoNG42LXZFbTdMcmxKcW1hWW5XSnI0X21TZVRPT1FGLTVGRlJFck5sZEFrakNuQUdZaWlQRWM2eml2UHJDNGVWV3Y2?oc=5",
+      "source": "의약뉴스",
+      "summary": "대한한약사회, 한약사 제도개선 촉구 규탄대회 개최 外 &nbsp;&nbsp; 의약뉴스",
+      "pub_iso": "2026-11-11T17:00:00+09:00",
+      "pub_display": "2026-11-11 17:00",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": false
+    },
+    {
       "title": "약사회 \"한약사 면허범위 위반 단속하고 본연의 업무 정상화해야\" - 메디파나뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ODgtTC05dHhJLTBxLVhaZkFvLVlTTjNtcWdOT3ROYy1naG1WTDBQOUgxLVR4LXItM1dBVDkycHd2aWpnQnVtNnhrbUVlNW5FaEM5LVVmQVRBb2g1bDJTTnJfOHhLdWh2bjBv?oc=5",
       "source": "메디파나뉴스",
@@ -10412,7 +11023,46 @@
       "group_id": "pharm_dispute",
       "group_label": "약사 vs 한약사 분쟁",
       "badge": "policy",
-      "keyword": "한약사 일반의약품",
+      "keyword": "약사회 한약사",
+      "is_new": false
+    },
+    {
+      "title": "대한약사회 \"한약사 비한약제제 일반약 판매 단속 촉구\" - 팜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1OVByU2t6eU9yaHhsbmwwd1luRXhYTWVEM0xHWTZseVktTzJhSEhGVXdyUG1kdHlkeE9xVmh6R0EwQlZsdnRqbHpVb3NGQUhtTEhIVWFKZ3ZMSjQwaS1od1IwS3VtTmFYWlkwaw?oc=5",
+      "source": "팜뉴스",
+      "summary": "대한약사회 \"한약사 비한약제제 일반약 판매 단속 촉구\" &nbsp;&nbsp; 팜뉴스",
+      "pub_iso": "2026-11-11T17:00:00+09:00",
+      "pub_display": "2026-11-11 17:00",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "약사회 한약사",
+      "is_new": false
+    },
+    {
+      "title": "위고비·마운자로 외국서 가져와도 된다…내일부터 3개월치 허용 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWUmpuNHZRdjFpaE1GaEhoRm5VMk1sdjRkUXBNSFF6ZWx0ck5Fd1kxNDN2MnlOMmt5V1hkc3VKVG1KdmFZTGZtMUE3azV0WklhdTZncnZiSDRnSWhWaHlCdEQtanNiZw?oc=5",
+      "source": "한겨레",
+      "summary": "위고비·마운자로 외국서 가져와도 된다…내일부터 3개월치 허용 &nbsp;&nbsp; 한겨레",
+      "pub_iso": "2026-11-11T17:00:00+09:00",
+      "pub_display": "2026-11-11 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
+      "is_new": false
+    },
+    {
+      "title": "복지부 비대면진료 고시보니 사후피임약·비만치료제 처방 금지 - 의협신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IRXNWcDZJU1FCY0s1MWZEYjNHSlppVHd4SFhXdl9iUExFT1hjX0hvd00wZ05QcTBaa3ZpeDkwUXByX0ozNDYydDNVT1E4MWpqTEJyMi1rOGFlZm4zamNmWERkV3VxSE8xX21vcDRvNS0xQQ?oc=5",
+      "source": "의협신문",
+      "summary": "복지부 비대면진료 고시보니 사후피임약·비만치료제 처방 금지 &nbsp;&nbsp; 의협신문",
+      "pub_iso": "2026-11-11T17:00:00+09:00",
+      "pub_display": "2026-11-11 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
       "is_new": false
     },
     {
@@ -10426,32 +11076,6 @@
       "group_label": "약사 vs 한약사 분쟁",
       "badge": "policy",
       "keyword": "대한약사회 집회",
-      "is_new": false
-    },
-    {
-      "title": "살 빼려다 시력 잃을 수도 있다···‘비만 치료제’ 위고비·마운자로, 시신경 손상 위험 ‘비상’ - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fTUNKUFU0NzNOSUxFZXpESm5ZMVU2dWhTaU1KdjlENG9oZmszQXZyY3ZqQkdEbkdyNlJYalFwSkt4aFBrSERvamlGeFYtV0xCQ1JiS21STHdtQdIBX0FVX3lxTE9QYzJUWlRLYUM0MHd4RWNIUklTM0RiVUxSMGlLcDRYb1BaUEMwdEVRUkxxNGsyT1paSTJYNDRrNEVGUF9xYW96WEM0bU03THpiUUtkeEEzQnJEWHNlTm9N?oc=5",
-      "source": "경향신문",
-      "summary": "살 빼려다 시력 잃을 수도 있다···‘비만 치료제’ 위고비·마운자로, 시신경 손상 위험 ‘비상’ &nbsp;&nbsp; 경향신문",
-      "pub_iso": "2026-11-11T17:00:00+09:00",
-      "pub_display": "2026-11-11 17:00",
-      "group_id": "glp1_side",
-      "group_label": "GLP-1 부작용·임상 리스크",
-      "badge": "dom",
-      "keyword": "위고비 부작용",
-      "is_new": false
-    },
-    {
-      "title": "대한한약사회, 한약사 제도개선 촉구 규탄대회 개최 外 - 의약뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1dnpzUHhiblJFUEhtWHVvNDZQYXFCNUVvT01nYXJoNG42LXZFbTdMcmxKcW1hWW5XSnI0X21TZVRPT1FGLTVGRlJFck5sZEFrakNuQUdZaWlQRWM2eml2UHJDNGVWV3Y2?oc=5",
-      "source": "의약뉴스",
-      "summary": "대한한약사회, 한약사 제도개선 촉구 규탄대회 개최 外 &nbsp;&nbsp; 의약뉴스",
-      "pub_iso": "2026-11-11T17:00:00+09:00",
-      "pub_display": "2026-11-11 17:00",
-      "group_id": "pharm_dispute",
-      "group_label": "약사 vs 한약사 분쟁",
-      "badge": "policy",
-      "keyword": "약사회 한약사",
       "is_new": false
     },
     {
@@ -10791,19 +11415,6 @@
       "badge": "dom",
       "keyword": "GLP-1 비만치료제",
       "is_new": true
-    },
-    {
-      "title": "대한약사회 \"한약사 비한약제제 일반약 판매 단속 촉구\" - 팜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1OVByU2t6eU9yaHhsbmwwd1luRXhYTWVEM0xHWTZseVktTzJhSEhGVXdyUG1kdHlkeE9xVmh6R0EwQlZsdnRqbHpVb3NGQUhtTEhIVWFKZ3ZMSjQwaS1od1IwS3VtTmFYWlkwaw?oc=5",
-      "source": "팜뉴스",
-      "summary": "대한약사회 \"한약사 비한약제제 일반약 판매 단속 촉구\" &nbsp;&nbsp; 팜뉴스",
-      "pub_iso": "2026-11-11T09:00:00+09:00",
-      "pub_display": "2026-11-11 09:00",
-      "group_id": "pharm_dispute",
-      "group_label": "약사 vs 한약사 분쟁",
-      "badge": "policy",
-      "keyword": "약사회 한약사",
-      "is_new": false
     },
     {
       "title": "식약처, 위고비·마운자로 등 비만치료제 ‘시력 상실’ 주의 당부 - 강원도민일보",
@@ -11170,6 +11781,19 @@
       "is_new": true
     },
     {
+      "title": "위고비·마운자로에 ‘실명 위험’ 경고 붙는다 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNE95WnVfZjFGZHRzYzRid0thWHV1dFpteXlkbFNqMFBLSGFFeFFzSlFXRHlLX2VDNHdQM1AtWTlDbndfZnFGVVZQZnFudjBNNEZiVEh0WTh1bHU0WVUzbGhBYi11ejVrVzYxV0h1SUpaSFRSbF9ZQmh5d1dhSURzNHd1cw?oc=5",
+      "source": "조선일보",
+      "summary": "위고비·마운자로에 ‘실명 위험’ 경고 붙는다 &nbsp;&nbsp; 조선일보",
+      "pub_iso": "2026-11-10T17:00:00+09:00",
+      "pub_display": "2026-11-10 17:00",
+      "group_id": "glp1_side",
+      "group_label": "GLP-1 부작용·임상 리스크",
+      "badge": "dom",
+      "keyword": "위고비 부작용",
+      "is_new": false
+    },
+    {
       "title": "GLP-1 비만치료제 안전성 우려…\"희귀 안질환·태아 산소 수치 감소 위험\" - DongA Science",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lcUY0SUZwbDI2WVFPYzRrbVdDZ0RlbTktV2ZiZWozaG1nVGl5aE93YVIzZVFZU0Q3QktfQ0x4aURUc2hyTTNldHhvdEEzako4QTdndw?oc=5",
       "source": "DongA Science",
@@ -11232,19 +11856,6 @@
       "group_label": "GLP-1 글로벌 트렌드",
       "badge": "intl",
       "keyword": "GLP-1 weight loss 2026",
-      "is_new": false
-    },
-    {
-      "title": "위고비·마운자로에 ‘실명 위험’ 경고 붙는다 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNE95WnVfZjFGZHRzYzRid0thWHV1dFpteXlkbFNqMFBLSGFFeFFzSlFXRHlLX2VDNHdQM1AtWTlDbndfZnFGVVZQZnFudjBNNEZiVEh0WTh1bHU0WVUzbGhBYi11ejVrVzYxV0h1SUpaSFRSbF9ZQmh5d1dhSURzNHd1cw?oc=5",
-      "source": "조선일보",
-      "summary": "위고비·마운자로에 ‘실명 위험’ 경고 붙는다 &nbsp;&nbsp; 조선일보",
-      "pub_iso": "2026-11-10T17:00:00+09:00",
-      "pub_display": "2026-11-10 17:00",
-      "group_id": "glp1_side",
-      "group_label": "GLP-1 부작용·임상 리스크",
-      "badge": "dom",
-      "keyword": "위고비 부작용",
       "is_new": false
     },
     {
@@ -12210,19 +12821,6 @@
       "is_new": false
     },
     {
-      "title": "현대그린푸드, 음료형 특수의료용도식품 유통…내년 상반기 출시 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HbkhPRmZsWHRCMURKRS12V2xHS2dzMWF4V2xfcXZxenFmWkRoMW5CSnk4dnNDUjhWSGxkMjdSSVFQMzFoNzRidTkzazlaNmdmYTZCRXN6STRod03SAWBBVV95cUxPLVNOV1NFOFExLWdHaTFyeVJGWmxTemZ4M2N6emM4bUQ1YTFHZFFpZTkwUTA3WjBILUFxWVVidGhpV3ZsLVBmRktRLWktdFRMMWpUZkpDT2Rpc2ZiZS1hM2k?oc=5",
-      "source": "연합뉴스",
-      "summary": "현대그린푸드, 음료형 특수의료용도식품 유통…내년 상반기 출시 &nbsp;&nbsp; 연합뉴스",
-      "pub_iso": "2026-11-09T17:00:00+09:00",
-      "pub_display": "2026-11-09 17:00",
-      "group_id": "medfood_dom",
-      "group_label": "메디컬푸드 / 케어푸드 국내",
-      "badge": "dom",
-      "keyword": "메디컬푸드",
-      "is_new": false
-    },
-    {
       "title": "현대그린푸드, 프랑스 기술로 만든 ‘마시는 메디컬푸드’ 국내 유통 - 뉴스퀘스트",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1c0FpcGNnNEs0OGJtVGJBYlFJQnJjRGNBX0hWVXp2MmczRllFZWwxLXowS0lWQWZKV1NSWS0yZnpramF2TGktdzctUG1UOVZkQzZKUjZ0eDVxdlcwRkdHMTZkNldJR0hKOGdJb2MtNA?oc=5",
       "source": "뉴스퀘스트",
@@ -12233,6 +12831,19 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "메디컬푸드",
+      "is_new": false
+    },
+    {
+      "title": "현대그린푸드, 음료형 특수의료용도식품 유통…내년 상반기 출시 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HbkhPRmZsWHRCMURKRS12V2xHS2dzMWF4V2xfcXZxenFmWkRoMW5CSnk4dnNDUjhWSGxkMjdSSVFQMzFoNzRidTkzazlaNmdmYTZCRXN6STRod03SAWBBVV95cUxPLVNOV1NFOFExLWdHaTFyeVJGWmxTemZ4M2N6emM4bUQ1YTFHZFFpZTkwUTA3WjBILUFxWVVidGhpV3ZsLVBmRktRLWktdFRMMWpUZkpDT2Rpc2ZiZS1hM2k?oc=5",
+      "source": "연합뉴스",
+      "summary": "현대그린푸드, 음료형 특수의료용도식품 유통…내년 상반기 출시 &nbsp;&nbsp; 연합뉴스",
+      "pub_iso": "2026-11-09T17:00:00+09:00",
+      "pub_display": "2026-11-09 17:00",
+      "group_id": "medfood_dom",
+      "group_label": "메디컬푸드 / 케어푸드 국내",
+      "badge": "dom",
+      "keyword": "특수의료용도식품",
       "is_new": false
     },
     {
@@ -12258,7 +12869,7 @@
       "group_id": "medfood_intl",
       "group_label": "메디컬푸드 글로벌",
       "badge": "intl",
-      "keyword": "medical food market 2026",
+      "keyword": "therapeutic nutrition market",
       "is_new": false
     },
     {
@@ -12977,19 +13588,6 @@
       "is_new": true
     },
     {
-      "title": "위고비·마운자로 규제 7개월째 표류···과잉처방 해법 없이 규제 카드만 만지작 - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuWXJiZlBWTXAtMTh1WDdTRjN4dUItTy1hbXNsSEFzSjJnRXVPdkFsa1o1cDJWYlhUWlFBN1FPZGZPYlBZSWZManM3cnBpVGtXZDdPMmpYTDZkQdIBX0FVX3lxTE5OSm52eW9CWXBQajlKMVFKcEJpS0lxSmZPSG5tVUdwc0I0UHNvNlJUNU1PNng1V19vOXFDRTRnaGs0YXNGd0MtckZjYWIwa1k0Wl9GcVBDdEtKWFEyNDlZ?oc=5",
-      "source": "경향신문",
-      "summary": "위고비·마운자로 규제 7개월째 표류···과잉처방 해법 없이 규제 카드만 만지작 &nbsp;&nbsp; 경향신문",
-      "pub_iso": "2026-11-08T17:00:00+09:00",
-      "pub_display": "2026-11-08 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
       "title": "오남용 못 막고, 해외 처방약 반입은 막고···비만치료제 규제 7개월째 ‘표류’ - 경향신문",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xVk5iUTZXUFk4VFBiLWluRmJLakxDZG5vanNSRklnVGNudmxTaG1VRGpfa2o2TVdHRmxyVTRQclpWMnNaVUpnRjNhZlQ3cTI3UDg3RXY5NFp1Z9IBX0FVX3lxTE1uWFo0eVVCUWowaG1KMkZfS3JuaHFFbjdzS0trelpxVE5VYnhXSVU1SlZ4VkRQS0RGTW5xNzN5cW1nWmFwRkdjOFFDR3h2MlJlck9Pd0tCV3lZUU4wdG1R?oc=5",
       "source": "경향신문",
@@ -13000,6 +13598,19 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "오남용 우려 의약품 비만치료제",
+      "is_new": false
+    },
+    {
+      "title": "위고비·마운자로 규제 7개월째 표류···과잉처방 해법 없이 규제 카드만 만지작 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuWXJiZlBWTXAtMTh1WDdTRjN4dUItTy1hbXNsSEFzSjJnRXVPdkFsa1o1cDJWYlhUWlFBN1FPZGZPYlBZSWZManM3cnBpVGtXZDdPMmpYTDZkQdIBX0FVX3lxTE5OSm52eW9CWXBQajlKMVFKcEJpS0lxSmZPSG5tVUdwc0I0UHNvNlJUNU1PNng1V19vOXFDRTRnaGs0YXNGd0MtckZjYWIwa1k0Wl9GcVBDdEtKWFEyNDlZ?oc=5",
+      "source": "경향신문",
+      "summary": "위고비·마운자로 규제 7개월째 표류···과잉처방 해법 없이 규제 카드만 만지작 &nbsp;&nbsp; 경향신문",
+      "pub_iso": "2026-11-08T17:00:00+09:00",
+      "pub_display": "2026-11-08 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "위고비 처방",
       "is_new": false
     },
     {
@@ -14069,10 +14680,23 @@
       "is_new": false
     },
     {
-      "title": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 유니콘팩토리",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZGwyVl85ajZnZ2pYc0RpakRrc3Aya2hFbnhCTW1mcXEyNDY0TFlIQ3dzazl5cW1Ud0I3X2czdlFOcFJzOGx1WWRyRnFJUE8yYW03d1QwdGZzTF8tNzFnU2NEYm84MjlPTjYxeg?oc=5",
-      "source": "유니콘팩토리",
-      "summary": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' &nbsp;&nbsp; 유니콘팩토리",
+      "title": "GLP-1 비만약 '오·남용 우려약' 지정 진통…추가 의견수렴 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YLVg0cUhwT1pMUVhRb3RTeG5ocDFtUjVHWWtva3A3c1Z4cWtEYlhYQ3A2Yk14RXBfdVY3MEZvR2h3MkdmNnhxb0I5MVV0aVlL?oc=5",
+      "source": "데일리팜",
+      "summary": "GLP-1 비만약 '오·남용 우려약' 지정 진통…추가 의견수렴 &nbsp;&nbsp; 데일리팜",
+      "pub_iso": "2026-11-05T17:00:00+09:00",
+      "pub_display": "2026-11-05 17:00",
+      "group_id": "glp1_dom",
+      "group_label": "GLP-1 비만치료제 국내",
+      "badge": "dom",
+      "keyword": "오남용 우려 의약품 비만치료제",
+      "is_new": false
+    },
+    {
+      "title": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 머니투데이 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3T0FMOW4wbjFUTlpua3dqc0dYdnNtQmJrQkV0QndyaW52dS1wS0J2QVF4SkI3WnZGNmdtanNacS10T3lyQWEzV0F2b3pIajFkZHNCVUp1ME1rRDVFd0pVWEZoMzF4bmQwdVHSAW9BVV95cUxNUUVEUzJ2dnBsOHg1QXJvZHN1eEtSakdaV2RjNzA2c0VkUlB1UFNzS0ZiaC1wWUJfOGkwVk5SMno5TEhoX1JfNV9wRFJQUVh2M2ZqQklqMnRhUGI5bDhxVTdBeE5lZDI3WU4xVWx0bXM?oc=5",
+      "source": "머니투데이",
+      "summary": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 머니투데이 &nbsp;&nbsp; 머니투데이",
       "pub_iso": "2026-11-05T17:00:00+09:00",
       "pub_display": "2026-11-05 17:00",
       "group_id": "glp1_food_impact",
@@ -14095,10 +14719,10 @@
       "is_new": false
     },
     {
-      "title": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3T0FMOW4wbjFUTlpua3dqc0dYdnNtQmJrQkV0QndyaW52dS1wS0J2QVF4SkI3WnZGNmdtanNacS10T3lyQWEzV0F2b3pIajFkZHNCVUp1ME1rRDVFd0pVWEZoMzF4bmQwdVHSAW9BVV95cUxNUUVEUzJ2dnBsOHg1QXJvZHN1eEtSakdaV2RjNzA2c0VkUlB1UFNzS0ZiaC1wWUJfOGkwVk5SMno5TEhoX1JfNV9wRFJQUVh2M2ZqQklqMnRhUGI5bDhxVTdBeE5lZDI3WU4xVWx0bXM?oc=5",
-      "source": "머니투데이",
-      "summary": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 머니투데이 &nbsp;&nbsp; 머니투데이",
+      "title": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' - 유니콘팩토리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZGwyVl85ajZnZ2pYc0RpakRrc3Aya2hFbnhCTW1mcXEyNDY0TFlIQ3dzazl5cW1Ud0I3X2czdlFOcFJzOGx1WWRyRnFJUE8yYW03d1QwdGZzTF8tNzFnU2NEYm84MjlPTjYxeg?oc=5",
+      "source": "유니콘팩토리",
+      "summary": "마운자로 맞고 식욕 줄었는데…뜻밖에 돈 몰리는 '이 식품' &nbsp;&nbsp; 유니콘팩토리",
       "pub_iso": "2026-11-05T17:00:00+09:00",
       "pub_display": "2026-11-05 17:00",
       "group_id": "glp1_food_impact",
@@ -14131,19 +14755,6 @@
       "group_label": "메디컬푸드 / 케어푸드 국내",
       "badge": "dom",
       "keyword": "메디푸드",
-      "is_new": false
-    },
-    {
-      "title": "GLP-1 비만약 '오·남용 우려약' 지정 진통…추가 의견수렴 - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YLVg0cUhwT1pMUVhRb3RTeG5ocDFtUjVHWWtva3A3c1Z4cWtEYlhYQ3A2Yk14RXBfdVY3MEZvR2h3MkdmNnhxb0I5MVV0aVlL?oc=5",
-      "source": "데일리팜",
-      "summary": "GLP-1 비만약 '오·남용 우려약' 지정 진통…추가 의견수렴 &nbsp;&nbsp; 데일리팜",
-      "pub_iso": "2026-11-05T17:00:00+09:00",
-      "pub_display": "2026-11-05 17:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
       "is_new": false
     },
     {
@@ -15096,6 +15707,19 @@
       "is_new": false
     },
     {
+      "title": "한약사 판매 감기약 마약 제조…약사들 “면허 범위 정리 필요” - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtMDZuR0Y0Szh0dXdPNnJYUUNFa0NIRS1ydmxudGRIblpvSzIybm9zOHdvTTAwNzMwcXl3VS1mMWkwZU9pZVZybDVqSno0aUZtcTRfQ3RzeWdoWWFydjVqMg?oc=5",
+      "source": "뉴스토마토",
+      "summary": "한약사 판매 감기약 마약 제조…약사들 “면허 범위 정리 필요” &nbsp;&nbsp; 뉴스토마토",
+      "pub_iso": "2026-11-04T17:00:00+09:00",
+      "pub_display": "2026-11-04 17:00",
+      "group_id": "pharm_dispute",
+      "group_label": "약사 vs 한약사 분쟁",
+      "badge": "policy",
+      "keyword": "한약사 면허 범위",
+      "is_new": false
+    },
+    {
       "title": "Gluten-free Food Market Size, Share, Trends 2036 - Future Market Insights",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pZ0ZHVThwV0E1VmhGUXB4OGJWYjhoREV6eHpjUlEtRml3THdzYll2UGdNX1hHOGRzYUpNOXJKMmpjOUdKMTN0cC1jSmlzbmxRclVKckdwWUFwbV9XQzNIeXdzbjkzSmhSQUJ4YklPVS1VU2owUGg0?oc=5",
       "source": "Future Market Insights",
@@ -15139,19 +15763,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TOUpFNlBKSE5oZ0J5X2NZb252Vy1wNVhnVUY4REtaUnAxMGJ0N1pucjdYQ0Y2dTk5Z29PeDBaRmktUjdYQ0xVaG10MGQtUEUtMzVBeld4QnRUR1ZIMXVGSGNpRGdjbUNGY09N?oc=5",
       "source": "메디파나뉴스",
       "summary": "감기약 마약 제조 사건, 약사·한약사 면허범위 갈등에 불씨 &nbsp;&nbsp; 메디파나뉴스",
-      "pub_iso": "2026-11-04T17:00:00+09:00",
-      "pub_display": "2026-11-04 17:00",
-      "group_id": "pharm_dispute",
-      "group_label": "약사 vs 한약사 분쟁",
-      "badge": "policy",
-      "keyword": "한약사 면허 범위",
-      "is_new": false
-    },
-    {
-      "title": "한약사 판매 감기약 마약 제조…약사들 “면허 범위 정리 필요” - 뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtMDZuR0Y0Szh0dXdPNnJYUUNFa0NIRS1ydmxudGRIblpvSzIybm9zOHdvTTAwNzMwcXl3VS1mMWkwZU9pZVZybDVqSno0aUZtcTRfQ3RzeWdoWWFydjVqMg?oc=5",
-      "source": "뉴스토마토",
-      "summary": "한약사 판매 감기약 마약 제조…약사들 “면허 범위 정리 필요” &nbsp;&nbsp; 뉴스토마토",
       "pub_iso": "2026-11-04T17:00:00+09:00",
       "pub_display": "2026-11-04 17:00",
       "group_id": "pharm_dispute",
@@ -18889,617 +19500,6 @@
       "group_label": "GLP-1 비만치료제 국내",
       "badge": "dom",
       "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
-      "title": "국산 첫 비만약 '에페' 풀린다…\"오늘부터 처방\" - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbk1BMFZ6a0xRaEg4bnZ3b1dkSFFBRzJSc1VWcjVnZlJHc244OWVTbW9PZ1dHdGNoUXF3WXdSdzlWdDdfZ2ZKTW5oaFFobWRpbFp5alNtVDFqeTRDRnhla9IBeEFVX3lxTE9hYzMwbVRNckZvaUN5OThrVEhaZ2FyYUlSM3YyY2thR2pXQjVoNmtfRDlSaTdsS0pZQ2VHbERsX0VvZlpBaVBlTXFxMlpMcF8tVnhFYlpRc2V1VHlKZXVGaF9KNDFabHpnZ2I3Ul9JdF96SGVTVFJxdw?oc=5",
-      "source": "뉴시스",
-      "summary": "국산 첫 비만약 '에페' 풀린다…\"오늘부터 처방\" &nbsp;&nbsp; 뉴시스",
-      "pub_iso": "2026-10-29T08:58:39+09:00",
-      "pub_display": "2026-10-29 08:58",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "한미약품 비만 신약",
-      "is_new": true
-    },
-    {
-      "title": "국산 비만약 '에페' 오늘부터 처방…위고비·마운자로에 도전장 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13UHR2V0J5UWZQTFFEeDRuX0Ixb19LaDlCTFdPOUdLOFhad0kxNGtFUTJUczBHd3lVZG45b1ppRTYtamlvXzQ4a3dpVVNneVVnb05TQ1JEMzYta3BYb09xLQ?oc=5",
-      "source": "뉴스1",
-      "summary": "국산 비만약 '에페' 오늘부터 처방…위고비·마운자로에 도전장 &nbsp;&nbsp; 뉴스1",
-      "pub_iso": "2026-10-29T08:58:02+09:00",
-      "pub_display": "2026-10-29 08:58",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
-      "title": "국산 첫 비만약 '에페' 오늘부터 처방…\"마운자로 반값\" - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LcklvbFY3SC1SVjhEbmdTU3dJMDJjSGFQX0ZkNWx5VktDMVl3NU5ySHU3OUJwaEFqaUx2M3VJLWxWc1FfX3UwUndfMkhfUkRDOU1WRjhkdlJRaDRLRnc?oc=5",
-      "source": "YTN",
-      "summary": "국산 첫 비만약 '에페' 오늘부터 처방…\"마운자로 반값\" &nbsp;&nbsp; YTN",
-      "pub_iso": "2026-10-29T08:33:00+09:00",
-      "pub_display": "2026-10-29 08:33",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
-      "is_new": false
-    },
-    {
-      "title": "마운자로·위고비 공항 반입, 한국과 OECD 37개국 비교해봤더니... - 위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wOFdkMUhCRW1oQm81b0FfQkFVYzdpaC1xTHJtWWdmWVhqaVd3UGx1R1ZMSXR6eDdjbjVMV1VPVndTR28zU0Q0YXRIM2pTMHhiMDlSa2Jn?oc=5",
-      "source": "위키트리",
-      "summary": "마운자로·위고비 공항 반입, 한국과 OECD 37개국 비교해봤더니... &nbsp;&nbsp; 위키트리",
-      "pub_iso": "2026-10-29T08:22:00+09:00",
-      "pub_display": "2026-10-29 08:22",
-      "group_id": "glp1_side",
-      "group_label": "GLP-1 부작용·임상 리스크",
-      "badge": "dom",
-      "keyword": "위고비 부작용",
-      "is_new": true
-    },
-    {
-      "title": "Eli Lilly (LLY) Finds A New Lead In Diabetes As It Recasts Management - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUxfTHZ3MVVoYkNTT1ctOHI4Wk1lUEdRNXNmMXZ2enpzQl9nRlduTzM2UTllY2hpVkgtZ3lVYlZwUlotbjhQcUJqVjlkQnpVSWE5TDQyaU5lbklUVnJDaWllUUZIdHlDVGE3NVczSmF5eHh3N3BseFlPV2R2SlhHQldSeVcwdVJEWGdVSmlR?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "Eli Lilly (LLY) Finds A New Lead In Diabetes As It Recasts Management &nbsp;&nbsp; Yahoo Finance",
-      "pub_iso": "2026-10-29T08:15:32+09:00",
-      "pub_display": "2026-10-29 08:15",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "마운자로 반값 K 비만약 '에페' 처방 시작...국산 첫 비만치료제 주목 - KBC광주방송",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDWU1pN3NjZGdoSFlLZEZwUWcwbHpueFNwTXpkX2lZcWNVXzlReFgwVmNwemxLTi1TMzZhRGpxNG81TlIwM1JOeFM3eFU5SnlZU3pTbDFiTnQ0RkJxSGlMRQ?oc=5",
-      "source": "KBC광주방송",
-      "summary": "마운자로 반값 K 비만약 '에페' 처방 시작...국산 첫 비만치료제 주목 &nbsp;&nbsp; KBC광주방송",
-      "pub_iso": "2026-10-29T08:05:18+09:00",
-      "pub_display": "2026-10-29 08:05",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "GLP-1 비만치료제",
-      "is_new": false
-    },
-    {
-      "title": "'위고비·마운자로' 양강에 도전장…한미약품 '에페' 오늘부터 처방 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4WXg5R01mTlI2dThrQmhEMTJPOGlWV3pTNWhBdmk1S3hhUWdrZFdPQmxrb3JLQ2l4bll2WnZrLWxISFlhcDhsWEtMQldPLUdlNG01V1BDeW1LdzZqSElBaw?oc=5",
-      "source": "아시아경제",
-      "summary": "'위고비·마운자로' 양강에 도전장…한미약품 '에페' 오늘부터 처방 &nbsp;&nbsp; 아시아경제",
-      "pub_iso": "2026-10-29T07:51:03+09:00",
-      "pub_display": "2026-10-29 07:51",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": true
-    },
-    {
-      "title": "'한국형 마운자로' 오늘부터 처방…가격은? - SBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxWbWxESnJRWmN0c09YS3ViWkZ3YWhEWGNoaWpIa3E0UXhxNzVCM0VTeW5BNzhWcXluSnI4YjVqRG4yZE9BSlRxR1NXcVY3OHZiaUdLR2NGLUFldjJDQ0NLSTMxMXNNWGfSAWZBVV95cUxQeTVZMGxHbnpabGxQWTRBeHFmZ2hOR2xSRTVlZExEZDIxSnRnaFlkdkFnQ1FEMXlCT3ctVUNubWM2TkFnMjBHQVJ1UFFtNF80V0xZWUxVNzBaSktCRTktRlJmTXRuSUE?oc=5",
-      "source": "SBS 뉴스",
-      "summary": "'한국형 마운자로' 오늘부터 처방…가격은? &nbsp;&nbsp; SBS 뉴스",
-      "pub_iso": "2026-10-29T07:43:13+09:00",
-      "pub_display": "2026-10-29 07:43",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
-      "is_new": true
-    },
-    {
-      "title": "“마운자로 천하에 도전장”···첫 국산 비만약 ‘에페’ 오늘부터 처방 - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vS3llTTNzR0ZNOWdfTXc5M001aGRNbnd6SFJzZWtHZVVaOFRKZHFWZWdwME9yUnYtYlhYdFlpZEdWalFkQW1haW1zanYzRlZDN20wMXo3TGRsZ9IBX0FVX3lxTE9kN2c2dE9CZUEtV0JGbDRUY0hPMjZLeW1zYVpGbHcyM2cyZEdTVWl2UFk4Q3FYTW9WVjI5TXZZdk9zZjg4Qnc1UmpMVElWOENENUpGYU1sbUhLZnFpVnJN?oc=5",
-      "source": "경향신문",
-      "summary": "“마운자로 천하에 도전장”···첫 국산 비만약 ‘에페’ 오늘부터 처방 &nbsp;&nbsp; 경향신문",
-      "pub_iso": "2026-10-29T07:37:00+09:00",
-      "pub_display": "2026-10-29 07:37",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
-      "is_new": false
-    },
-    {
-      "title": "CagriSema Cuts Weight Up to 27% Across Menopause Stages: TMS 2026 - Patient Care Online",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTGxPbkNnZloxU1FFaGpCRllkWFhRcDItanNuRU9uUzdJWVhXSHNlV1R5VWVNUUM5WkFoWEhUaGVuZUlJS0xoWGhRX0dZODlseXB6Q3B2aUhFN3duOWg0YTZ2X0RxN2l0dlZIUF9GM0tnN1pnaERXbUkxeWc0VTZNeTFmQ2Q0S1kwRUZfNkNtUWJoUFdaN3FBM3ZNMDBySkgwRXV4cA?oc=5",
-      "source": "Patient Care Online",
-      "summary": "CagriSema Cuts Weight Up to 27% Across Menopause Stages: TMS 2026 &nbsp;&nbsp; Patient Care Online",
-      "pub_iso": "2026-10-29T07:12:28+09:00",
-      "pub_display": "2026-10-29 07:12",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": true
-    },
-    {
-      "title": "한미약품 비만치료제 ‘에페’ 29일 처방… 위고비보다 40% 저렴 - 주간동아",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03bDFzTkpPank5dDQ5aEg4RF9jcUpyN2VMdXpxRlpjZWZjYU1LYVpMZi1vbF9KYnlVR1dxUEtrMENXeFBCSFZZNjlhaE9rUnIwLTZ6YklYem9tQmU3TWU5Y2l3LWJaenFp?oc=5",
-      "source": "주간동아",
-      "summary": "한미약품 비만치료제 ‘에페’ 29일 처방… 위고비보다 40% 저렴 &nbsp;&nbsp; 주간동아",
-      "pub_iso": "2026-10-29T07:00:02+09:00",
-      "pub_display": "2026-10-29 07:00",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "위고비 처방",
-      "is_new": false
-    },
-    {
-      "title": "국산 첫 비만약 ‘에페’, 마운자로에 도전장…의료기관 본격 처방 - 경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sMWtEVTk4NVFxOTY3VDhhMlVHZzdXZ0xoaHhJdS1LdlZDRGxVbXQ3TnVxejlpU3FMN2VLQXlWWEFwaHVoSG9pTW10X0NZdDU3Vzgtb0ZOX0gyak0?oc=5",
-      "source": "경기일보",
-      "summary": "국산 첫 비만약 ‘에페’, 마운자로에 도전장…의료기관 본격 처방 &nbsp;&nbsp; 경기일보",
-      "pub_iso": "2026-10-29T06:32:29+09:00",
-      "pub_display": "2026-10-29 06:32",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "GLP-1 비만치료제",
-      "is_new": true
-    },
-    {
-      "title": "“마운자로 게 섰거라” 반값 비만 치료제 ‘에페’, 오늘부터 처방 - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4bDlIM0JiOS14LW80dXhOMnkxQVNIcGo2UER2TDloQVI0bHNVajQwMDRYR0R4aW1Vb3huSU9XbDloOVNDYk80bjVBYUh1aVFJ?oc=5",
-      "source": "문화일보",
-      "summary": "“마운자로 게 섰거라” 반값 비만 치료제 ‘에페’, 오늘부터 처방 &nbsp;&nbsp; 문화일보",
-      "pub_iso": "2026-10-29T06:17:51+09:00",
-      "pub_display": "2026-10-29 06:17",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
-      "is_new": true
-    },
-    {
-      "title": "마운자로 반값이라는데…국산 첫 비만약 ‘에페’ 오늘 첫 처방 - 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nSUNTYTlnaUpSMGhaR29tN2pSZzhiX3p0RThzalprUUkxbzVWZFhGQjR2bnJYdDZydzc0eC14QUk0bFlsZWhZUXV6NmJ0aGZyc2F4YTFR?oc=5",
-      "source": "중앙일보",
-      "summary": "마운자로 반값이라는데…국산 첫 비만약 ‘에페’ 오늘 첫 처방 &nbsp;&nbsp; 중앙일보",
-      "pub_iso": "2026-10-29T06:13:11+09:00",
-      "pub_display": "2026-10-29 06:13",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "마운자로 처방",
-      "is_new": true
-    },
-    {
-      "title": "식약처 “비만약 오남용 지정만으론 한계”…처방관리 복지부와 협의 - 뉴스더보이스헬스케어",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hYUk0d2xXNVpfVDFVRDV4SXlXUnpCR1VOamhYbjNDYVlIckJ1aDhOTVdXbWoyNS10TlY2X1dqWWVvNGRqMTF4eVBPakVyNUJDbzl4THNRZnBsZUtzQWFEbXJxVzVkQVJQSWFjODlTRQ?oc=5",
-      "source": "뉴스더보이스헬스케어",
-      "summary": "식약처 “비만약 오남용 지정만으론 한계”…처방관리 복지부와 협의 &nbsp;&nbsp; 뉴스더보이스헬스케어",
-      "pub_iso": "2026-10-29T06:06:00+09:00",
-      "pub_display": "2026-10-29 06:06",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
-      "is_new": false
-    },
-    {
-      "title": "[기자의 눈] 최악과 차악의 사이…약사회 약 배송 딜레마 - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZkJCMUN3Ny1yWWxack54X1JCd1laTWRaX0pHdHlzWTRiZndaOEZmRnh5YTJCWmFwOTZRR2ZINnNpemxGb20yUE1YdDg1d0RvN292QmFn?oc=5",
-      "source": "데일리팜",
-      "summary": "[기자의 눈] 최악과 차악의 사이…약사회 약 배송 딜레마 &nbsp;&nbsp; 데일리팜",
-      "pub_iso": "2026-10-29T06:00:44+09:00",
-      "pub_display": "2026-10-29 06:00",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "대한약사회",
-      "is_new": false
-    },
-    {
-      "title": "비대면 진료 평행선…약 배송 갈등도 여전 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95YlEzdHJnMFFUdkVoNkxrLVYtR1lYUVpyTkE5SGtsclh0RlhyZkRCdUNrSHpweWtvTm5ZY0pKZzE2M1ZxM2R4RTI4U0dodXRjbzlZQmVHeGlHTGNFVkhZ?oc=5",
-      "source": "MTN 머니투데이방송",
-      "summary": "비대면 진료 평행선…약 배송 갈등도 여전 &nbsp;&nbsp; MTN 머니투데이방송",
-      "pub_iso": "2026-10-29T06:00:30+09:00",
-      "pub_display": "2026-10-29 06:00",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "비대면진료 제도화",
-      "is_new": false
-    },
-    {
-      "title": "비대면 진료 평행선…약 배송 갈등도 여전 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vWHFDSlJQTHNtYnFUZkFPTWctQjlQRU5RdHN4MWN1ODBxRXlCemRuVTV1blpmT1B6VmRfNEl0ZHZMMlEwcTg1RnJjZmFGem1BVTJIRWFMVGN4c2tZ?oc=5",
-      "source": "MTN 머니투데이방송",
-      "summary": "비대면 진료 평행선…약 배송 갈등도 여전 &nbsp;&nbsp; MTN 머니투데이방송",
-      "pub_iso": "2026-10-29T06:00:30+09:00",
-      "pub_display": "2026-10-29 06:00",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "비대면진료 제도화",
-      "is_new": true
-    },
-    {
-      "title": "\"공적 시스템 없는 약배송, 안전 공백 메워지나\"…입법 보완에 기대 - 약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3aHo4OUQ5R2pRZUpENU14ZXB2aGZROFJfbmw0a282MmlIZXVoX1FsSUNKdk9EWDZQQVZweDMwcVRiZU50dmx2M0tkd1R5dGNUeVZSaG83SktWWEJwUXZ3T2tFeWVnWW9zUVBaQQ?oc=5",
-      "source": "약사공론",
-      "summary": "\"공적 시스템 없는 약배송, 안전 공백 메워지나\"…입법 보완에 기대 &nbsp;&nbsp; 약사공론",
-      "pub_iso": "2026-10-29T05:55:00+09:00",
-      "pub_display": "2026-10-29 05:55",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "공적 전자처방전",
-      "is_new": true
-    },
-    {
-      "title": "국산 첫 비만약 '에페' 오늘부터 처방…마운자로에 도전 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQOWhQMHZQVkU5Mkl3MFRRVWRlZVBuMHVDTk9jNUdwdjRnZ0NpYVFfVjFaUFFKRlRjWV8xakhFU0RvSno0aEIyRVpuTzhBZGR4OGlFYldKMVlEQknSAWBBVV95cUxPWjhIbVh5cnJnaWVqb3hLdjh5RDMwVVVjRmF6VHVNamF4Z1RvYkFuLXA0NEU2SUpiUXBSRUZGblFnNlZGS1hxeW1zS0FwWUpuclRET3EzOU5zOERxdkdEYlY?oc=5",
-      "source": "연합뉴스",
-      "summary": "국산 첫 비만약 '에페' 오늘부터 처방…마운자로에 도전 &nbsp;&nbsp; 연합뉴스",
-      "pub_iso": "2026-10-29T05:33:00+09:00",
-      "pub_display": "2026-10-29 05:33",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "한미약품 비만 신약",
-      "is_new": false
-    },
-    {
-      "title": "16% of Employers Are Thinking About Cutting Weight-Loss Drug Coverage - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGVwcG0tT2plMVdtOFdNZDN3UlJ6YV9aRG10b3QwN3NpVUFWMFFPcXl2NzZTb3lFNlJaZ2ZYZHVoZmtmT01ENnFkRmxQRjBnSWk1UDE2UXRpUzFjRl8wYW5WV3RBQUphNHBGRTFXellmZzNQLVMxeS1UQ1RzMGNIVTJhWXJ1bnliX0c4aTVfcm5RRW0yLWFzY1BtdzU4VTUtMEZSV2FIc2JBSFVjMUhSdk9R?oc=5",
-      "source": "24/7 Wall St.",
-      "summary": "16% of Employers Are Thinking About Cutting Weight-Loss Drug Coverage &nbsp;&nbsp; 24/7 Wall St.",
-      "pub_iso": "2026-10-29T05:24:00+09:00",
-      "pub_display": "2026-10-29 05:24",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": false
-    },
-    {
-      "title": "All the Medicare Weight Loss Benefits You Can Use Right Now - Everyday Health",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdUdEWWxsOFBrbnJMV20zaGtJNXA5T2w1ZTkzNnFFNGVVNmw0cVQ0QXZrbUp6dE1sbHByTjVTR0lwUmlERmRWd1BkN0UtNEsyM05vNHpnaHNRWG51bHUyWVNJdW5oNDNocFZ4eE1SSVpzeDlpcm04Nw?oc=5",
-      "source": "Everyday Health",
-      "summary": "All the Medicare Weight Loss Benefits You Can Use Right Now &nbsp;&nbsp; Everyday Health",
-      "pub_iso": "2026-10-29T04:22:39+09:00",
-      "pub_display": "2026-10-29 04:22",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "Medicare GLP-1 coverage",
-      "is_new": true
-    },
-    {
-      "title": "Novo loses bid to block Eli Lilly weight-loss drug ads - NJBIZ",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLb3hpcGM5SC1oMzFUQ05zTHEyRzh5NmdpU0JtMlVXN3F1YUVaMDlMWEZ1dzdFMDFnNXMzSlp4UWhyazBPOU5NTkdQMDk1VkNFZ2xIQk81VmVaLUw5ckt0MjFZVVJTdGFieWc?oc=5",
-      "source": "NJBIZ",
-      "summary": "Novo loses bid to block Eli Lilly weight-loss drug ads &nbsp;&nbsp; NJBIZ",
-      "pub_iso": "2026-10-29T02:50:38+09:00",
-      "pub_display": "2026-10-29 02:50",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": true
-    },
-    {
-      "title": "New weight loss drug proves twice as powerful as Ozempic’s highest dosage - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTNWUFlNU25EdzlNa3kzTl9oOXRJVTd0UGg5OE1iRVp1c0tENjd3UHFWVWh3WEhhdDVhdHNLS0JWVFBKN0l4eHdKbll3bGYxOEZXeXkxVTlqOHV6dHVlcmd6OFNKWUo0eDA1aXFYVUtmMUtQeU5SeUJMWXJmcGh3cjQwVkRzZldDMms0NnN0cnBrSzJSWXktb2NkRHNKREU?oc=5",
-      "source": "New York Post",
-      "summary": "New weight loss drug proves twice as powerful as Ozempic’s highest dosage &nbsp;&nbsp; New York Post",
-      "pub_iso": "2026-10-29T02:14:00+09:00",
-      "pub_display": "2026-10-29 02:14",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": false
-    },
-    {
-      "title": "Eli Lilly says retatrutide shows more weight loss compared to Ozempic - thv11.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJRZGVPZjJuZFpZblRCLUZRX2EzZGExb3dTbXpnNURBeE5yTWl4aUZKVHZVU1U3SU94bER1WFEyZUlhX0VIaDIyR2tPZHFRUDJ2bTNkNmhKSGdEZHNUWmdQWnc4S1RIeUdxSU8tMHdPS1I5RjZ0NWZwMXh3TW9UTkc4NU93MGdmOWV5TVlielpZNzBfT2Z4WUZXN1JveFFXRUpZMDZYcGtJZUlFZFhhT1FvMVpuXzQtNFpZT1B5WTUzdUMyNzhob3VB?oc=5",
-      "source": "thv11.com",
-      "summary": "Eli Lilly says retatrutide shows more weight loss compared to Ozempic &nbsp;&nbsp; thv11.com",
-      "pub_iso": "2026-10-29T01:48:00+09:00",
-      "pub_display": "2026-10-29 01:48",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "Eli Lilly says retatrutide shows more weight loss compared to Ozempic - cbs19.tv",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHZnR1pUNFZjeXNEMXVYYTZEMTkwZ2N5TWVfLXZ3NklZcjY1S1kxSFYwMlkyR0ttNDJWZEMwRk1zRjYwdWNhU3d3bGxUVEpBYTlwWmRWWnQzMjBhdHM3OFBGN1A0dVUyNTBSMllMUGhUc2NPZFhyN25WYnFockdpM1M1SG5IaHRuZy1XNWEwaDRuM2w4OTVYMDNsSUk0RzRmeWJtdUdqLThhQUgydlZZYVlGRlJNMkNicUl6TWQ2aXlWd1dvMThMeA?oc=5",
-      "source": "cbs19.tv",
-      "summary": "Eli Lilly says retatrutide shows more weight loss compared to Ozempic &nbsp;&nbsp; cbs19.tv",
-      "pub_iso": "2026-10-29T01:48:00+09:00",
-      "pub_display": "2026-10-29 01:48",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": false
-    },
-    {
-      "title": "Lilly’s ‘triple-G’ drug tops Novo’s Ozempic in diabetes trial - BioPharma Dive",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19wd1NRdjNRRTcwb1VndDlmVlNuZGNRMDBpWXV0aXd0UFFkTnZKb1A0dGJCdHZDd1VZN3hsVkFfcXFobTg2TDRyNVZPQ3paWkhRQWdFMHhyczdoaGlFRzhSdXNKU2pYbGcycEFRS08yaHlDZkEyVE5lUFp5RU41TklaTmN1NGFkWWZoNDdHU0EwNm1pbmszTERXUVQ?oc=5",
-      "source": "BioPharma Dive",
-      "summary": "Lilly’s ‘triple-G’ drug tops Novo’s Ozempic in diabetes trial &nbsp;&nbsp; BioPharma Dive",
-      "pub_iso": "2026-10-29T00:58:29+09:00",
-      "pub_display": "2026-10-29 00:58",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": false
-    },
-    {
-      "title": "Atkins weight loss brand repositioned to reach lapsed GLP-1 users - Food Dive",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOE1pczV5eTVTTjU3Nmt5amxEYm1qcUFZRll2SnlHS0tEZUtOUTVnenE4eVROamJEUUJQUUNtUnhJc2FWSHNncWFVdi02ekFOakI3Ym5TYnk5T2RwWmFsczRMNlotM0hxWUVGR01KemUwVEZsbGUwUE14Vl9kRFZ3MC1B?oc=5",
-      "source": "Food Dive",
-      "summary": "Atkins weight loss brand repositioned to reach lapsed GLP-1 users &nbsp;&nbsp; Food Dive",
-      "pub_iso": "2026-10-29T00:58:07+09:00",
-      "pub_display": "2026-10-29 00:58",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": true
-    },
-    {
-      "title": "Medicare Offers GLP-1 Weight-Loss Drugs for $50 a Month - www.communityvoiceks.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWGxfUEt6T3R2bjFHWUo1aHl1a2hScHdKSjBlOUJLQThCR1VCRDQyTEdUaXRZM1VTaFBmajJYc2Y2ZWhFbFAxcVQ5a0xHRUFlcXJVVDdfUVJoQmJwUDMzRTRNSExobTVrRTNNOEgteWdYQzdtRk5pNXNHUl9ySjFfZWFhM3ZsZw?oc=5",
-      "source": "www.communityvoiceks.com",
-      "summary": "Medicare Offers GLP-1 Weight-Loss Drugs for $50 a Month &nbsp;&nbsp; www.communityvoiceks.com",
-      "pub_iso": "2026-10-29T00:51:38+09:00",
-      "pub_display": "2026-10-29 00:51",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "Medicare GLP-1 coverage",
-      "is_new": false
-    },
-    {
-      "title": "산업약사회, 내달 20일 '산업약사 BD·투자 포럼 및 교류회' 개최 - 히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80NnFxVFlnUk9mWmRRVEZUaldlelc5LWcwajdhdjFRN1RrQS1zNF84bGtmZ19sekpqVERrZXRTTTFuUVZFaHVJMkt6QnRBbjNHYWcwU1NxVkV5dWowWXY2M2NJR2xpd1M1c1JJ?oc=5",
-      "source": "히트뉴스",
-      "summary": "산업약사회, 내달 20일 '산업약사 BD·투자 포럼 및 교류회' 개최 &nbsp;&nbsp; 히트뉴스",
-      "pub_iso": "2026-10-29T00:34:33+09:00",
-      "pub_display": "2026-10-29 00:34",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "대한약사회",
-      "is_new": true
-    },
-    {
-      "title": "GLP-1 insurance coverage: 5 things to know in 2026 - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GUXB6S1F3aWk3N0N3amtrdWJaQmVBWW5VbFVEajdOV0RuNWY0eHZSN1RwTFQxVE15cnhPVWhZNkRweUpIZHFpR1RDa1VYRXJzc01sc2IxTmRCOEo5TVp2T1IxRUo1Mmd2?oc=5",
-      "source": "qz.com",
-      "summary": "GLP-1 insurance coverage: 5 things to know in 2026 &nbsp;&nbsp; qz.com",
-      "pub_iso": "2026-10-28T23:30:11+09:00",
-      "pub_display": "2026-10-28 23:30",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": false
-    },
-    {
-      "title": "\"한약사·창고형약국·성분명처방\"…약사회, 3대 현안 입법 드라이브 - 약업신문",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnhNNlRnakMzc2hLSHZ2N1h1YU5uRFY3SDNQWjN2TUFkWlRnNWNSLWJzaGpyOFhRdzJaTVB5ckJHaVFqZE9SZlFuYmowWEFwR0ZDN3NYdG1URkxHREtzMWdkU0tDUlFIRDR5ZGQtZEdaT1FjRGZwYTN5RUtrWWtadmRjNEo4b2ZYZmFUd2E5MGVKdDhDQ2s4VEswY3otUQ?oc=5",
-      "source": "약업신문",
-      "summary": "\"한약사·창고형약국·성분명처방\"…약사회, 3대 현안 입법 드라이브 &nbsp;&nbsp; 약업신문",
-      "pub_iso": "2026-10-28T23:21:30+09:00",
-      "pub_display": "2026-10-28 23:21",
-      "group_id": "pharm_dispute",
-      "group_label": "약사 vs 한약사 분쟁",
-      "badge": "policy",
-      "keyword": "약사회 한약사",
-      "is_new": true
-    },
-    {
-      "title": "How effective is retatrutide? Eli Lilly weight loss results, Ozempic comparison, side effects, and FDA timeline - Clarin.com",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcmFlTXo0OUN2aHJmTEpXOXVqdkRCWTlzbERNUnJNMHl3bmczdDcxcXhFMEZfX0VPc2EyQnBYYmdmckp3VlZDT2R5SlRzRzV6RjFiX0hmd3ZySGRJZUl2X2ZFdUVXZWF0d3ZJRUZIQU0yNzFjSnRDU1ktekVWUVNYNUtxaEhuaDFOYURYc3Y5OEc5Tk1ISEJRN0hoZXRLdXkzSDU5T18zTXZVM1ZCdlhNb1NwbjQ4QTZVWEFEMGQ5c19QTDRJRUNsamgxT2RHWTdRaTVCaUZRLVZpZndtb1FaOVFpMEFrS19DcXNvMtIB8gFBVV95cUxPWGZMSzVsYlhoaUpYYVJzRXIwUTdUb3VpQlRDU092X3htcDJYWGEwTWpheURzLVVtSFNKVHcwYnNSdzlDNmJVOUpQNUg4dHNyQ0ItZTlzSll6ZTFJV3NEWGkybEVOT1U3R0duajJsZTIxMXZjZTNCbkZRWXFOOUZCSE5lakd2WlhTQmdCVlVKWFJWYlpuQ3Y0ZVNNUUZBa08zcG9fRnFsYkJMREwzVGE2MFNOMUMxb00xMzZSSmtoMUliUEtCY3g3YmVENFdUSnRlYThaM0xNVHA3ZzhPZHZ4QV9VWUFLUDZfWlVGYU5KcVBvdw?oc=5",
-      "source": "Clarin.com",
-      "summary": "How effective is retatrutide? Eli Lilly weight loss results, Ozempic comparison, side effects, and FDA timeline &nbsp;&nbsp; Clarin.com",
-      "pub_iso": "2026-10-28T22:47:57+09:00",
-      "pub_display": "2026-10-28 22:47",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "Lilly’s retatrutide trounces Novo’s Ozempic in diabetes, weight loss - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMExRWFE0M3ljUmUwdmZ5NFRtTUVWbi16c1NWSG1uNk1ja3BYd2JWYVgyQ0N0NkxyZDF1T3pJbFcyUC1LcV84SU9veGpGTks5QmZFTG9QYmEtSlE3TEpkVXJaX2x1MVc0WTZZU2pUa3lqMm55aVdUZ1hnTzBUUGkyMnA5NmNpSFoyRDJ4dkdMVWNTU3hTOFZhd0oxdmw5WWRSd2R3NFA3UUlrNVE?oc=5",
-      "source": "BioSpace",
-      "summary": "Lilly’s retatrutide trounces Novo’s Ozempic in diabetes, weight loss &nbsp;&nbsp; BioSpace",
-      "pub_iso": "2026-10-28T22:06:35+09:00",
-      "pub_display": "2026-10-28 22:06",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "LLY Vs NVO: Lilly’s Retatrutide Beats Novo’s Ozempic In Head-To-Head Trial — Retatrutide More Than Doubles Weight Loss - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjFrVmNjNmFnNk1iLTdEQkg3NnZTMTd6THh6bkRFWGh5S1BSWnZPQ2tnWm1vdnRWeHUzTjJpdVRIWlBCMVhjeVFVMEhDZ0ktTXR5Mk51VU8zNEZSYU14N1luTjdnbTJETmpSNmRnbmotV0U5TE5NbnZFZGw0ZTlvNHZub0ZFLTZDWFpNUXZMbnk0Uzg?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "LLY Vs NVO: Lilly’s Retatrutide Beats Novo’s Ozempic In Head-To-Head Trial — Retatrutide More Than Doubles Weight Loss &nbsp;&nbsp; Yahoo Finance",
-      "pub_iso": "2026-10-28T21:35:59+09:00",
-      "pub_display": "2026-10-28 21:35",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "[AT 현장] 최인영 한미약품 부사장 \"비만치료제, 효능 입증 넘어 접근성 확보해야\" - 아시아타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rRi1pMU5QVzNpQi1ob0U5d1R1QURpb0dTSWNnbGJ3ckxhM3RoWWJBOFZ1U0ZfTE1tdHBYS3RMS1hwOGpYUkgxTExKTFpoNmNJSGZiQ2FiS2g3WUVPemc?oc=5",
-      "source": "아시아타임즈",
-      "summary": "[AT 현장] 최인영 한미약품 부사장 \"비만치료제, 효능 입증 넘어 접근성 확보해야\" &nbsp;&nbsp; 아시아타임즈",
-      "pub_iso": "2026-10-28T21:11:00+09:00",
-      "pub_display": "2026-10-28 21:11",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "한미약품 비만 신약",
-      "is_new": false
-    },
-    {
-      "title": "Lilly’s retatrutide bests Ozempic on blood sugar, weight loss in phase 3 diabetes showdown - Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjBLYTAyUUhUd3FGdWJJUFNxaktuQ3Y2X1kxcEV1OXlRdTJ5amNYZUJybnM2NzV0dl8xUEtvcm0yZVhIN2NpZlRKQ3k5UDc1MTJQamoyNWt0c1lHNnJuWG5lb0xQNzRmTTI5MGtwS05naWJUYjA1NXBPRE9JcXZpLUNQcDNQcTFaUkkxeFQ2SWRhWThyZ3pfV2phUUFxRUI1?oc=5",
-      "source": "Fierce Biotech",
-      "summary": "Lilly’s retatrutide bests Ozempic on blood sugar, weight loss in phase 3 diabetes showdown &nbsp;&nbsp; Fierce Biotech",
-      "pub_iso": "2026-10-28T20:45:58+09:00",
-      "pub_display": "2026-10-28 20:45",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": false
-    },
-    {
-      "title": "Lilly's retatrutide delivered greater A1C reduction and more than double the weight loss of Ozempic's highest approved dose in head-to-head trial - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNV1Fpb2ZEcE9hUG5HamR0SklXalI2WUlNT3l6WnNRby1Bc2tJbnlmdFpGUlotM2Y4dy04TlhENjVtZDI1YXkzTzByRmh6TnFjWTdlVC11S1FjcVhmenR1bVR1U0dQV2tTS1V3ZlpyTlVQb0wwOG9ZallmVXhSWng2NmtHdG9KQjY0d0FWc1JrSlM1M3VLZ0xvX2pMajlMRklaTmpYLWp2V0lwdGd4ZGZVamItOVhscDc1SUljcHdzVURvU3JBb2pDSmVUMTR2LVo1S1JPQURtc3FtWThKYTBYUE9XSGV0ZFgzdHJ3R29TbFE0LWRFcDhwS2xhN2tQMjB3REFZZzVEcmhaYTVzY0xHOG13MlFUX1A0bmZvR1RqdzVvX0laMVE?oc=5",
-      "source": "PR Newswire",
-      "summary": "Lilly's retatrutide delivered greater A1C reduction and more than double the weight loss of Ozempic's highest approved dose in head-to-head trial &nbsp;&nbsp; PR Newswire",
-      "pub_iso": "2026-10-28T20:45:00+09:00",
-      "pub_display": "2026-10-28 20:45",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": true
-    },
-    {
-      "title": "위고비·마운자로 다음은?…'월 1회 사용, 근육 보존' 경쟁 - DongA Science",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNi1NcURqQ3BPOVBSTlZ0RzA4RDZGRFZwZjByUjdqdG13SFN4TWNnRnVLeVJobEp3bGNvaXk5T0NnMEctZE9CX2docm9oM0dNRGZ5TQ?oc=5",
-      "source": "DongA Science",
-      "summary": "위고비·마운자로 다음은?…'월 1회 사용, 근육 보존' 경쟁 &nbsp;&nbsp; DongA Science",
-      "pub_iso": "2026-10-28T20:39:00+09:00",
-      "pub_display": "2026-10-28 20:39",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "GLP-1 비만치료제",
-      "is_new": false
-    },
-    {
-      "title": "Counsel Health launches AI-native weight management program, inks partnership with Lilly Direct - Fierce Healthcare",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzhuckl0M2V6ZjNVaDRvMjJJOFFwNmFGUVc2UUJwQ2FoTEpTMUVfbFRkM1F0NFYxM1NMWElQNU5MSzBLVzRQTHp0QkNPWkJKT2x1eFZHaVk0aWxKSVRmcm42SnB2TjRMdXdYUFZ2cng0dFhrMkZLZ0JLbDZFdkZjbFRtbTZCVk9IbEt5UjdScGJvNFZBUmdORFZ0Rjc5cEZFZGhBOFVoV0dTUElRSXVqRnlJeG5NMFNOWnNKbFFoR1hlR256UUVB?oc=5",
-      "source": "Fierce Healthcare",
-      "summary": "Counsel Health launches AI-native weight management program, inks partnership with Lilly Direct &nbsp;&nbsp; Fierce Healthcare",
-      "pub_iso": "2026-10-28T20:00:00+09:00",
-      "pub_display": "2026-10-28 20:00",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "GLP-1 weight loss 2026",
-      "is_new": false
-    },
-    {
-      "title": "에스티리테일·터치마인드, 고령친화 식품 공동개발 나선다 - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JTm1ta0FINmNrVmFXUnE5ejQ0UFNTckloSHZRSzhUdS1EbGxTclUwNXB0TUhESTd3a3hIMktXS29LLS14ekZTNi1UZ0RPQkdvX20tVWUxTVBJLXJWcnpPQktfbnRCNXI3QXJUSNIBckFVX3lxTE1HNlZQbWlIT2hEclRqdFVvSXBHajd5dGs2OFBNUUlBdXFjSUNaM3g0UnZmSWRVTWI3bU5UcjFzOFBIbEYxby1BLUlteUhxLWx5QnRDMEdXSTNsUm1weERRU0FGbEZORGxicE9DaUI0QXFaQQ?oc=5",
-      "source": "머니투데이",
-      "summary": "에스티리테일·터치마인드, 고령친화 식품 공동개발 나선다 - 머니투데이 &nbsp;&nbsp; 머니투데이",
-      "pub_iso": "2026-10-28T17:19:00+09:00",
-      "pub_display": "2026-10-28 17:19",
-      "group_id": "medfood_dom",
-      "group_label": "메디컬푸드 / 케어푸드 국내",
-      "badge": "dom",
-      "keyword": "고령친화식품",
-      "is_new": true
-    },
-    {
-      "title": "에스티리테일·터치마인드, 고령친화 식품 공동개발 나선다 - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNlZQbWlIT2hEclRqdFVvSXBHajd5dGs2OFBNUUlBdXFjSUNaM3g0UnZmSWRVTWI3bU5UcjFzOFBIbEYxby1BLUlteUhxLWx5QnRDMEdXSTNsUm1weERRU0FGbEZORGxicE9DaUI0QXFaQdIBckFVX3lxTE1HNlZQbWlIT2hEclRqdFVvSXBHajd5dGs2OFBNUUlBdXFjSUNaM3g0UnZmSWRVTWI3bU5UcjFzOFBIbEYxby1BLUlteUhxLWx5QnRDMEdXSTNsUm1weERRU0FGbEZORGxicE9DaUI0QXFaQQ?oc=5",
-      "source": "머니투데이",
-      "summary": "에스티리테일·터치마인드, 고령친화 식품 공동개발 나선다 - 머니투데이 &nbsp;&nbsp; 머니투데이",
-      "pub_iso": "2026-10-28T17:19:00+09:00",
-      "pub_display": "2026-10-28 17:19",
-      "group_id": "medfood_dom",
-      "group_label": "메디컬푸드 / 케어푸드 국내",
-      "badge": "dom",
-      "keyword": "고령친화식품",
-      "is_new": true
-    },
-    {
-      "title": "정은경 \"비대면진료 플랫폼 비만약 환자 셀프처방, 금지할 것\" - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PejkyT3U3TmU5WVFveGl4ZW9EZkp2M0tGRGs2U3gxN3gxX3JrVWpIMkhucjRVVVZ4NDZhN1ZQQk9SOGRTcEROQkRnM19BLU9yY2x3dXFB?oc=5",
-      "source": "데일리팜",
-      "summary": "정은경 \"비대면진료 플랫폼 비만약 환자 셀프처방, 금지할 것\" &nbsp;&nbsp; 데일리팜",
-      "pub_iso": "2026-10-28T17:15:34+09:00",
-      "pub_display": "2026-10-28 17:15",
-      "group_id": "pharm_policy",
-      "group_label": "약사회 정책 (비대면진료·약 배송)",
-      "badge": "policy",
-      "keyword": "비대면진료 제도화",
-      "is_new": true
-    },
-    {
-      "title": "위고비·마운자로 맞서는 한미약품 '에페'···시장 판도 바꿀까 - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UZHVuWnhxajhGS20tOWJjZjhCZGpaVnN1WFBQXzk3X1hpa1ZDUFNMaXoxR0U4Y21VRUdzNWRmWllmSG9RbmpHVTZQLU1Td21jS2t6Tl83aTFBTm5mbVJhZllydEktaHJvRFE?oc=5",
-      "source": "서울파이낸스",
-      "summary": "위고비·마운자로 맞서는 한미약품 '에페'···시장 판도 바꿀까 &nbsp;&nbsp; 서울파이낸스",
-      "pub_iso": "2026-10-28T16:45:41+09:00",
-      "pub_display": "2026-10-28 16:45",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "한미약품 비만 신약",
-      "is_new": true
-    },
-    {
-      "title": "[K비만치료제] 에페는 유해의약품ㆍ오남용우려 예외?...법적 근거 애매한 '통관불허' - 글로벌E",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80SHBMWVZ1cmxaNkU2QmhPTkN3SWRBN0U1Sk03bmlnek5RbG9TRkxtQjVSN2xuM3hZYVRPby1JWER2MHBTNzNGMGVZMmY2VXc1dFdwMnNTTzQ4OXF5SkJkOW1OMGc3ZjUxblZJ0gFvQVVfeXFMT2ZDT3B3WTdKbDBPQWlzOGw4YXJkaVdrY0lpOUtVcVBFWXpTRDZGNTlSNkc4bnd0aFZQTF9UYVNYdzFUUlJtcGM1UUtCdVJCenhMTy1LM3NhWHZEazc5NTJUTmRfSkRFcTdVeEpkS3lj?oc=5",
-      "source": "글로벌E",
-      "summary": "[K비만치료제] 에페는 유해의약품ㆍ오남용우려 예외?...법적 근거 애매한 '통관불허' &nbsp;&nbsp; 글로벌E",
-      "pub_iso": "2026-10-28T16:43:56+09:00",
-      "pub_display": "2026-10-28 16:43",
-      "group_id": "glp1_dom",
-      "group_label": "GLP-1 비만치료제 국내",
-      "badge": "dom",
-      "keyword": "오남용 우려 의약품 비만치료제",
-      "is_new": false
-    },
-    {
-      "title": "Lilly's retatrutide outshines Ozempic on weight loss, blood sugar control in trial - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0hwalh5b1g1NFZERG9jUUhSdzNwWHN1RHgyd2JwLXFKRHotc3l5S1JJZ3lpNHJYdGFpb2M1dG8zNzhfeXNjd0ZRUHN2bklUNlo1S05iVjZsbjhUQzlsMUJyLXVCSlNjamtTY2tWRVl3aVhXcXdnc3pEY0tFQ2JrYXdBTFJ1SGlSenllamh2M0JJNTIzQ1Y0WVhuamtIODBGRkFXbzZxRnAxclFvREp6V0pxaFVabnpXZTBQQ2xTTFlGaGlDcFZxMQ?oc=5",
-      "source": "Reuters",
-      "summary": "Lilly's retatrutide outshines Ozempic on weight loss, blood sugar control in trial &nbsp;&nbsp; Reuters",
-      "pub_iso": "2026-10-28T16:00:00+09:00",
-      "pub_display": "2026-10-28 16:00",
-      "group_id": "glp1_intl",
-      "group_label": "GLP-1 글로벌 트렌드",
-      "badge": "intl",
-      "keyword": "retatrutide Eli Lilly",
-      "is_new": false
-    },
-    {
-      "title": "비만약 확산에 식품·의류 소비 패턴 바뀐다 - 미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81Tm5lbWFrVC1vM3pwMHdyWi1VUWRyeC1oYjlaa25teXFZUmhOMVZZZmtUbnZNMnFnNUcxdWh1T1NTMjVkNXNOMlpkcEJ3LXozSTZaMkNhWFJJa3ROQmV3NFZB?oc=5",
-      "source": "미주중앙일보",
-      "summary": "비만약 확산에 식품·의류 소비 패턴 바뀐다 &nbsp;&nbsp; 미주중앙일보",
-      "pub_iso": "2026-10-28T16:00:00+09:00",
-      "pub_display": "2026-10-28 16:00",
-      "group_id": "glp1_food_impact",
-      "group_label": "GLP-1이 식품업계에 미치는 영향",
-      "badge": "intl",
-      "keyword": "GLP-1 단백질 식품",
       "is_new": false
     }
   ]
