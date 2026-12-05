@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>이슈 리서치 리포트 — GLP-1 · 메디컬푸드 · 약사/한약사 — 2026-12-05 15:59</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f0f2f5; color: #222; font-size: 14px; line-height: 1.6; }
+.top-bar { background: linear-gradient(135deg, #1a237e, #283593); color: #fff;
+  padding: 24px 32px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.top-bar h1 { font-size: 22px; font-weight: 700; }
+.top-bar .meta { font-size: 12px; opacity: .85; margin-left: auto; }
+.container { max-width: 1280px; margin: 0 auto; padding: 24px; }
+
+/* Date Filter Tabs */
+.date-tabs { background: #fff; border-radius: 10px; padding: 14px 18px; margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07); position: sticky; top: 0; z-index: 50; }
+.date-tabs h3 { font-size: 13px; color: #444; margin-bottom: 10px;
+  display: flex; align-items: center; gap: 6px; }
+.date-tabs h3 .filter-info { margin-left: auto; font-size: 11px; color: #888; font-weight: 400; }
+.date-tab-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.date-tab { padding: 7px 14px; border: 1px solid #ddd; background: #fff; border-radius: 6px;
+  cursor: pointer; font-size: 12px; font-weight: 600; transition: .15s; font-family: inherit;
+  display: inline-flex; align-items: center; gap: 6px; color: #333; }
+.date-tab:hover { background: #e8eaf6; border-color: #9fa8da; }
+.date-tab.active { background: #1a237e; color: #fff; border-color: #1a237e; }
+.date-tab .tab-cnt { background: rgba(0,0,0,.08); padding: 1px 7px; border-radius: 8px;
+  font-size: 10px; font-weight: 700; }
+.date-tab.active .tab-cnt { background: rgba(255,255,255,.25); color: #fff; }
+.date-tab.today { border-color: #e53935; color: #e53935; }
+.date-tab.today.active { background: #e53935; color: #fff; border-color: #e53935; }
+.date-tab.today .tab-cnt { background: rgba(229,57,53,.12); color: #e53935; }
+.date-tab.today.active .tab-cnt { background: rgba(255,255,255,.25); color: #fff; }
+
+/* TOC */
+.toc { background: #fff; border-radius: 10px; padding: 18px 24px; margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07); }
+.toc h3 { font-size: 14px; margin-bottom: 10px; color: #444; }
+.toc ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px; }
+.toc li a { display: block; padding: 8px 12px; background: #f5f5f5; border-radius: 6px;
+  text-decoration: none; color: #333; font-size: 13px; font-weight: 600; transition: .15s; }
+.toc li a:hover { background: #1a237e; color: #fff; }
+.toc li a .cnt { float: right; background: #1a237e; color: #fff; font-size: 11px;
+  padding: 1px 7px; border-radius: 8px; }
+.toc li a:hover .cnt { background: #fff; color: #1a237e; }
+
+/* KPI */
+.summary-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px; margin-bottom: 18px; }
+.kpi-card { background: #fff; border-radius: 10px; padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07); border-left: 4px solid #1a237e; }
+.kpi-card.red { border-left-color: #e53935; }
+.kpi-card.green { border-left-color: #43a047; }
+.kpi-card.amber { border-left-color: #fb8c00; }
+.kpi-num { font-size: 22px; font-weight: 700; color: #1a237e; }
+.kpi-card.red .kpi-num { color: #e53935; }
+.kpi-card.green .kpi-num { color: #43a047; }
+.kpi-card.amber .kpi-num { color: #fb8c00; }
+.kpi-label { font-size: 12px; color: #666; margin-top: 4px; }
+
+/* Section */
+.section { background: #fff; border-radius: 10px; margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.06); overflow: hidden; }
+.section-header { padding: 14px 22px; font-size: 16px; font-weight: 700;
+  background: linear-gradient(90deg, #f5f7ff, #fff); border-bottom: 1px solid #e8eaed;
+  display: flex; align-items: center; gap: 8px; }
+.section-header .badge { background: #1a237e; color: #fff; font-size: 11px;
+  padding: 3px 9px; border-radius: 10px; font-weight: 600; }
+.badge.intl { background: #1565c0; }
+.badge.dom { background: #e53935; }
+.badge.policy { background: #fb8c00; }
+.section-header .meta { font-size: 11px; color: #666; margin-left: auto; font-weight: 400; }
+.section-body { padding: 18px 22px; }
+
+/* Article cards */
+.articles { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.article-card { border: 1px solid #e8eaed; border-radius: 8px; padding: 12px 16px;
+  background: #fafbfc; transition: .15s; position: relative; }
+.article-card:hover { background: #f5f7ff; border-color: #c5cae9; }
+.article-card.new { border-left: 3px solid #e53935; background: #fff8f8; }
+.article-card.new::before { content: 'NEW'; position: absolute; top: 8px; right: 12px;
+  background: #e53935; color: #fff; font-size: 10px; padding: 2px 8px; border-radius: 4px;
+  font-weight: 700; }
+.article-title { font-size: 14px; font-weight: 700; margin-bottom: 5px; line-height: 1.4;
+  padding-right: 50px; }
+.article-title a { color: #1a237e; text-decoration: none; }
+.article-title a:hover { text-decoration: underline; }
+.article-meta { font-size: 11px; color: #777; margin-bottom: 6px;
+  display: flex; gap: 10px; flex-wrap: wrap; }
+.article-meta .src { font-weight: 600; color: #1565c0; }
+.article-meta .kw { background: #e8eaf6; color: #1a237e; padding: 1px 7px;
+  border-radius: 4px; font-weight: 600; font-size: 10px; }
+.article-summary { font-size: 13px; color: #444; }
+
+.empty { padding: 20px; text-align: center; color: #888; font-size: 13px; }
+
+.footer { text-align: center; color: #888; font-size: 11px; padding: 24px; margin-top: 20px; }
+
+/* ─── Keyword Editor ─── */
+.edit-fab { position: fixed; bottom: 24px; right: 24px; z-index: 100;
+  background: #1a237e; color: #fff; border: none; border-radius: 50px;
+  padding: 14px 22px; font-size: 14px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 4px 12px rgba(26,35,126,.4); transition: .2s;
+  font-family: 'Noto Sans KR', sans-serif; }
+.edit-fab:hover { background: #283593; transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(26,35,126,.5); }
+
+.modal-backdrop { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,.5); z-index: 200; align-items: center; justify-content: center;
+  padding: 20px; }
+.modal-backdrop.show { display: flex; }
+.modal { background: #fff; border-radius: 12px; max-width: 900px; width: 100%;
+  max-height: 90vh; display: flex; flex-direction: column; overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+.modal-header { padding: 18px 24px; background: linear-gradient(135deg, #1a237e, #283593);
+  color: #fff; display: flex; align-items: center; gap: 12px; }
+.modal-header h2 { font-size: 18px; font-weight: 700; flex: 1; }
+.modal-close { background: rgba(255,255,255,.2); color: #fff; border: none;
+  width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-size: 16px; }
+.modal-close:hover { background: rgba(255,255,255,.35); }
+.modal-body { padding: 20px 24px; overflow-y: auto; flex: 1; background: #f8f9fa; }
+.modal-footer { padding: 16px 24px; background: #fff; border-top: 1px solid #e8eaed;
+  display: flex; gap: 10px; justify-content: flex-end; align-items: center; flex-wrap: wrap; }
+
+.notice { background: #fff8e1; border-left: 4px solid #fbc02d; padding: 12px 16px;
+  border-radius: 6px; font-size: 12px; color: #6d4c1c; margin-bottom: 14px; line-height: 1.6; }
+.notice strong { color: #f57f17; }
+.notice code { background: #fff; padding: 1px 5px; border-radius: 3px; font-family: monospace; }
+
+.group-card { background: #fff; border: 1px solid #e8eaed; border-radius: 8px;
+  margin-bottom: 12px; overflow: hidden; }
+.group-head { padding: 12px 16px; background: linear-gradient(90deg, #f5f7ff, #fff);
+  display: flex; align-items: center; gap: 8px; cursor: pointer;
+  border-bottom: 1px solid #e8eaed; }
+.group-head .toggle { font-size: 12px; transition: .2s; }
+.group-head.open .toggle { transform: rotate(90deg); }
+.group-head .gname { flex: 1; font-weight: 700; font-size: 14px; color: #1a237e; }
+.group-head .gmeta { font-size: 11px; color: #666; }
+.group-body { padding: 14px 16px; display: none; }
+.group-card.open .group-body { display: block; }
+
+.field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px; margin-bottom: 12px; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label { font-size: 11px; font-weight: 600; color: #666; }
+.field input, .field select { padding: 6px 10px; border: 1px solid #ccc; border-radius: 5px;
+  font-size: 13px; font-family: inherit; }
+.field input:focus, .field select:focus { outline: none; border-color: #1a237e; }
+
+.kw-list { display: flex; flex-direction: column; gap: 5px; margin-bottom: 8px; }
+.kw-item { display: flex; gap: 6px; align-items: center; }
+.kw-item input { flex: 1; padding: 5px 9px; border: 1px solid #ddd; border-radius: 5px;
+  font-size: 12px; font-family: inherit; }
+.kw-item button { background: #ffebee; color: #c62828; border: none; border-radius: 4px;
+  padding: 5px 9px; cursor: pointer; font-size: 11px; font-weight: 700; }
+.kw-item button:hover { background: #ffcdd2; }
+
+.btn { padding: 8px 14px; border: 1px solid #ddd; border-radius: 6px; background: #fff;
+  cursor: pointer; font-size: 12px; font-weight: 600; font-family: inherit; transition: .15s; }
+.btn:hover { background: #f5f5f5; }
+.btn.primary { background: #1a237e; color: #fff; border-color: #1a237e; }
+.btn.primary:hover { background: #283593; }
+.btn.danger { background: #fff; color: #c62828; border-color: #ef9a9a; }
+.btn.danger:hover { background: #ffebee; }
+.btn.small { padding: 4px 10px; font-size: 11px; }
+
+@media (max-width: 600px) {
+  .modal { max-height: 95vh; }
+  .modal-header h2 { font-size: 15px; }
+}
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <h1>📊 이슈 리서치 리포트 — GLP-1 · 메디컬푸드 · 약사/한약사</h1>
+  <span class="meta">최근 7일 · 갱신 2026-12-05 15:59 KST</span>
+</div>
+<div class="container">
+
+<div class="summary-row">
+<div class="kpi-card"><div class="kpi-num">252</div><div class="kpi-label">최근 7일 수집 기사</div></div>
+<div class="kpi-card red"><div class="kpi-num">150</div><div class="kpi-label">신규 (직전 실행 대비)</div></div>
+<div class="kpi-card amber"><div class="kpi-num">8</div><div class="kpi-label">키워드 그룹</div></div>
+<div class="kpi-card green"><div class="kpi-num">15:59</div><div class="kpi-label">갱신 시각 (KST)</div></div>
+</div>
+<div class="date-tabs">
+<h3>📅 발행일 필터 <span class="filter-info">탭 클릭 시 해당 날짜 기사만 표시</span></h3>
+<div class="date-tab-row">
+<button class="date-tab active" data-date="all">전체 <span class="tab-cnt">252</span></button>
+<button class="date-tab today" data-date="2026-12-05">오늘 (12/05) <span class="tab-cnt">15</span></button>
+<button class="date-tab" data-date="2026-12-04">어제 (12/04) <span class="tab-cnt">44</span></button>
+<button class="date-tab" data-date="2026-12-03">12/3 (12/03) <span class="tab-cnt">27</span></button>
+<button class="date-tab" data-date="2026-12-02">12/2 (12/02) <span class="tab-cnt">41</span></button>
+<button class="date-tab" data-date="2026-12-01">12/1 (12/01) <span class="tab-cnt">47</span></button>
+<button class="date-tab" data-date="2026-11-30">11/30 (11/30) <span class="tab-cnt">49</span></button>
+<button class="date-tab" data-date="2026-11-29">11/29 (11/29) <span class="tab-cnt">25</span></button>
+<button class="date-tab" data-date="2026-11-28">11/28 (11/28) <span class="tab-cnt">4</span></button>
+</div></div>
+<div class="toc"><h3>📑 그룹 목차</h3><ul>
+<li><a href="#sec-glp1_dom">GLP-1 비만치료제 국내<span class="cnt">96</span></a></li>
+<li><a href="#sec-glp1_intl">GLP-1 글로벌 트렌드<span class="cnt">37</span></a></li>
+<li><a href="#sec-glp1_side">GLP-1 부작용·임상 리스크<span class="cnt">4</span></a></li>
+<li><a href="#sec-glp1_food_impact">GLP-1이 식품업계에 미치는 영향<span class="cnt">1</span></a></li>
+<li><a href="#sec-medfood_dom">메디컬푸드 / 케어푸드 국내<span class="cnt">34</span></a></li>
+<li><a href="#sec-medfood_intl">메디컬푸드 글로벌<span class="cnt">6</span></a></li>
+<li><a href="#sec-pharm_dispute">약사 vs 한약사 분쟁<span class="cnt">20</span></a></li>
+<li><a href="#sec-pharm_policy">약사회 정책 (비대면진료·약 배송)<span class="cnt">54</span></a></li>
+</ul></div>
+<div class="section" id="sec-glp1_dom">
+<div class="section-header"><span class="badge dom">DOM</span>GLP-1 비만치료제 국내<span class="meta">96건 · 신규 65건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ERlNBemhTZWZGa3BXT1dfUVpTNWo5LTg0X09LR3BJOHVlbWhVMkFfaWVnWjMyTTFkUjA0UUJfUWg5NnJGYU9ZeVZMaGZISG9s?oc=5" target="_blank" rel="noopener">식약처, 비만약 불법 판매 광고 게시물 92건 적발 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-05 13:35</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">식약처, 비만약 불법 판매 광고 게시물 92건 적발 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBjaUZvWW1OX2RsUTE0aXd0emZZOUJXeE5aZmU0eEJSYm5QS1dqb25Md1dXZXBfQ3J2SVpoZzhqMUNHcmpaczZZOGdJMXlHZFNhVmNBUjVWQzhMSDlPdDRubWE3b1lPUWtSeXd0RmhNckRQd3fSAXNBVV95cUxQY2lGb1ltTl9kbFExNGl3dHpmWTlCV3hOWmZlNHhCUmJuUEtXam9uTHdXV2VwX0NydklaaGc4ajFDR3JqWnM2WThnSTF5R2RTYVZjQVI1VkM4TEg5T3Q0bm1hN29ZT1FrUnl3dEZoTXJEUHd3?oc=5" target="_blank" rel="noopener">‘스시자로’ 막히자 ‘마라자로’…3배 비싼 약값에 국경 넘는다 - 시사저널</a></div>
+<div class="article-meta"><span class="src">시사저널</span> <span>2026-12-05 13:06</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">‘스시자로’ 막히자 ‘마라자로’…3배 비싼 약값에 국경 넘는다 &amp;nbsp;&amp;nbsp; 시사저널</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHS0VsaW53ZmZjY0VyUDNEYTlkNTFKY2t4UGdPMTUzakpBRXloQU42UGlJakl2WHdOc0dkbk1VT3U5SlVoeDFjcDBXZEhTSUI3c0ZuQ2o1QXU0bmc?oc=5" target="_blank" rel="noopener">마운자로 제조사, ‘한국인 원정구매’에 “일본 당뇨환자 공급부담 우려” - KBS 뉴스</a></div>
+<div class="article-meta"><span class="src">KBS 뉴스</span> <span>2026-12-05 08:24</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">마운자로 제조사, ‘한국인 원정구매’에 “일본 당뇨환자 공급부담 우려” &amp;nbsp;&amp;nbsp; KBS 뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEc3UWNKN2wtek1GeTYzNWEyMTNBSW1nVUxudnRvek1jRGNZNTNuSHNsdDJFaDBRY2pzaTdkcVc0SkFFTjMyeW40V2QzcWhVR1U2MFlQaDBOdm5FSEc5NHRhbGZNSU1iZkNRQlF6S01lSDdXa2lUbmdIaHFrNTNUSW0wa0ttRUZPemoxdmk5Yw?oc=5" target="_blank" rel="noopener">‘스시자로’ 일본서 사올 때... 3만원 아끼려다 낭패 본다 - 조선일보</a></div>
+<div class="article-meta"><span class="src">조선일보</span> <span>2026-12-05 08:08</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">‘스시자로’ 일본서 사올 때... 3만원 아끼려다 낭패 본다 &amp;nbsp;&amp;nbsp; 조선일보</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1aMlRXbWlJbTI3dkwtWm5HTElKcmpQN1J5QzVZU1lYaXRYUll6SVBZZHE2eTBycWF6a09BZk9TUlJscWdOSDJDcVVxWHJpMjFfU0d0NEFvWldHY2w4RlFRM0dxdERKUnVzNl9Z?oc=5" target="_blank" rel="noopener">위고비·마운자로 반입 열렸지만... 사후관리는 사각지대? - 히트뉴스</a></div>
+<div class="article-meta"><span class="src">히트뉴스</span> <span>2026-12-05 06:12</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">위고비·마운자로 반입 열렸지만... 사후관리는 사각지대? &amp;nbsp;&amp;nbsp; 히트뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQWZhWGE5LUd4ZGdCMWtxbHB3NzNycVhZYmdzeF9DampEMkFTTTQ4c3hST3RFRWIzLXpBaTRJLXZDS3BEWnV6NmUtSEROS2xpc3A4RGxtcVUtOU1ac2JaRHJCaGQtWlBBZHRtdw?oc=5" target="_blank" rel="noopener">비만주사·식욕억제제 병용, DUR 주의정보 12월 고시 전망 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-05 05:51</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">비만주사·식욕억제제 병용, DUR 주의정보 12월 고시 전망 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KRWZoM3VpNTZxSF9ROTk1VHJfNzF6SzB2d3VZcHpBeFRIWTlwenVEV1Jjd04wT01CbGx2NnhwUzF4ZHVYT25FSmlhcW5mM1FFU29n?oc=5" target="_blank" rel="noopener">한미 비만신약 &#x27;에페&#x27; 의원에 우선 유통…약국엔 연말 공급 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-05 05:40</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미 비만신약 &#x27;에페&#x27; 의원에 우선 유통…약국엔 연말 공급 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1XXzUzNEE1eDdYYzhJTjFieWNPQTlha3dFTGJCZERPTjF0Q0xQeU9nXzV6d1loTmdGamNjT194VXBwMERiMzJfMnhWUTFZQlNKLUFMMkxoVW1HQlRfeEpuaGxFUlZ3ZVAtcE1HcmNCSXk?oc=5" target="_blank" rel="noopener">마운자로 처방·원내 판매의 법적 쟁점 - 메디칼타임즈</a></div>
+<div class="article-meta"><span class="src">메디칼타임즈</span> <span>2026-12-04 23:10</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">마운자로 처방·원내 판매의 법적 쟁점 &amp;nbsp;&amp;nbsp; 메디칼타임즈</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1FTFMzaEJWbkdFZ3lVNFJZV1BiOGdSWGtQNXlfVHI5OHhKSEdVMjhWNE1vMGxHZHVxa2VnV1gxbEZNWklpd3dxcGhFLXgzNU9pS0Vpa0pFWDlkZmQ0Mm9RNFhSQ0N1b1UwcS1Jdw?oc=5" target="_blank" rel="noopener">위고비·마운자로 반년 처방 186만건…안전관리 강화해야 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-04 16:05</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">위고비·마운자로 반년 처방 186만건…안전관리 강화해야 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9PV2Z4aGVFUDhfNnZfTTFReWdtbEdhLXg3c2RmTWdac2dFYmNFV1h2S1FEX29qNXJYWmtMclFORTI0OFpGVFdDbFlTZEpTQ2dLdF9yMWFQSndKVlJzUDNxdS1SaWRwVmg2anZaMg?oc=5" target="_blank" rel="noopener">GLP-1 비만치료제 사용 이후에도 중요한 체중관리…부작용 살피고 건강한 생활습관 이어가야 - 바이오타임즈</a></div>
+<div class="article-meta"><span class="src">바이오타임즈</span> <span>2026-12-04 14:23</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">GLP-1 비만치료제 사용 이후에도 중요한 체중관리…부작용 살피고 건강한 생활습관 이어가야 &amp;nbsp;&amp;nbsp; 바이오타임즈</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZFRpOFhsQllCOUVCdFFzcy1hOEg4d0JnWE5ULUlTYm1vVzZjdmhaSHVuTkFjS05mMFhFb3F1YXBGR2FaUjZ6UGtiVUJiSHh5ZkhCYmN0dGhmQzV3OWZjOFc4SlRsczFwSXowcDdn?oc=5" target="_blank" rel="noopener">“온라인서 비만치료제 사지 마세요”…식약처, 불법 판매 92건 적발 - 팜이데일리</a></div>
+<div class="article-meta"><span class="src">팜이데일리</span> <span>2026-12-04 10:27</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">“온라인서 비만치료제 사지 마세요”…식약처, 불법 판매 92건 적발 &amp;nbsp;&amp;nbsp; 팜이데일리</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBkUExhNlkza1NFY3ZEN0R4WktveTl0S1hXbXM2RkM3ZVRwczZXMkdoc2ZHa3RKVTAxZ1VQbjNWQUpBbklRR29pekdTYjJyQlpuUEFkdEMtLUFvM1hxbTFZOVA3TTAtZmNGZElZ0gFvQVVfeXFMTkxPdnRCQkNXUHEyMkpTNmQ0ejd4R0x2WDgzTXFEZl80Xy14a1VNT3lhRFYxVkJvbmVmbnZtN25QNmFqUjNHd195eGxLWldhWXA0cHM1RmxndEdDMzhLTXB1Y2plakRjbVlmclNJM01v?oc=5" target="_blank" rel="noopener">식약처, GLP-1 비만치료제 불법유통 단속 강화 - e-의료정보</a></div>
+<div class="article-meta"><span class="src">e-의료정보</span> <span>2026-12-04 09:58</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">식약처, GLP-1 비만치료제 불법유통 단속 강화 &amp;nbsp;&amp;nbsp; e-의료정보</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRFZ0Yi14ZGNVVUpsbzNIZGdlWjktRDlZaTBENmxhYnBWQTlDS2V4NGlpUkw4ZXJfaUFvclZhaFBkNEhrNzM0VEM4aXh4SDR6Zm43Z2dsQmxoRWc?oc=5" target="_blank" rel="noopener">비만치료제 국내 재판매 불법 게시물 92건 적발 - KBS 뉴스</a></div>
+<div class="article-meta"><span class="src">KBS 뉴스</span> <span>2026-12-04 09:10</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">비만치료제 국내 재판매 불법 게시물 92건 적발 &amp;nbsp;&amp;nbsp; KBS 뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TVRMenAtOWdrVU9xVkZuX1ZKWlhIYUdRX1NnUUEyeENiVERyeU9ia1pDVFBadlYzUUhZczBEdUlmZnp6WkJsT1hNblRmVGJWcmV1bl9UMmdXdDDSAWBBVV95cUxOTWJPRjZxdmsxTnBXMEZhNVl2bjdGczlNUDZoZ3RaZURmTUd1UG95R19YZEc5Y0JPQ241bExnNjB0Zmw0SGhkZkxJdkltdmV0Y0FWc1Zta19mcXNzcWxmTnc?oc=5" target="_blank" rel="noopener">&#x27;스시자로&#x27; 국내 재판매 등 비만약 불법판매 게시물 92건 적발 - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-12-04 08:41</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">&#x27;스시자로&#x27; 국내 재판매 등 비만약 불법판매 게시물 92건 적발 &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVTlvRmdLNS1PYl95azFEZGNqSEJTMHFMSDBxQUZhUmxMa1o1Z2E0N1ZnV1lsLUNIZGpBb25EM3dGMW13aVF1MDRxTi1XSWttMFhzdzRKenQxdw?oc=5" target="_blank" rel="noopener">지아이이노베이션 “GLP-1에 항염증 기능까지”… MASH 차세대 치료제 美 물질특허 등록 - 한국경제</a></div>
+<div class="article-meta"><span class="src">한국경제</span> <span>2026-12-04 08:30</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">지아이이노베이션 “GLP-1에 항염증 기능까지”… MASH 차세대 치료제 美 물질특허 등록 &amp;nbsp;&amp;nbsp; 한국경제</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE02cEpRMFJXbGpNbEZTSWk3SEdwVm92OGd6VkFESWJrdkNGeUJHejlJQklwa0xDUTJKbzBtcmpRNUp0UzVIem8teEQwQjFpc19fazhOUjk4eXd6SUg5SG1RQzJvWjBxNU5MZHc?oc=5" target="_blank" rel="noopener">유명 비만치료제 불법유통 &#x27;끝까지 추적&#x27; - 의학신문</a></div>
+<div class="article-meta"><span class="src">의학신문</span> <span>2026-12-04 08:14</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">유명 비만치료제 불법유통 &#x27;끝까지 추적&#x27; &amp;nbsp;&amp;nbsp; 의학신문</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0MFRGYlFpcG9xZFdpekdvNnZqMUdIUEwwemZjckRoTDZKT2RfZTIzUTk3SEVwNWhxLXhRSHl1TXEzODF1ZUVqb09OMFNaSlI2S3RGNGkwVW1FVVFVTUU1RWVQS21FZw?oc=5" target="_blank" rel="noopener">GLP-1 비만치료제 불법판매·광고 92건 적발…사업자등록증 도용까지 - 푸드투데이</a></div>
+<div class="article-meta"><span class="src">푸드투데이</span> <span>2026-12-04 08:05</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">GLP-1 비만치료제 불법판매·광고 92건 적발…사업자등록증 도용까지 &amp;nbsp;&amp;nbsp; 푸드투데이</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE84M0Q4RXM1bGE4Z19xQXItVWFJZm83RVEwSTVvVkxvdzRnZ0szUVAxTURaMFFtNGJVTEZqQTdWQ3hqOUpicGRidUV6MndORFJJVnFLM2Uydm9IUHJpR3lZdjdrV0R3QW5maXNYdVp3?oc=5" target="_blank" rel="noopener">[단독]한미약품 비만치료제 ‘에페’ 후속 특허 거절…재심으로 수익성 하락 막을까 - 팜이데일리</a></div>
+<div class="article-meta"><span class="src">팜이데일리</span> <span>2026-12-04 07:05</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">[단독]한미약품 비만치료제 ‘에페’ 후속 특허 거절…재심으로 수익성 하락 막을까 &amp;nbsp;&amp;nbsp; 팜이데일리</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DNEtmUzRLRHBCU3duRnJvNEpTaF9rWE1Fb0ZFeS04dWtaRGN3aVFMbFN5aVJBMXpsdnYycE53a0RNcnc4bkF1R1NNRTAyXzRSMEhnMG54aGtJazgwZ3lJSg?oc=5" target="_blank" rel="noopener">[비만약 광풍의 그늘]③&quot;치료 문턱 낮추되 과잉 처방 막아야&quot; - 아시아경제</a></div>
+<div class="article-meta"><span class="src">아시아경제</span> <span>2026-12-04 06:32</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">[비만약 광풍의 그늘]③&quot;치료 문턱 낮추되 과잉 처방 막아야&quot; &amp;nbsp;&amp;nbsp; 아시아경제</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1saHZ5VjhxZjNLc2FRbUt1ZFhIUnNKSExYWDRxVFRZTEo2Q2lBWW9UMGg2ZGhWY09lXzcxMERNYXhOTnFEOXpHV0xzckh3ZXJaTFlqRzZjVDdqbzhUUml4ZEUzU3d0dzRnZDhKYw?oc=5" target="_blank" rel="noopener">한눈에 보는 한미약품 2027년 임상 캘린더...글로벌 신약 성과 가늠자는 - 팜뉴스</a></div>
+<div class="article-meta"><span class="src">팜뉴스</span> <span>2026-12-04 05:59</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한눈에 보는 한미약품 2027년 임상 캘린더...글로벌 신약 성과 가늠자는 &amp;nbsp;&amp;nbsp; 팜뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VVXkyc3FnQk92aXR0RHNCR2FUUGpWV1FLeTBmSDRXV1hWWk10cGJWeC1ILU1CU1hZcTJLWVJaVnAxMUxnYS1md0tvM1IzcjcydzdTYWV0ZHFhUFhXVkxFQnA0dXE?oc=5" target="_blank" rel="noopener">GLP-1 비만치료제, 시력 상실 위험 경고 추가 - 라디오코리아</a></div>
+<div class="article-meta"><span class="src">라디오코리아</span> <span>2026-12-04 01:29</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">GLP-1 비만치료제, 시력 상실 위험 경고 추가 &amp;nbsp;&amp;nbsp; 라디오코리아</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFB0QjRFdUFCLV8ydmF0TnBIVHJuZGxuQUVYal9zamtPNkdHZ3EtdWZ2UUFFYnloV0NYT21qc3A2ajk0WEZSQ1gtNE1kNGlXWHFIa2FUZGUwWk5mLTE3aFVyWE5BMXE5VUhQanl4TA?oc=5" target="_blank" rel="noopener">日, 먹는 비만 치료제 ‘폰데이오’ 승인 예정…GLP-1 계열 비만 치료제 최초 - 재팬코리아데일리</a></div>
+<div class="article-meta"><span class="src">재팬코리아데일리</span> <span>2026-12-03 18:16</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">日, 먹는 비만 치료제 ‘폰데이오’ 승인 예정…GLP-1 계열 비만 치료제 최초 &amp;nbsp;&amp;nbsp; 재팬코리아데일리</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TbDlzMjdFbkhjSWJxRGRrbmIwOU5hYnpBQkx1bWdsZnYtM1dibE5jSnZWc1hWelk4bVBVTG9Nd0drZHd3NlctVEF6MmlveTZ5NjExMFo3cUpndDB2OTNn?oc=5" target="_blank" rel="noopener">日 마운자로 처방 제한…국내 제품 가격 내리나 [비만약 반입, 그 이후 ③] - MTN 머니투데이방송</a></div>
+<div class="article-meta"><span class="src">MTN 머니투데이방송</span> <span>2026-12-03 17:43</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">日 마운자로 처방 제한…국내 제품 가격 내리나 [비만약 반입, 그 이후 ③] &amp;nbsp;&amp;nbsp; MTN 머니투데이방송</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9SNTlpYUp2VjZhTERpcEJEdHhGV3JKdUJTajdIT1p2dEhJejB5RHRtWDVmRUZ1SEpfSlFvWXV5ekRGa0IxVlhOQlZtSU1hVExRdDUtU0hxZnVMaXBQXzl3TTByTjFkWFdzdXJz0gFrQVVfeXFMT1I1OWlhSnZWNmFMRGlwQkR0eEZXckp1QlNqN0hPWnZ0SEl6MHlEdG1YNWZFRnVISl9KUW9ZdXl6REZrQjFWWE5CVm1JTWFUTFF0NS1TSHFmdUxpcFBfOXdNMHJOMWRYV3N1cnM?oc=5" target="_blank" rel="noopener">체중 줄일 &#x27;비만치료제&#x27; 오·남용했다가는 건강해칠 수 있다 - 논객닷컴</a></div>
+<div class="article-meta"><span class="src">논객닷컴</span> <span>2026-12-03 17:01</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">체중 줄일 &#x27;비만치료제&#x27; 오·남용했다가는 건강해칠 수 있다 &amp;nbsp;&amp;nbsp; 논객닷컴</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01RmNvc2tNbHI4Y3dqeFg4U2tzWEUtZDFfNGtoaUEtcDh0N2FwVFV6elJEMjBSSHBDV3VVd2kxcEUwZG95R3VWOU9oeUJheHhLWDBSQmZhNTlTTkNEbG5GSC0tczdHRDg?oc=5" target="_blank" rel="noopener">‘GLP-1 비만치료제’, 처방 대상·부작용 확인해야 - 시흥신문</a></div>
+<div class="article-meta"><span class="src">시흥신문</span> <span>2026-12-03 15:33</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">‘GLP-1 비만치료제’, 처방 대상·부작용 확인해야 &amp;nbsp;&amp;nbsp; 시흥신문</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBpTU9lUFQzdVVEZ1JvMnRaa2pyZ01qU21Eenk2OWJuTzZLTHJBOExmcW43WUs2R3JqcGxKNllkY2x2WXRUa3JlQnF3N1huR2FKekI2SW5kZHNrQnZVNXlzeGlwWGs3dmR4bWNHQURqeV9LektG?oc=5" target="_blank" rel="noopener">한미약품, 40억달러 기술수출에 &#x27;에페&#x27; 상용화…신약 개발 동력 확보 - 파이낸셜포스트</a></div>
+<div class="article-meta"><span class="src">파이낸셜포스트</span> <span>2026-12-03 11:32</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미약품, 40억달러 기술수출에 &#x27;에페&#x27; 상용화…신약 개발 동력 확보 &amp;nbsp;&amp;nbsp; 파이낸셜포스트</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE0zLWJhYmlPWWRMYjUyTngzS1RnZzJpTlcwTDVxMWx2Wkc0ckxSbzJtMF9kMHNsQUVoaEp2ekpXOG1mV0hRYlBxNWxOVVRHR0x2ZG9ia2RkSmZQRWh4dnhaTV85YzJldUxoTUFGYkN4NA?oc=5" target="_blank" rel="noopener">식약처, 비만치료제 오남용 차단 &quot;의사·약사, 적정 처방 조제해 달라&quot; - 뉴스더보이스헬스케어</a></div>
+<div class="article-meta"><span class="src">뉴스더보이스헬스케어</span> <span>2026-12-03 09:00</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">식약처, 비만치료제 오남용 차단 &quot;의사·약사, 적정 처방 조제해 달라&quot; &amp;nbsp;&amp;nbsp; 뉴스더보이스헬스케어</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE45UjNMUk8wTGhDQ1FJVEFickprQXd5YTJsc3VGQXgwWXBIUC1zOHh5VWN6RDFGaXRiVWZyX3ZmaUNaWUQ5dGdYQmVrR3c3eEhJVHNoaVFwUXVjcWdKeGRMd3NMczRyOS1r?oc=5" target="_blank" rel="noopener">마운자로와 위고비 등 GLP-1 계열 비만치료제, 정부 차원의 관리체계를 강화해야 - 정경시사 FOCUS</a></div>
+<div class="article-meta"><span class="src">정경시사 FOCUS</span> <span>2026-12-03 01:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">마운자로와 위고비 등 GLP-1 계열 비만치료제, 정부 차원의 관리체계를 강화해야 &amp;nbsp;&amp;nbsp; 정경시사 FOCUS</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFB4d3AzUExfeDZET1FYaVB0ZUpqSW81ekM3S2lheHZiUVdHYkNCelpKQmQ2M01hZVUzUW4tak56QlNLVTE2ZElodG1ybjh1M0hLODl1RF9WRXdBNVB2N2t4WWRjdHRUUmltbFJRS3Nn?oc=5" target="_blank" rel="noopener">세계 시장 넘보는 K비만치료제 - https://www.yonhapmidas.com/</a></div>
+<div class="article-meta"><span class="src">https://www.yonhapmidas.com/</span> <span>2026-12-02 14:16</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">세계 시장 넘보는 K비만치료제 &amp;nbsp;&amp;nbsp; https://www.yonhapmidas.com/</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jZmhNVjZaYWdTeE5YbnRHTFE1dkdMX3AxY1kyWnhtN3pZSC1fUDRMc1I3a3l2YkU2NEljWVBZSl9zVmJ4X1pxZA?oc=5" target="_blank" rel="noopener">“마운자로·위고비 등 비만치료제, 오·남용우려의약품으로 지정해야” - 신문고뉴스</a></div>
+<div class="article-meta"><span class="src">신문고뉴스</span> <span>2026-12-02 13:03</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">“마운자로·위고비 등 비만치료제, 오·남용우려의약품으로 지정해야” &amp;nbsp;&amp;nbsp; 신문고뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE8tcFEtLUpwZmh4QzhoaTJYZ3BTRkVmYmpXTm02Qndaa3p6TXh3RmMxRlc1VWgydUpJU0NnXzB0V2ZmZw?oc=5" target="_blank" rel="noopener">“마운자로·위고비 등 비만치료제, 오·남용우려의약품으로 지정해야” - 신문고뉴스</a></div>
+<div class="article-meta"><span class="src">신문고뉴스</span> <span>2026-12-02 13:03</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">“마운자로·위고비 등 비만치료제, 오·남용우려의약품으로 지정해야” &amp;nbsp;&amp;nbsp; 신문고뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBGUGFYWTJpNGxrR1pJV3dJWnk4ZElGSTBFWThMRGlNeTh6Qk1mRzQ0SWtzckV5dHc5RmVWMl9Jc0R6d2JlYjlKNTBtLTRrcVJFaXdzNHduMFY1ZkQtS1NHV0dPaHpLemV6UTVZSjQ1WGI?oc=5" target="_blank" rel="noopener">마운자로 해외 장기 처방 제동? 도쿄 현지 의원 카톡 접수 중단 - 메디칼타임즈</a></div>
+<div class="article-meta"><span class="src">메디칼타임즈</span> <span>2026-12-02 12:05</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">마운자로 해외 장기 처방 제동? 도쿄 현지 의원 카톡 접수 중단 &amp;nbsp;&amp;nbsp; 메디칼타임즈</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1UcjgtM21uWTRSY0ZfdGQ1dmZmc3VUaUNLUkZ0bzVzZ0xpOVo3eGtTUm5Oc2VEVUR0RjJnYndjdTNfeUhibXAwT2JwdHYxTGZZNkN0MFJtcEx2SnBIODdUUTNTM3ByeHdnYXJyOV9rQUYyUQ?oc=5" target="_blank" rel="noopener">‘스시자로’ 막히면 ‘마라자로’ 원정 간다…한국 120만원, 중국 38만원 - 한겨레</a></div>
+<div class="article-meta"><span class="src">한겨레</span> <span>2026-12-02 12:05</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">‘스시자로’ 막히면 ‘마라자로’ 원정 간다…한국 120만원, 중국 38만원 &amp;nbsp;&amp;nbsp; 한겨레</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XMExHQXpLcS1aRXhyQ1Z2b19CZHhFcXc4OVIzczhRYi1FdXoxRXpGVmJ3X0JWM2dYNlFhNUFvOE45U3NlWmx2X19CX1QtQnB6NDF3?oc=5" target="_blank" rel="noopener">시민단체 &quot;위고비·마운자로, 오남용우려의약품으로 신속히 지정해야&quot; - MEDI:GATE NEWS</a></div>
+<div class="article-meta"><span class="src">MEDI:GATE NEWS</span> <span>2026-12-02 11:09</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">시민단체 &quot;위고비·마운자로, 오남용우려의약품으로 신속히 지정해야&quot; &amp;nbsp;&amp;nbsp; MEDI:GATE NEWS</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1oWUdzb0dYemZ2R2V6SUJKRlJraE5QRWNSSVNRUlNCVllXTVVLc3pTc192U2NmY2hqa1BFQ0lXa29WS2kyalRhYWMzNUx6WTFGQTNtdXRndjBrcVFyWEd4cUF2NG8xTTNTQkE?oc=5" target="_blank" rel="noopener">“비만치료제 사용이 가족 식습관에도 영향”… 자녀·고령자 영양 관리 어떻게? - 하이닥</a></div>
+<div class="article-meta"><span class="src">하이닥</span> <span>2026-12-02 11:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">“비만치료제 사용이 가족 식습관에도 영향”… 자녀·고령자 영양 관리 어떻게? &amp;nbsp;&amp;nbsp; 하이닥</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYjRuVlpXVnlQQUFDVUE1QTgxTXdTSVMyY3MzX0ZQNzg4czdKSHA1Z1FxRTFDdU9LRlZHcTVxWWJhYjV4MHI4R2Z4cnVYMW1seTdaaTkxMVU3ZFBJY0xHcVJsbw?oc=5" target="_blank" rel="noopener">위고비·마운자로 등 비만치료제 ‘2조4700억’ - 데일리메디</a></div>
+<div class="article-meta"><span class="src">데일리메디</span> <span>2026-12-02 10:38</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">위고비·마운자로 등 비만치료제 ‘2조4700억’ &amp;nbsp;&amp;nbsp; 데일리메디</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE01djA3YlF5bVVlTnFoTUhFVWVYcXJWTm90M2VEQTk1dldqTF9hMjB2ajhQS2JDTHJsVXBJT3djQk1XZlU0NUdLM0F3TVRRa1kxMjBNX1FteWY2TGh2ejlTQTJ3VG5VU1FIeG1heFRwc2h3QQ?oc=5" target="_blank" rel="noopener">심평원, 꼬삐 풀린 비만치료제 DUR 관리 강화 나선다 &gt; 뉴스 - 한의신문</a></div>
+<div class="article-meta"><span class="src">한의신문</span> <span>2026-12-02 10:01</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">심평원, 꼬삐 풀린 비만치료제 DUR 관리 강화 나선다 &gt; 뉴스 &amp;nbsp;&amp;nbsp; 한의신문</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZWtvUVJKdFYwWEE0b1FzSXJNb2ExQTZJT1YwREk2VGZkS1h4Z3FZVjV2OF9vSWFHSzczanA4TmZPdElHZTQtVWtXWkZDT2o2VVdsOTd4bER4M01zTjlSc3VBNHo1amlnbE9UVw?oc=5" target="_blank" rel="noopener">비만약 처방부터 습관 관리까지 원스톱… 노보·눔 협력 - 팜뉴스</a></div>
+<div class="article-meta"><span class="src">팜뉴스</span> <span>2026-12-02 09:49</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">비만약 처방부터 습관 관리까지 원스톱… 노보·눔 협력 &amp;nbsp;&amp;nbsp; 팜뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE50V0R5bWFQRTZRQkhHWThScmdXdTRVVnVRY0RncE9JaDZ1aVRVN2hCRjYwMENzOHJ6OF9FOExpMWxkeWZ6MjFvV0FMOF9lQ3E3b3ZVcUd3MkNKaXU4V1lFU3kwSDRjemFVMTBqbw?oc=5" target="_blank" rel="noopener">기존 GLP-1 치료제와 다른 식욕 억제 물질 발견…새로운 비만 치료제 개발 가능성 - 메디컬투데이</a></div>
+<div class="article-meta"><span class="src">메디컬투데이</span> <span>2026-12-02 09:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">기존 GLP-1 치료제와 다른 식욕 억제 물질 발견…새로운 비만 치료제 개발 가능성 &amp;nbsp;&amp;nbsp; 메디컬투데이</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HVnA3NWNKSW8zbFNTM0QtZE5ZU05PZHRndmtmSzNiLVV5ZTdYMk5vWllLRzFQRDA5MC1ldlRLOUFMMmtRelNBVXJRNVctN2VNX0RTNW5n?oc=5" target="_blank" rel="noopener">GLP-1 비만치료제 오남용 관리 강화…심평원, 처방 사유 수집부터 추진 - 현대건강신문</a></div>
+<div class="article-meta"><span class="src">현대건강신문</span> <span>2026-12-02 07:43</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">GLP-1 비만치료제 오남용 관리 강화…심평원, 처방 사유 수집부터 추진 &amp;nbsp;&amp;nbsp; 현대건강신문</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSnFUYWJjOGt2ZVNGMnRCMnJjUkZoYUFVckZmSUxTV1RUWjl5NGhLb19vem9HUENFZlVnbG9LVnpBMFdsRU5aeUVrMGNDNnlOeVBpa3c3b1VpNWc5UElHdm4xTE04S2FSV3lwb2NCbnfSAXRBVV95cUxPX1hDZVhnalZtUWxBWmZ4WXNZeG9LWnV4a0xid2VESHdsNlF5UEFLcG9XYXZXRVR5eG1Sa21EbXByWWQxOHVjZTAxel8xN0FZVXZ2QXFGenI3SFBXb2k0Q1h0Rm95cFhEMkVJVTZ2VnpoWWZEMQ?oc=5" target="_blank" rel="noopener">위고비·마운자로 공급 2.4조원…심평원, 오남용 관리 고삐 - 청년의사</a></div>
+<div class="article-meta"><span class="src">청년의사</span> <span>2026-12-02 06:15</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">위고비·마운자로 공급 2.4조원…심평원, 오남용 관리 고삐 &amp;nbsp;&amp;nbsp; 청년의사</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NTF9VS1pyT0czWkZjMTcwRUdOTFYxM3lqQUdkQmplM2w1cUtPbzc5S1pQMXprVTQ1U2c1UkZ1T25Vak9fNTJMWUFnUlRsQ2RRakl4cnk3UExHa04xeDEzaWJidzlsQQ?oc=5" target="_blank" rel="noopener">비만치료제 공급액 2조4700억원…해외 구매는 DUR·유통관리 사각지대 - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-02 06:01</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">비만치료제 공급액 2조4700억원…해외 구매는 DUR·유통관리 사각지대 &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOEZRaElxdlhVekdUVEVpb0hTMkI1aEkzYlY0dDk2dDM2VjdidkkzZnhFRGNlSWp6MnNrOGdTYmdwd2NPV3c5cHFTcUhoYktVaG5xLVBJQ09PQ2JPUUxBZ1BPa1J0UUZQMVNMMmYzMA?oc=5" target="_blank" rel="noopener">비만치료제 공급액 2조4700억원…해외 구매는 DUR·유통관리 사각지대 - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-02 06:01</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">비만치료제 공급액 2조4700억원…해외 구매는 DUR·유통관리 사각지대 &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVXQydy1BbEtIVWhmUFdETVZ2Z0htcHhJMzJEdXQ1TkN2bFRLM1ZnVzhiM0pUeTZSRW1rcUZpckxNdldQak1IbW00bTgzUUF2Mmk0MlYyMWFWMl9IZWxXeklqZ2ltbmNnMUI4?oc=5" target="_blank" rel="noopener">GLP-1 계열 비만치료제 2조 4700억원 규모 ···관리 강화 - 메디칼업저버</a></div>
+<div class="article-meta"><span class="src">메디칼업저버</span> <span>2026-12-02 06:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">GLP-1 계열 비만치료제 2조 4700억원 규모 ···관리 강화 &amp;nbsp;&amp;nbsp; 메디칼업저버</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE56QWNub2dkelMtTnpVQlVxcDhETWJWMVB5S0I3bk5CMVpfdlg3TFZXNVdHdE54aEEzd3VLOTFhYW9uQTZ2RVNRRkdiZjJQa0RmSG9mTVJjd1ExSWIwbXZ4Y2F4blp0ckhVOE44VEQ1ZFRoZw?oc=5" target="_blank" rel="noopener">심평원, 위고비ᆞ마운자로 중복처방 DUR 점검 강화 - 헬스포커스뉴스</a></div>
+<div class="article-meta"><span class="src">헬스포커스뉴스</span> <span>2026-12-02 06:00</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">심평원, 위고비ᆞ마운자로 중복처방 DUR 점검 강화 &amp;nbsp;&amp;nbsp; 헬스포커스뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9aeGRsemNMTlBuS3dKaHUtTzhneW83MDk5TmdFbGZZbmFubDM3WHNmZlFxU1dZWkNBZk12VktkLWFFZWVuRmJ4eXZDSzA2S3gwa2NTS0JoN0wtelU3QzZTR1RZcWYzSVB1T3RR0gFvQVVfeXFMT2NkYTdFenVDRlNBU3hJMDctdzZqU1VVWFhFelZzaHMtMEZOeU0xc0Fta2R3azBlVm0teXF6cHJVYUpuWVZqYnFhMnlQOWVjVl83S0hMTzh2a3dsczVPOTJid2pjVlNHZF9NYzZUQlg4?oc=5" target="_blank" rel="noopener">비만치료제 오남용 우려 확산, DUR 안전망 강화된다 - e-의료정보</a></div>
+<div class="article-meta"><span class="src">e-의료정보</span> <span>2026-12-02 06:00</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">비만치료제 오남용 우려 확산, DUR 안전망 강화된다 &amp;nbsp;&amp;nbsp; e-의료정보</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBWaU9Xc2stQ2diaUIwQVVMRm5odlYtU09Ec2Z0VWF6TS0tTHlQYmtZOWZlWGdNOUNJOXc3WDFnREZET0dUQWVWZk0wSC0zbUpsaERJTmF3TS1qR2dBTi1sYVVSQ0JJMW85NXc?oc=5" target="_blank" rel="noopener">&#x27;스시자로&#x27; 반입 후 안전관리 과제...심평원, 관계기관 협력 모색 - 의학신문</a></div>
+<div class="article-meta"><span class="src">의학신문</span> <span>2026-12-02 06:00</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">&#x27;스시자로&#x27; 반입 후 안전관리 과제...심평원, 관계기관 협력 모색 &amp;nbsp;&amp;nbsp; 의학신문</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9INFM5WFF2V3o3Q1N4eENhX1h0cEJHZmxWTkJTeEVqZXR3dGllbDA0M25QMVJSUHpGRTNzQlhiZTY5X1dHYjRBeHRYOEwzQk1GbHFETFlR?oc=5" target="_blank" rel="noopener">한미약품 신약 지도 5년의 변화…당뇨 줄고 비만 비중 두 배 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-02 03:31</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미약품 신약 지도 5년의 변화…당뇨 줄고 비만 비중 두 배 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE50dlN0NUtwREpSbWJXLXZvWVM3cTRhcXRoTmViZXpTTmFhOUFUeW1mS2NrcGtVWG45UWp2X2QxZTJ6Uy15RkFXSVJ3TG95WUgxa1dYQ1g5Ri1VazdUdjZjTVVkWkMzNWxmNXhadlcxLXdBZVU?oc=5" target="_blank" rel="noopener">마운자로·위고비 열풍에…약국서 훔쳐 되판 직원 구속 송치 - 마켓인</a></div>
+<div class="article-meta"><span class="src">마켓인</span> <span>2026-12-01 22:49</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">마운자로·위고비 열풍에…약국서 훔쳐 되판 직원 구속 송치 &amp;nbsp;&amp;nbsp; 마켓인</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUjFSM3RzVU9udnFQNzl2cDg2c3lxbWRjSVhoMkphT0cxNFVORHpPcUd5Q2MxbW1fMTdwRjFQMm5BY2Y2WDhuWWpiSnFtR01lWFcwcE1lenJhS29QUUt1M2ozbWN6a2NBTkE?oc=5" target="_blank" rel="noopener">위고비·마운자로 맞는다면… 영양사 제안 ‘근 손실 대비’ 하루 식단 [푸드파일러] - 하이닥</a></div>
+<div class="article-meta"><span class="src">하이닥</span> <span>2026-12-01 19:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">위고비·마운자로 맞는다면… 영양사 제안 ‘근 손실 대비’ 하루 식단 [푸드파일러] &amp;nbsp;&amp;nbsp; 하이닥</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlV3dPUU9waHpMNU43NU1rTzJXSGJCODl6WmhDSUFPQUpxRlFqUkhUV0NGdFprUmVsRHdVaF8ya2doaDJLc2lheVJGekVobTZNcmhrUw?oc=5" target="_blank" rel="noopener">비만치료제 복제약 쏟아진다…특허만료·신약경쟁에 저렴한 약 등장 - DongA Science</a></div>
+<div class="article-meta"><span class="src">DongA Science</span> <span>2026-12-01 17:45</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">비만치료제 복제약 쏟아진다…특허만료·신약경쟁에 저렴한 약 등장 &amp;nbsp;&amp;nbsp; DongA Science</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTmJOaU5fc3ppcThfNVNHRlVoTElfc2huamZYbFo2b014TEEyek5wVjItTzZxdW9veEJEVVRIYlJnM21vckJWczZGUngzdGF3MnlXaVBldGNucVXSAWBBVV95cUxQOWxNWk9pUWNCcU9QWGVQYzBuMGs1SHNfRVdYWW5ZRmM3eXMwQXYtbUJmM0NRTUFid2dvNXFyeVp3VEJVdUlyQjRVTlFtMEtGeWtTVnoxaUdCOHhJOThGVTY?oc=5" target="_blank" rel="noopener">일부 日병원서 마운자로 입고중단…日정부, 관광객 등 과열 차단(종합) - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-12-01 17:44</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">일부 日병원서 마운자로 입고중단…日정부, 관광객 등 과열 차단(종합) &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5bE1aT2lRY0JxT1BYZVBjMG4wazVIc19FV1hZbllGYzd5czBBdi1tQmYzQ1FNQWJ3Z281cXJ5WndUQlV1SXJCNFVOUW0wS0Z5a1NWejFpR0I4eEk5OEZVNtIBYEFVX3lxTFA5bE1aT2lRY0JxT1BYZVBjMG4wazVIc19FV1hZbllGYzd5czBBdi1tQmYzQ1FNQWJ3Z281cXJ5WndUQlV1SXJCNFVOUW0wS0Z5a1NWejFpR0I4eEk5OEZVNg?oc=5" target="_blank" rel="noopener">일부 日병원서 마운자로 입고중단…日정부, 관광객 등 과열 차단(종합) - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-12-01 17:44</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">일부 日병원서 마운자로 입고중단…日정부, 관광객 등 과열 차단(종합) &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMGV5TTAxWFAwLWpkNlUxUmg1NmwtV1Uwckdqck5nTnA4Q0cwTmJscWFjdm5tUzFQQ3d1b2ctcVlqZUplbnpRUllmZEtnQ3BXM2d2MmJrUXgyZHlUNWVfY0RpaUpXVnBIRlE?oc=5" target="_blank" rel="noopener">&#x27;스시자로&#x27; 열풍이 뭐길래... 일본 일부 병원서 마운자로 못 산다 - 하이닥</a></div>
+<div class="article-meta"><span class="src">하이닥</span> <span>2026-12-01 16:30</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">&#x27;스시자로&#x27; 열풍이 뭐길래... 일본 일부 병원서 마운자로 못 산다 &amp;nbsp;&amp;nbsp; 하이닥</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vNy1JWlVhM1dIMjIyTXZ0ZlZTYzVPbTRON2ZWeEhPeW14QlBEVTdURXg4cGZsSFZWOUZ3bmdlamZuVVUxcHJ4NFg0OXEtYV9nOGtSTlJVQzMwTUZF?oc=5" target="_blank" rel="noopener">마운자로·위고비, 美 공보험선 퇴출…한국선 급여화 추진 비판 - 뉴스핌</a></div>
+<div class="article-meta"><span class="src">뉴스핌</span> <span>2026-12-01 14:28</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">마운자로·위고비, 美 공보험선 퇴출…한국선 급여화 추진 비판 &amp;nbsp;&amp;nbsp; 뉴스핌</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFByYmNkSzN3YlJ0R2FHTGhqc2NIeGlfc00yc01yWGVFT0xNM21LdnlXZWkxME8yZ29mZW9iZDBiSGV4V0xiVi13UjEtWmw1amxnYVAtU1llcks5aUtrWFZ5YmtROEhqam02NFNELXhn?oc=5" target="_blank" rel="noopener">비만치료제가 바꾼 식탁, 귀리와 콩의 재발견 - 캐어유 뉴스</a></div>
+<div class="article-meta"><span class="src">캐어유 뉴스</span> <span>2026-12-01 14:00</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">비만치료제가 바꾼 식탁, 귀리와 콩의 재발견 &amp;nbsp;&amp;nbsp; 캐어유 뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsY3dEdzVkR1F3ZWVwdDVqODRleEgyNTRxZzhGaFFGVXBnXzl1MDYwWUwyVjlXNXZwZmt5cG1PMlFzM2lBRWtmc3phaTdHY0Qx?oc=5" target="_blank" rel="noopener">한미약품 신약 지도 5년의 변화…당뇨 줄고 비만 비중 두 배 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-01 12:04</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미약품 신약 지도 5년의 변화…당뇨 줄고 비만 비중 두 배 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wV3RHNGFlZnI3dzlkSjlMTDdtRG85Y1JIQlp4OHpyVi1pOGFVTGpyclZ2QVBvZHZFeWhiWjhNMncyNUVxNXNZMDNSdDV4UUk5SDdseUxYY1Y2TjdqZEJqMGNn?oc=5" target="_blank" rel="noopener">바이오뉴트리온, 비만치료제 생활관리 앱 ‘닥터코치’ 출시 - 미주중앙일보</a></div>
+<div class="article-meta"><span class="src">미주중앙일보</span> <span>2026-12-01 11:40</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">바이오뉴트리온, 비만치료제 생활관리 앱 ‘닥터코치’ 출시 &amp;nbsp;&amp;nbsp; 미주중앙일보</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE84d19JRTRyeDc2UXQ3YWJhLWhVS3habl9QOU8yNnpVS0FRLW1ZM3N2M21HaUw4b1NXa3BsdW5Dc1NOS3hraXRoMk1pZkdEeDVWWUYtMm8zTTR4RkE?oc=5" target="_blank" rel="noopener">“일본 가도 마운자로 못 산다”…‘스시자로’ 원정구매 쏟아지자 공급 차단? - 경기일보</a></div>
+<div class="article-meta"><span class="src">경기일보</span> <span>2026-12-01 10:36</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">“일본 가도 마운자로 못 산다”…‘스시자로’ 원정구매 쏟아지자 공급 차단? &amp;nbsp;&amp;nbsp; 경기일보</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE84UnlKRWxnOHoyeDJjblNrekF4NzJKWmp4ZTNma3dyMlpySFlFZDBlU3ZWNXdKaDNqZ3pReExoSGNCaldDWjkwdFJ5UTZGZGwtaFZGWVd4NDVmRTk0Yk41XzBxbzJMZWFMVDVyX1NkSzI3LWZQ0gF0QVVfeXFMUFZnVWNWY1B5WG5PU3lrUk9yMGdtVVFiQkFGaWJDYzlFZmljSm04Z3l6cWtMN1pfdnNPeXFSXzRGUkRsNUNUQm0wbUx1b1M1WGU5WUx1SGg4M1hkTVY4WGZZbUdBYlEwVDJBazl4Yk1WWkRoT0k?oc=5" target="_blank" rel="noopener">일부 日병원서 마운자로 입고 중단‥&#x27;스시자로&#x27; 열풍 영향? - MBC 뉴스</a></div>
+<div class="article-meta"><span class="src">MBC 뉴스</span> <span>2026-12-01 10:12</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">일부 日병원서 마운자로 입고 중단‥&#x27;스시자로&#x27; 열풍 영향? &amp;nbsp;&amp;nbsp; MBC 뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUHVKc1g5RXllaWxWTll4bDl3VG1scXJaU0FGeUdTRXAtZzhFRXhSZU41Wm0wQURMSmtmU2tHa2Iyc0N1THFUT0FrUV9NZmR3UHJnbWRPanVfUWPSAWBBVV95cUxQN1VROEt5eWxnc2JDcGd1LWppalpXakVlV2JDbUJXRy1pMklDUWdKOTdMUnFQNnBkRC1UU05IS1VUbVFMNW9OX0NvQkhLaWRPMWpfWkk1YXpzRkVmcEFzcTU?oc=5" target="_blank" rel="noopener">일부 日병원서 마운자로 입고 중단…&#x27;스시자로&#x27; 열풍 영향? - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-12-01 10:00</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">일부 日병원서 마운자로 입고 중단…&#x27;스시자로&#x27; 열풍 영향? &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBUblp5QlY2Ul92Y2cwUnZQZzZfcWtaek56NHVZRC1WSTNqSlVla0VGRG16YVc3VmJFY2hlUHRUUUM4ZmpDNVZrNkFtMnVSa0lSUTBOMmxnenhIMUFsRVJfSU1kUlJkTEIwd0c4?oc=5" target="_blank" rel="noopener">GLP-1 오남용 지정 한 달째 제자리… 후속 일정 감감무소식 - 히트뉴스</a></div>
+<div class="article-meta"><span class="src">히트뉴스</span> <span>2026-12-01 06:05</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">GLP-1 오남용 지정 한 달째 제자리… 후속 일정 감감무소식 &amp;nbsp;&amp;nbsp; 히트뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBOajBOU05JMXBSTURsbHJNRmZSOFQwOXJhb2wyMW1lalhfa2Rpai1jOE5PMl9mbjRCNGRUWkN3dzJZTjQwd3dZOXVXOWxKYV90Q0NFMFIyMjdpWFR0ZGN2SmRTcWVaaU5xS284?oc=5" target="_blank" rel="noopener">비만약 DUR 안전정보 210만건…심평원, 처방 사후관리 강화 - 히트뉴스</a></div>
+<div class="article-meta"><span class="src">히트뉴스</span> <span>2026-12-01 06:04</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">비만약 DUR 안전정보 210만건…심평원, 처방 사후관리 강화 &amp;nbsp;&amp;nbsp; 히트뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1ERGZJS05SekdZLVNrNVVRdzB1Unc2VlJpcHY1MUh6OGMyOFBIMVNFMzFTRTBmQmVQMEMtc1ctVnVFVWRPZzRvMk50M1lnWkt6bEs3V2dNMTBPa1pMdzJtcmRTcmRwSVpCa0tn?oc=5" target="_blank" rel="noopener">에페, &quot;위고자로 처럼&quot;···내년 1월 3만 약국 유통 시작 - 메디칼업저버</a></div>
+<div class="article-meta"><span class="src">메디칼업저버</span> <span>2026-12-01 05:59</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">에페, &quot;위고자로 처럼&quot;···내년 1월 3만 약국 유통 시작 &amp;nbsp;&amp;nbsp; 메디칼업저버</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVJlWVZ2S1RnRmtMTjlaSnN1Y1FObGh5VWJFZ1R5UVlSdVlRcmtnMFR0bDd2UmkzWVdRQ2ozWG80a0tPNnVGQmNOeW5MSWxPWVdVbThid1ZhTDNTbmRqamRIRDkwQ1lQdldsNkR2dmlSUkxxNXVOWC1odTlSMGxicXBuTQ?oc=5" target="_blank" rel="noopener">마운자로, 한국선 80만 원인데 일본선 30만 원... 왜? - 조선일보</a></div>
+<div class="article-meta"><span class="src">조선일보</span> <span>2026-11-30 17:52</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">마운자로, 한국선 80만 원인데 일본선 30만 원... 왜? &amp;nbsp;&amp;nbsp; 조선일보</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE50c25MeGpOdFdkZ1JpcEZaRXY1V3lCT01PVXFLNjRzNjBKV2lLOHhvTHJ5WjN6a0taN2dtN2JpZmdfTGU1eGRHQV9NeG9yT3NiWVRIR2l6eEM2ZmJwNzhUOURkQU5fSldaQWhsd1BvUm4?oc=5" target="_blank" rel="noopener">상용화에 돌입한 비만치료 ‘에페’..국내 시장 반응은? - 위키리크스한국</a></div>
+<div class="article-meta"><span class="src">위키리크스한국</span> <span>2026-11-30 14:41</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">상용화에 돌입한 비만치료 ‘에페’..국내 시장 반응은? &amp;nbsp;&amp;nbsp; 위키리크스한국</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tNG1BdjhLOU9QYU1BR1NWWjRlSTcwb05mT1l5bUxGZHRTeDYzSVZsN3J4c25LNndpbW13RjI5ZDNJSUQ1aWtyZlRtNVc5U0trT1lGeGY1aFVaVkJvcUd1bXlwbVfSAWhBVV95cUxORWZjczNYMzdFVGo0d2xGNnZiWUdiNTg4NXNGQkJyeDZyUm82c1hkM3N4Y0hocjZzbTFXeWRISkEwMkNzc3o5RmQtam5VV04xc1YxX1JxcC03b1NVRFotOV9GQlcwWlVYaA?oc=5" target="_blank" rel="noopener">연말 시한 한 달 앞둔 일동제약 경구용 GLP-1…‘연내 기술이전’ 약속 현실화할까 - 경인방송 뉴스</a></div>
+<div class="article-meta"><span class="src">경인방송 뉴스</span> <span>2026-11-30 14:40</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">연말 시한 한 달 앞둔 일동제약 경구용 GLP-1…‘연내 기술이전’ 약속 현실화할까 &amp;nbsp;&amp;nbsp; 경인방송 뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBUWkp1MDhhUjFGcHVVQnUwQjNMdnM4OW5aNzhxaXRlWnZYVVYxdTB0MTJrNjFHOFVXYW02ZVF4akhGVHJIWTl1SXA5NXl6bWxnVUdHdXNjZEN4d3drLVBiUkZ5RU5kNW41S3F2eFd3?oc=5" target="_blank" rel="noopener">비만치료제! 안전하게 사용하자! - 전체 | 카드/한컷 - 대한민국 정책브리핑</a></div>
+<div class="article-meta"><span class="src">대한민국 정책브리핑</span> <span>2026-11-30 14:15</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">비만치료제! 안전하게 사용하자! - 전체 | 카드/한컷 &amp;nbsp;&amp;nbsp; 대한민국 정책브리핑</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9QMHBObS11Zjh3cHhZTGRMUG80amdCRXNfWUVEa0JQQ25xNThwWlFQUFl3WkpKTEh3M2MxSkw0cEJvTjgtenNNdV9QNUNibGVSdVJJQ2RUZWVlSVhxRjEwdWl0M0VLZGc2ZFNJaHVR?oc=5" target="_blank" rel="noopener">[남기두의 눈] 한미약품의 &#x27;건강한 감량&#x27; 도전…결국 임상으로 증명해야 - 알티케이뉴스</a></div>
+<div class="article-meta"><span class="src">알티케이뉴스</span> <span>2026-11-30 13:51</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">[남기두의 눈] 한미약품의 &#x27;건강한 감량&#x27; 도전…결국 임상으로 증명해야 &amp;nbsp;&amp;nbsp; 알티케이뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5jd2dfUWFaejdiSWtEWjVGSTh6Y0RNMkZodlR3V1AxdXlScDJGNHBCd0wyMGFtTm1TbjNrajd3TDBEZUNSWlY1WTIyYi1TTkNGdjNUbjQ5bHJPempNRExLcmszekZCUnpPcHNSSQ?oc=5" target="_blank" rel="noopener">[남기두의 눈] 한미약품의 &#x27;건강한 감량&#x27; 도전…결국 임상으로 증명해야 - 알티케이뉴스</a></div>
+<div class="article-meta"><span class="src">알티케이뉴스</span> <span>2026-11-30 13:51</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">[남기두의 눈] 한미약품의 &#x27;건강한 감량&#x27; 도전…결국 임상으로 증명해야 &amp;nbsp;&amp;nbsp; 알티케이뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBjbV9qcVN1TllaeFdvWWRNTUVUY052cWtQQnpfWnVDUnh2Xy1WcjVMUG5ROF9LRWZaYXFlcnRuRGVHOHBWVkJBcnRRRlZvZFZ5UGE0b0hORVdtMlNuT3V6bUc3RS1OeldiYkUxWW4tSmc?oc=5" target="_blank" rel="noopener">당뇨병 치료제 &#x27;마운자로&#x27; 구매 위해 일본 방문하는 한국인 증가 - 굿모닝베트남미디어</a></div>
+<div class="article-meta"><span class="src">굿모닝베트남미디어</span> <span>2026-11-30 13:43</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">당뇨병 치료제 &#x27;마운자로&#x27; 구매 위해 일본 방문하는 한국인 증가 &amp;nbsp;&amp;nbsp; 굿모닝베트남미디어</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbFJUNV8xdDVwdFliV1VBX3lHdFV6T1RkYWs3dmlqX19hUFhoTnRPUGpscXlRRU9pUi11UGtrczQ1QjhtcVlHRzNOZllnZ0x5UTFB0gFYQVVfeXFMTjFIbzV5d0JMNmNnM2hVQkptZmxtd1dic0k2U1BnNVUxRkZYaWNKMk5JUEpnQmFMYV94ZnhRdC1KWERaQ1pwWEpka01VWG81ZUkwc21oamFlWg?oc=5" target="_blank" rel="noopener">[이슈체크] 마운자로 성지된 &#x27;대마도&#x27;…몰려든 원정대에 &#x27;스시자로 성지&#x27; 결국 문 닫나 - SBS Biz</a></div>
+<div class="article-meta"><span class="src">SBS Biz</span> <span>2026-11-30 13:27</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">[이슈체크] 마운자로 성지된 &#x27;대마도&#x27;…몰려든 원정대에 &#x27;스시자로 성지&#x27; 결국 문 닫나 &amp;nbsp;&amp;nbsp; SBS Biz</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XR2xfVTNXWk1xdkdXVTV3OFV1LU04UUxycDVYQTQ3OENaVnFKSFhGQXFUdlV6VWFSaVVqMWJKUklJY1cwQUVWbVEzQWF2OXZYWTZaTUtR?oc=5" target="_blank" rel="noopener">‘스시자로&#x27; 원정길…같은 비만약인데 한국만 6배 비싼 이유 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-11-30 12:00</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">‘스시자로&#x27; 원정길…같은 비만약인데 한국만 6배 비싼 이유 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9UdGl0eHUxbk43TlVyeHphd1U1V3ZDcnZMWkVhckl3Nk1oSUlVRkVOc2tNVTlHNUp1dnE1c09sR3lTZFc4NUxiQXhvd3Y3bUdkZ2pQTWVXV3FVRGVoVTdQQ08wOVNoQ2dPcHZ6RXI2MVFKdTdpVUNPNEZoWGVhUTTSAXNBVV95cUxQVDltWUdTYWcwWGR2aDlzVXRwaTFOUGdYY2hkMW1zYTJDUzhoS081MzNQaE1RdDFLOXJRR2JoMUctUVYxZmNvMWppTWFMOGhpcG42cW9JejRxQnI0WU5Wcl9NbHdMRWFqSGdLREV6OVBOcFdZ?oc=5" target="_blank" rel="noopener">&quot;더는 못 참아&quot; 한국 마운자로 원정대에 칼 뽑는 일본 정부 - 땅집고</a></div>
+<div class="article-meta"><span class="src">땅집고</span> <span>2026-11-30 11:29</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">&quot;더는 못 참아&quot; 한국 마운자로 원정대에 칼 뽑는 일본 정부 &amp;nbsp;&amp;nbsp; 땅집고</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EVm0tTHNuUHBpWlZJRlVnaVJPaWRGRFdTNGU2Q3ctem8xTVNwMDNRMWFOU1p3RkdaNmlaX3RMalRIVl8ydGluQ0R2RzZseWZ3Q3VSWExn?oc=5" target="_blank" rel="noopener">&quot;마운자로, 처방보다 자주 맞았나요?&quot;…약사 상담 포인트는? - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-11-30 10:35</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">&quot;마운자로, 처방보다 자주 맞았나요?&quot;…약사 상담 포인트는? &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE41RVY0NTl5SnpMOXhkVS1xMGZyWnBtbTBBOGJxLWotbFdqTERvWXhSa2pMV2FxbTVtQV9PcTZCR1hLZGc3Zk4yOFFVM2tURi010gFUQVVfeXFMTlVNS0phSUVQQUE3a3JSTTU2MUJCczFKVmZXUk5JVTRLOHFEcFhBU3F0dnF3TGt1R1FJT2hUOEJtdFVpMzN1WEhhMkFSRDl4anl2RjVs?oc=5" target="_blank" rel="noopener">“약값 아끼고 일본 여행도 하면 좋은 거 아냐?”…마운자로 원정 처방에 비만약 급여화 논의 주목 - 세계일보</a></div>
+<div class="article-meta"><span class="src">세계일보</span> <span>2026-11-30 09:21</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">“약값 아끼고 일본 여행도 하면 좋은 거 아냐?”…마운자로 원정 처방에 비만약 급여화 논의 주목 &amp;nbsp;&amp;nbsp; 세계일보</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFAzWHN6b25EQTRGdEtvNWxyS3hIMFBXc2RRZjd4SWlWZndZczcxNEJ1c21GRUlWeWdtcUhTYWNlTzFYeFBCY05rVXlzWlp2dFk4d0tSMnVnQzJicmV3bS1nYjc3alRPc2luUk1JMFd5QW5UaGFt?oc=5" target="_blank" rel="noopener">한미약품, 비만치료제 &#x27;에페&#x27; 내년 1월 약국 공급 확대 추진 - 파이낸셜포스트</a></div>
+<div class="article-meta"><span class="src">파이낸셜포스트</span> <span>2026-11-30 08:36</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미약품, 비만치료제 &#x27;에페&#x27; 내년 1월 약국 공급 확대 추진 &amp;nbsp;&amp;nbsp; 파이낸셜포스트</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBnRWpYRk1sbWRkZEhzeWtENmhJMlBQQjFoNnN6b2o4WFZnUjBLbE9nVjV5bHUxb1NIelNuR19FQjZwTm16MERIYjJRa1ZLRjVLcGxFQlV5MkN3TlItRDdEUEFLZzQyY2RWRkd4RHRBdXVLeExm?oc=5" target="_blank" rel="noopener">日 원정 관광 &#x27;스시자로&#x27; 확산…복지부, 비만치료제 건보 급여 검토 - 파이낸셜포스트</a></div>
+<div class="article-meta"><span class="src">파이낸셜포스트</span> <span>2026-11-30 08:35</span> <span class="kw">위고비 처방</span></div>
+<div class="article-summary">日 원정 관광 &#x27;스시자로&#x27; 확산…복지부, 비만치료제 건보 급여 검토 &amp;nbsp;&amp;nbsp; 파이낸셜포스트</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wT2FmV1ZUZi1MdG1xVjlvOG0tdmNxdWZjX3NIVVVYU1JzM1FfV0U3N1NtRVVIdk1MX2N3SE4zNkgzNG9ZOWJfQjdXS2RYOHRWWEFQQXZDQWh0M2_SAWBBVV95cUxQYmpsX01DV0Uxb0lUdXlNS3RtNE9scTdvMHRmXzMxU3oyNkFGUTMzeVozd1NhUXNuYjdEdzNnaWtqSEwzRTYyUVlXZTE3UG5yUVA1aWtoVWVRVlJVZG55U3g?oc=5" target="_blank" rel="noopener">일본 원정 &#x27;스시자로&#x27; 열풍…비만약 건보 급여화 논의 주목 - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-11-30 06:11</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">일본 원정 &#x27;스시자로&#x27; 열풍…비만약 건보 급여화 논의 주목 &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE00UXRaQlprblZhMU9SWnRsSnhiUWU2N1FkMk1MZnZJZjZMSkJDNHRsdEctUlVDNndlNmpMVFd4MGJVWmdjVUd0RnBwTlRGb25XTGtwZER1WHZxQjRvMWVOODFXNXZoYm1TSHNR?oc=5" target="_blank" rel="noopener">쓸 수 있는 패가 늘어나는 의미 - 메디칼업저버</a></div>
+<div class="article-meta"><span class="src">메디칼업저버</span> <span>2026-11-30 06:00</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">쓸 수 있는 패가 늘어나는 의미 &amp;nbsp;&amp;nbsp; 메디칼업저버</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1adVlqaFdiaE16TmtpTXI4NXhta19WOExRdkRTempYQlMwdEZMOWhLcnBnVHlqUjU0WGU2MEloRzR6NGNKYVhMSld5czRyMFk5U0h6VkxRenVyU2hLbXpvWGVkMDExSXNEQVIxSQ?oc=5" target="_blank" rel="noopener">대마도 &#x27;마운자로 원정 처방&#x27; 논란…일본 정부 &quot;장기 처방 부적절&quot; - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 05:50</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">대마도 &#x27;마운자로 원정 처방&#x27; 논란…일본 정부 &quot;장기 처방 부적절&quot; &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PVXR3Nks1WVNFVFVWNDdWWm5DbWJBQkZJblg1dTJueDU0OG92U21CNUxwSENnUzVlZkw3QjZTajN5bHhqTzNfaHhqVmp1OWJFOW4xdGE1ZWhSZ9IBX0FVX3lxTE9KOGltUHN0MVRrSkdhYndDUVNoYU05N3A2NXRWSkljZG5uYU52dHJtVTZNWE02eEhVUm85Y2tZSWZrckdMNlhNQzBsbXJaWXdITGg4NjY3VUZKckw5T25j?oc=5" target="_blank" rel="noopener">‘스시자로’ 원정대 탓…일본 당뇨병 환자는 “제때 처방 못 받아” - 경향신문</a></div>
+<div class="article-meta"><span class="src">경향신문</span> <span>2026-11-29 20:43</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">‘스시자로’ 원정대 탓…일본 당뇨병 환자는 “제때 처방 못 받아” &amp;nbsp;&amp;nbsp; 경향신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1oNml4cW5DQ3N0SW5ISUYyN3lwMU10V3RJWld6RVRIdWlfdnBUd0JiU1pJc3NKXzV4ZXJyOWM0Z19Idk5EeVhyb1pkS1d0S0NMbkZuUWVIdG1BQ083a3o1OGNTZFNfWlRUOC1BeWQ0NV9RaG1xcDd30gF3QVVfeXFMT3d6ZTlVMVZ2eUxNaDhxQktiZmJHYlowQV95QzFTYzdrTkZGdlhYYVdZUlBRVVJUQk9mSkxWaGs2V1kwLU5kcVpUSTBpUjJ3alFxX3lkOVhScndGRHlrd0FyNmRPYnJFRUUxV3RsUWJUZnRid2ZISUE?oc=5" target="_blank" rel="noopener">첫 국산 GLP-1 비만약 &#x27;에페&#x27; 출시 한 달‥초도 물량 완판 - MBC 뉴스</a></div>
+<div class="article-meta"><span class="src">MBC 뉴스</span> <span>2026-11-29 17:05</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">첫 국산 GLP-1 비만약 &#x27;에페&#x27; 출시 한 달‥초도 물량 완판 &amp;nbsp;&amp;nbsp; MBC 뉴스</div>
+</div>
+<div class="article-card" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5xR2wwYjEwSnMtX1VpS0hNVVVXVGs4RjhKcHk1NU1ZZVcwb2hJb2llVXZNNlBiV01RN0F2OHFUclMwTldNaGw4YjI4a1lvbzAwSWRub3dQbVY0TFBPTy1rSkV5aHRodVMzb3BCRQ?oc=5" target="_blank" rel="noopener">GLP-1 시대 약사의 역할…&quot;체중감량 그 이상&quot; - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-29 17:03</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">GLP-1 시대 약사의 역할…&quot;체중감량 그 이상&quot; &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1LckFsRVpaWUY1Z1hQQmdWSVc3UUh0N3BhV1A0SE40ODduUEJUaFRuTmJWR2NzRHNLRXdMUDdRcEpmWWEyaGdZZ2VaeXpiNEpBWkVMczdpUDNkS1c5RVNaNkx4UG9GNkI5Wmk3QVJNTFgwT08w?oc=5" target="_blank" rel="noopener">국산 비만약 에페 출시 한 달…초도물량 다팔렸다 - 부산일보</a></div>
+<div class="article-meta"><span class="src">부산일보</span> <span>2026-11-29 14:32</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">국산 비만약 에페 출시 한 달…초도물량 다팔렸다 &amp;nbsp;&amp;nbsp; 부산일보</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKVWNvbGFNVmRIMWhjLW9pbmNUUlVuZmU1LXVrbWNJR3JIUko2NUFRSXlHelBqOGo2dWVuTFdOemlWSDJxU1NjbFR0WHo3alRqdlo4UUlLUWlaenc5Ykl5eGR6aGFBQQ?oc=5" target="_blank" rel="noopener">日 정부, 관광객 마운자로 과잉 처방에 제동…의료기관 관리 강화 예고 - 제민일보</a></div>
+<div class="article-meta"><span class="src">제민일보</span> <span>2026-11-29 12:00</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">日 정부, 관광객 마운자로 과잉 처방에 제동…의료기관 관리 강화 예고 &amp;nbsp;&amp;nbsp; 제민일보</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBqYzFDZHF4NEZYOTdNYkxPRERmOFd2LVk4UzItOGdzQ3p6dXhER3B4cTJCNlhEWC05c1JZSVB4Z2szSzVoeU02d24tdGpfRkhjNHpFYjFwMXpLTDJnSkRKc1lidl9kTk9uWXVz?oc=5" target="_blank" rel="noopener">마운자로 ‘원정 구매’에 한국인 몰린 대마도…현지 불만 확산 - 애드뉴스인천</a></div>
+<div class="article-meta"><span class="src">애드뉴스인천</span> <span>2026-11-29 10:59</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">마운자로 ‘원정 구매’에 한국인 몰린 대마도…현지 불만 확산 &amp;nbsp;&amp;nbsp; 애드뉴스인천</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1XYkkwb2ZycXhyNnUwbGVZbVVyR1ItWWtqUEN0ek5NOUs3UTFDTXRlN0VGc09TXzhUYkZsZXNWcUhVNi1pc2xIWGFDbnBpYlcxNXRDOU4wcGZfMGVIMEt2MmdNSzlDWDZnRER3?oc=5" target="_blank" rel="noopener">&#x27;대마자로&#x27; 이제 못 구한다…몰려든 한국인에 日 택배업체 서비스 중단 - 주간조선</a></div>
+<div class="article-meta"><span class="src">주간조선</span> <span>2026-11-29 10:34</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">&#x27;대마자로&#x27; 이제 못 구한다…몰려든 한국인에 日 택배업체 서비스 중단 &amp;nbsp;&amp;nbsp; 주간조선</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WdmNvUktpbzBWMjA2VXJNckJsTWJfaENwSmlpWTd0OE1hX2pUX3I5LVYzVFJ4emkyeklnVlpSZlVIUmZ5Mm13aTYyTmR1UQ?oc=5" target="_blank" rel="noopener">한미약품 &#x27;에페&#x27; 출시 한 달…내년 1월 약국 공급 확대 - 전자신문</a></div>
+<div class="article-meta"><span class="src">전자신문</span> <span>2026-11-29 10:21</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">한미약품 &#x27;에페&#x27; 출시 한 달…내년 1월 약국 공급 확대 &amp;nbsp;&amp;nbsp; 전자신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zWklMb0xHTEFjQy0tQk9jcmVwR3hDRUE3SlY5dmszRE82NTlWbWdhbHhhbXpjblVtVjBpTGdMdjI4OWw3a0lGMkRJRmpVZw?oc=5" target="_blank" rel="noopener">“최대 5배 차이”…대마도 몰려간 &#x27;韓 마운자로 원정대&#x27;에 日 주민 불만 - 전자신문</a></div>
+<div class="article-meta"><span class="src">전자신문</span> <span>2026-11-29 09:47</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">“최대 5배 차이”…대마도 몰려간 &#x27;韓 마운자로 원정대&#x27;에 日 주민 불만 &amp;nbsp;&amp;nbsp; 전자신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFByS25RUkY4Y0swaVFtUGw1NjFHYTRwNjBYT2htNG10SEU0SXZwRkxTcDFrVUNyMnNUYk1GMXY5QmptLU1SRVdfeVRLU3ljUjJ4M1NJUVZ3dlM?oc=5" target="_blank" rel="noopener">대마도 택배점 앞 한국인 장사진⋯마운자로 수령 결국 중단 - 국민일보</a></div>
+<div class="article-meta"><span class="src">국민일보</span> <span>2026-11-29 07:46</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">대마도 택배점 앞 한국인 장사진⋯마운자로 수령 결국 중단 &amp;nbsp;&amp;nbsp; 국민일보</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkRmUEw2RENxblZiamRSdkwtdUdZZ1ZhWW9VUjg4NHZwTjBCaHU1YVZpcl8zakVTTWFOMU9RQ3lKdm5tbWs4VThtbjduQ01NRnM5VDZxWmFLcXg0Qkg0YUh5bWJvTGtuQ3d2LW1kZkxFQUYzY25hSldjZWUwWUV5Q244cllTeU1UU05KNXp3?oc=5" target="_blank" rel="noopener">마운자로보다 싼 국산 비만약 ‘에페’…초도 물량 완판 - 국제신문</a></div>
+<div class="article-meta"><span class="src">국제신문</span> <span>2026-11-29 07:46</span> <span class="kw">GLP-1 비만치료제</span></div>
+<div class="article-summary">마운자로보다 싼 국산 비만약 ‘에페’…초도 물량 완판 &amp;nbsp;&amp;nbsp; 국제신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2SndaZjMxak5jTC05U0p2R2tLTHdCdHplZ0pxMFc3elcyLUIzZEZfU0RKZFZIRFZqTVhVbEx0V1VsclZ3NE9BNFAwU3JtZnpHemc?oc=5" target="_blank" rel="noopener">첫 국산 비만약 &#x27;에페&#x27; 출시 한달…초도물량 완판 &#x27;순항&#x27; - 매일경제 마켓</a></div>
+<div class="article-meta"><span class="src">매일경제 마켓</span> <span>2026-11-29 07:30</span> <span class="kw">한미약품 비만 신약</span></div>
+<div class="article-summary">첫 국산 비만약 &#x27;에페&#x27; 출시 한달…초도물량 완판 &#x27;순항&#x27; &amp;nbsp;&amp;nbsp; 매일경제 마켓</div>
+</div>
+<div class="article-card" data-date="2026-11-28">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0wM1I1SHNCcENKbjV0WXlJTUNOUG5uV05IYndDdw?oc=5" target="_blank" rel="noopener">대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 - 한겨레</a></div>
+<div class="article-meta"><span class="src">한겨레</span> <span>2026-11-28 21:54</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀 &amp;nbsp;&amp;nbsp; 한겨레</div>
+</div>
+<div class="article-card" data-date="2026-11-28">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBweTFLVkJra2YtR05JM0xwY3c3SUwwbVBBRm9vLWhTQWdzQ2RNOXRsMk5CaTRjWURjN1RhZ1otZG5tcGo2MmwzaUZQYWxlT3pTaDZKV1p2Uk5ZQnVhOVh6RmhkUQ?oc=5" target="_blank" rel="noopener">위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 - 쿠키뉴스</a></div>
+<div class="article-meta"><span class="src">쿠키뉴스</span> <span>2026-11-28 20:58</span> <span class="kw">오남용 우려 의약품 비만치료제</span></div>
+<div class="article-summary">위고비·마운자로에 ‘오남용’ 경고 붙이나…규제 실효성 논란 &amp;nbsp;&amp;nbsp; 쿠키뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-28">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IM0lRUFhST3JfQkNITktiYmNtb0R0SnQ0b3BqTUZLbzdHUUl6VU5oSDdvY0RlUkhld1FxdGZrT04tMGtmUGFPczM5Wjl3SW9BNjB4VmNvVDBlbGl4M2ZuStIBYEFVX3lxTE5IM0lRUFhST3JfQkNITktiYmNtb0R0SnQ0b3BqTUZLbzdHUUl6VU5oSDdvY0RlUkhld1FxdGZrT04tMGtmUGFPczM5Wjl3SW9BNjB4VmNvVDBlbGl4M2ZuSg?oc=5" target="_blank" rel="noopener">日 &#x27;스시자로&#x27; 이어 中 &#x27;마라자로&#x27; 열풍…주의사항은? - 연합뉴스</a></div>
+<div class="article-meta"><span class="src">연합뉴스</span> <span>2026-11-28 19:38</span> <span class="kw">마운자로 처방</span></div>
+<div class="article-summary">日 &#x27;스시자로&#x27; 이어 中 &#x27;마라자로&#x27; 열풍…주의사항은? &amp;nbsp;&amp;nbsp; 연합뉴스</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-glp1_intl">
+<div class="section-header"><span class="badge intl">INTL</span>GLP-1 글로벌 트렌드<span class="meta">37건 · 신규 22건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5" target="_blank" rel="noopener">FDA issues vision loss warning on GLP-1 medication: HealthLink - KING5.com</a></div>
+<div class="article-meta"><span class="src">KING5.com</span> <span>2026-12-05 11:51</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">FDA issues vision loss warning on GLP-1 medication: HealthLink &amp;nbsp;&amp;nbsp; KING5.com</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS05UzdLSGdGMzR1UTgybzhmNTlKS3R0YlpKTDFqWTZkVmVhLTVpM2dhQjhsWGFpREdMc1N5OE1sSkg4VEhqTG9SaU10RURPMzJPNmRnYTZzOFhOSjJlMTBGN1RINUdIUWdDTVBVZWxnQ29WalJmQk9KdGtZZUFiV1BhY3V5dXZLbWJmWXQtbzJOcWRYOGdGOWtR?oc=5" target="_blank" rel="noopener">Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds - Healthcare Dive</a></div>
+<div class="article-meta"><span class="src">Healthcare Dive</span> <span>2026-12-05 05:41</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds &amp;nbsp;&amp;nbsp; Healthcare Dive</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHNsdWxVUmx1QnBrTExsczZSV3dmZEdYeUh5X0JBeGYteHV4aVdOaXBYS29VLUhKSGRBekdwTXl6T3pYSklsZkFKNDFyZjA5Sk5NdGI2RGwtdmZIT0hGcVZZR3Z4TDhjNVpDYThFSWQ4bXdENTNCZjBFSENXOE55UXhUaUU0WHJ4aUd1RUFpdk5jZy1IZGtjeHN0amk1SzhDb1RUSG1B?oc=5" target="_blank" rel="noopener">FDA approves 25 mg Ozempic pill for Novo Nordisk, with US launch set for January 2027 - Quantisnow</a></div>
+<div class="article-meta"><span class="src">Quantisnow</span> <span>2026-12-05 02:50</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">FDA approves 25 mg Ozempic pill for Novo Nordisk, with US launch set for January 2027 &amp;nbsp;&amp;nbsp; Quantisnow</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9BY2pacFdJejhVS1lLSmdCckhwcUFQd2V6TlBIMmw2NjFJaHNFeXhDUUt0ODdBWG83OGJuSXhSZ1hmRmFKNGJNSzhvT2lFc25McG9rcHZVNjF2MXFyUS1uRXR1RmNQT3NwcDk4RHAwcG9mWHZiMHpCT2xmSQ?oc=5" target="_blank" rel="noopener">Analysts look back at the biggest GLP-1 developments of 2026 - Healthcare Brew</a></div>
+<div class="article-meta"><span class="src">Healthcare Brew</span> <span>2026-12-05 01:42</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">Analysts look back at the biggest GLP-1 developments of 2026 &amp;nbsp;&amp;nbsp; Healthcare Brew</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEwwREw2ay0zbkVnOWJNR2Y4Nkcyd1YwczFGb3M4VXB5NlZNVlFLek9WYmpUdjZsakw5eU1GRWFPejNieEN5RWtrRlc2aDZCaS1pRUUxcmpFbGFMUWRtaFZ4N0JsMDdpWVktaVJSTGJnQlFmU0ZvSkZXMHFiNXhMYXh3MF9BTmp0RldZOTgtTWFSWW1xdURrcU1sX0ZNWHlsUU5LZjhLNUZoaFVjaUhzNXJxeXJGOFFoU0oyVU1B?oc=5" target="_blank" rel="noopener">Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold? - TradingView</a></div>
+<div class="article-meta"><span class="src">TradingView</span> <span>2026-12-04 20:06</span> <span class="kw">retatrutide Eli Lilly</span></div>
+<div class="article-summary">Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold? &amp;nbsp;&amp;nbsp; TradingView</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2ZydlJUYTVrNnBmbTZlN3FzQmtsV2EzcHFrd19oX3VERXJod0ludERUUUQzY25ESVY5eThQTTM1SmVZZGhOd2VYZXJBejk4VV9ndzBCMGJ1SkRKcE1DM2ZsM3VoRVMwenFpZ0JoZFNrWThwN2Qyb2dLekFLd0xOUVdPTUlFX2szU1I0NjZzZmFUX1FEMUJicXd6bnR6TGo0WWlJU2xid2ZOZFU?oc=5" target="_blank" rel="noopener">Brooks Nader Opens Up About Cutting Back on GLPs, Focusing on Weight Training: ‘an Everyday Battle’ - People.com</a></div>
+<div class="article-meta"><span class="src">People.com</span> <span>2026-12-04 05:05</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Brooks Nader Opens Up About Cutting Back on GLPs, Focusing on Weight Training: ‘an Everyday Battle’ &amp;nbsp;&amp;nbsp; People.com</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDR2Z3hsQjNtbnVaazhvYnMwTVZWWm1iZUtLLW5iVHdOLTJuUkJYeEg5YTljN2JuOE93TG1KeGFuWmsyS0U4LTllZDBHR3hLLTRSd0h4cHZxRW40LXRKb1dGSHZ6NW1uYWxzbUxLUC1MV3dBbDlXalA2ZXBaLW0zMlhwc3ZtTFVIU2l0U2J3eVVCc3c?oc=5" target="_blank" rel="noopener">FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes - AJMC</a></div>
+<div class="article-meta"><span class="src">AJMC</span> <span>2026-12-04 04:44</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes &amp;nbsp;&amp;nbsp; AJMC</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Q2VHp4ODczWFJkMnpHcTV5RUZ3R2V5TXZUc213eHNmUmc5YldvR2ZTb1hpQlM5S2ZVQklLWVlhRWM2eUF5MFdJMUxVM3NOUUhJYnJtbHpaamhfeUpSMzNpbkhFZVdCX3FUR1VQR0oyLUVpRTRDbTlSZTd3cUVQUXpzX1VkTFdzVkNUeWRIU3pnVC0tX1FacXpqaF90Wk1Z?oc=5" target="_blank" rel="noopener">FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes - Medscape</a></div>
+<div class="article-meta"><span class="src">Medscape</span> <span>2026-12-04 04:00</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes &amp;nbsp;&amp;nbsp; Medscape</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPNV9vTG03X2h5UkZxUzBSNUNnc2h4VkcxeHVVR25wLWY3bGFXbXVueGM4ZDRweGRPVHc0M1VwT2pEODg0amhDbzY5MVpHT2lUMUVtQ0VoYW93S0ZFNVdXZlIwclZ6SVhpZG1GMWtWSnpfWTZRcTc0d2M1c2UwdFVWcUxNakFGRUVHQ2Jybg?oc=5" target="_blank" rel="noopener">Arrowhead details updated data for RNAi obesity drug - BioPharma Dive</a></div>
+<div class="article-meta"><span class="src">BioPharma Dive</span> <span>2026-12-04 01:30</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Arrowhead details updated data for RNAi obesity drug &amp;nbsp;&amp;nbsp; BioPharma Dive</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5" target="_blank" rel="noopener">After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes - Fierce Pharma</a></div>
+<div class="article-meta"><span class="src">Fierce Pharma</span> <span>2026-12-03 23:51</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes &amp;nbsp;&amp;nbsp; Fierce Pharma</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1rSlRxX21XbkttcE45N0MyeV9FWmw4Zk5STFlNMjhhSTlBd3lQNjFGdzQxcGNYNU5OeWkxbEVrRlhNWmdfM2ZJLUk5RTRVTEIweEJoVnNDR0FCeWxKQjV2SlgzanVCRl9CeFRRSlQ3UzExUHpET2c?oc=5" target="_blank" rel="noopener">Novo Nordisk Expands Oral Weight-Loss Push as FDA Clears 25 mg Ozempic Tablet - BigGo Finance</a></div>
+<div class="article-meta"><span class="src">BigGo Finance</span> <span>2026-12-03 16:05</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">Novo Nordisk Expands Oral Weight-Loss Push as FDA Clears 25 mg Ozempic Tablet &amp;nbsp;&amp;nbsp; BigGo Finance</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5" target="_blank" rel="noopener">8 Retatrutide Side Effects You Should Know About - GoodRx</a></div>
+<div class="article-meta"><span class="src">GoodRx</span> <span>2026-12-03 06:37</span> <span class="kw">retatrutide Eli Lilly</span></div>
+<div class="article-summary">8 Retatrutide Side Effects You Should Know About &amp;nbsp;&amp;nbsp; GoodRx</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOM28zVVNGME9aVDRfUTFUUWJvaVhmYXczdmtsT1ZaUjY3SVVNejZKU3hEbFlqaFdXbEpaZGY0a1VZVVBKdUJwQ0tVUl9jLWY2SmJmdFRCamNwNzAxaU43R09pLU5wdkpEU2dDWGN6RHBfbEI3UWxHbzJsOXJGbkpTWFBTVmtuU3hEVEloZi1vbm9JZldCd1o2cjRKQUNZTTBLaHc?oc=5" target="_blank" rel="noopener">GLP-1 RA Use May Increase Breast Density, Study Finds - The ASCO Post</a></div>
+<div class="article-meta"><span class="src">The ASCO Post</span> <span>2026-12-03 01:24</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">GLP-1 RA Use May Increase Breast Density, Study Finds &amp;nbsp;&amp;nbsp; The ASCO Post</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTBZQkcyWDNZM2J3Q2ZIdklYRkFEZ3N3a1c4YUQ4Z1ZDdWxwNHJqMEQ2dFlVZG5VcUJYa29VTTFQT2NwdE5iVUZocGpGSUJRMTA5N3FTQzZMRW9SbGFqcWlvcW5uTkdLX0ZfdjBibjByYzY3SVpjTjVfUVhpR0NycHhaNmJscjctMmhtTjBnYmJVZTd0RUJJaGhJTThCaGZSVEhhZ1pwdklST1JtbDBybkRBR2Z3dEFwVk5uWnNVU2RzQV9BbGc?oc=5" target="_blank" rel="noopener">Health Canada clears first GLP-1 pill for weight and diabetes - Benefits and Pensions Monitor</a></div>
+<div class="article-meta"><span class="src">Benefits and Pensions Monitor</span> <span>2026-12-02 22:15</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Health Canada clears first GLP-1 pill for weight and diabetes &amp;nbsp;&amp;nbsp; Benefits and Pensions Monitor</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVJOX2xNbThrLXNMUzdpWjU3OXRJR2NzMXFRMzBwTzJ0MF92dFZEUjh5VXROVm03YVBjNzU5TGxNdmh3ZTNrX1pVSDhsM2JpemM2TzdpWTRkRmdJMHZsT2JUc3hHaXBUYTlndkx4TEJmdXVqLXhBVnhqa2VjRWdrZVplaHBYTDRVd0k1TGZDMTdGU25lbkZ2QkR2eF9JbWFrM19IMElYd203UGdzSjNyUDhPNFpuWi1HbEJtQzJNZHBQR2tDUjhGWkhQRUVPWUxkak1La1JlaG0?oc=5" target="_blank" rel="noopener">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss - BioSpace</a></div>
+<div class="article-meta"><span class="src">BioSpace</span> <span>2026-12-02 10:01</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss &amp;nbsp;&amp;nbsp; BioSpace</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9BS2FlWENZMk8ydkpjWVNidHktOTU0MXNRZnB6QmdXTEFHQU9NcFRoLVdjU0NYOWZXZ1lHRXdfUVdKZ1JnYTQ4UjNQbWs3RmgzcDlEYU5uVmpzV08wTzZVTEc1SWtfc1AtQV9MS0NKMA?oc=5" target="_blank" rel="noopener">A hidden cost of weight-loss drugs may have a surprisingly simple solution - Science Daily</a></div>
+<div class="article-meta"><span class="src">Science Daily</span> <span>2026-12-02 09:33</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">A hidden cost of weight-loss drugs may have a surprisingly simple solution &amp;nbsp;&amp;nbsp; Science Daily</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNampWdXdOLVlTeHJ0dk1hbFhMSFA4NXRRd1pwNWp2ekJJeV9mZE4wMl84WE9faVZyM2NNQkVCSzRvVlN0aWhzeFBmQklvZWd5aFFJY3NfVWY4NlFXN3VGOXdaWmZxZGJXYzNaTERIR2o3Yms1TktaVWIwSXM2czRHeUJNMjE1NHNpRnFjR3NSWWZ2QW9kM1g2ZDVyVTZ0TUNjVi10Sk1BRWVlV095N2c?oc=5" target="_blank" rel="noopener">Study links GLP-1 drugs to lower risk of breast cancer recurrence - Scripps News</a></div>
+<div class="article-meta"><span class="src">Scripps News</span> <span>2026-12-02 03:59</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Study links GLP-1 drugs to lower risk of breast cancer recurrence &amp;nbsp;&amp;nbsp; Scripps News</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPemMwYU11eXh2cTVXS04zcndwWlRpUTZqYjZCYkdiS2tTR3BVUU9XenFRdDhsUGlrUE11S0kyZFd3SFNBcnF2TEN2QldoakpGc1NUSmVfRlVmS0cwcTJQWnlVbV9DTnNfczNWanRXSGwzMzBIQ2prTTNWQ2NaUXVOVlFYQ29uTjhtcDlYX05zNURnMngwaGE3T2pjSVRWbmpxVk9qMGxDWnVxUTJEUFd5bXdFTm9peFVCdFlwTVRBOTNlbmUtOWdyRWJrT0JYSXdBQ2t4TVJ2X19aeGlSTE45Yg?oc=5" target="_blank" rel="noopener">Purdue engineer researches GLP-1 drugs and teen bone development with implications for lifelong bone health - Purdue University</a></div>
+<div class="article-meta"><span class="src">Purdue University</span> <span>2026-12-01 23:13</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Purdue engineer researches GLP-1 drugs and teen bone development with implications for lifelong bone health &amp;nbsp;&amp;nbsp; Purdue University</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2c0dnNBZ2JGY3gzVzJWMUh1STgySFotaHRpWUdrTHRYZGU0RHBkQzV4R1EzZEJ4V3NuSU5rVkhPbERIZEVTbEZFWkVWOUZOcWFJTFp6LWUtclZqemxUSHVOX0ZxaFBfWlVvS2hQaFRyV29YQThDeU9vdDBTTFg4S0NGbXFZZ1FwUVlVc1RpdzhCamtFaDdzRnRn?oc=5" target="_blank" rel="noopener">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss - Yahoo! Finance Canada</a></div>
+<div class="article-meta"><span class="src">Yahoo! Finance Canada</span> <span>2026-12-01 23:00</span> <span class="kw">orforglipron Foundayo</span></div>
+<div class="article-summary">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss &amp;nbsp;&amp;nbsp; Yahoo! Finance Canada</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmZRUW1TbUdYeEQ5YVFiMVQwdWhsR2xQaktQY21uZjU1c1BFLVZld2ltLWZqVXBqSlI4RmdxNVVPVFFYc3NLczVSREs0ODd2UEFJZEZTY0tWNm05MTZRcVlTeDFhdjF3RUhsQTlmRDRueTBLenlSVnpNRXRPMHJXMXE1dktiZFY4bFc5UWgwRDZ4bnphM3c?oc=5" target="_blank" rel="noopener">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss - Yahoo Finance</a></div>
+<div class="article-meta"><span class="src">Yahoo Finance</span> <span>2026-12-01 23:00</span> <span class="kw">orforglipron Foundayo</span></div>
+<div class="article-summary">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss &amp;nbsp;&amp;nbsp; Yahoo Finance</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxPb3RHa2Qtb20tbklpU1kxSElNUWtOYTlWaVJiUE1oNkxmRW81Q1kyeEpyS0RTMG1sa0kzalpWUENyd0ZoaDBEcEx2LWlLSVhaQzdhMGFCaTJaWlpSVFhNeFJqOG55amc0ZW0zdThVNjVNN1p6T0d4cVZvR1NQaHBoN3haQW9Gb2NGYldaMjlDRDhCVW5sRUl4SUpmRFR0a1hVR2x3QmxEelpxSHJUN0RpVEFEMzZxVDN0dUFQSk05dlEyWmdNc05oWC1QZ09Ba3RMN2JPOVVldHlvY3VXZkd3NjFHUzV3b0JVU2pUa0lnWQ?oc=5" target="_blank" rel="noopener">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss - PR Newswire Canada</a></div>
+<div class="article-meta"><span class="src">PR Newswire Canada</span> <span>2026-12-01 23:00</span> <span class="kw">orforglipron Foundayo</span></div>
+<div class="article-summary">Lilly&#x27;s Foundayo® (orforglipron), approved as Canada&#x27;s first and only once-daily GLP-1 pill for weight loss &amp;nbsp;&amp;nbsp; PR Newswire Canada</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjdKajJ5WWZBTnJjaDR3UDhkc1RLOURnTzRpcFRmZWxGOFFyOXhQVFNqTkdMc1NxTFAtOXNkdEJZVk1GOVlyUjM1b2R2Tnl2YU01SmFPNEY2QTRFMmlNYlQ4UEhEZWpDWGc3QUhGTDhFR0l6QVZ4YWtVRGVmZklocU1UVlRkT3gtblVqV0ZVRVZ0TFhROXpN?oc=5" target="_blank" rel="noopener">Where Do Patients Go When Employers Drop Coverage For GLP-1 Drugs Like Wegovy? One Doctor Says Patients Follow These 2 Options - Yahoo</a></div>
+<div class="article-meta"><span class="src">Yahoo</span> <span>2026-12-01 21:30</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">Where Do Patients Go When Employers Drop Coverage For GLP-1 Drugs Like Wegovy? One Doctor Says Patients Follow These 2 Options &amp;nbsp;&amp;nbsp; Yahoo</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUh1aXU1TDU0Z0JYeEw4Vk91NlBkUHkwQ2JXTkpSQ0FjSm1lbXJ5MkdNajI2MVp0NVU3MUNsVm5TdlFmckk4aXVQeHE4ZWdEOTcwZ2MxWFVhMHVHWER3WlBnVmFNdk0tVjlrcDJGMDRqNkdiMmVXaDg3clpVQ054amZNQWpkUThpZnhteFdkRzFYMmhUeGpJUHdnVkt1b05W?oc=5" target="_blank" rel="noopener">The GLP-1 Bridge program has an awareness problem, survey finds - Fierce Healthcare</a></div>
+<div class="article-meta"><span class="src">Fierce Healthcare</span> <span>2026-12-01 20:00</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">The GLP-1 Bridge program has an awareness problem, survey finds &amp;nbsp;&amp;nbsp; Fierce Healthcare</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRWl6cmMxa2M3dVlBbFhmTnpTeUM5S2w3TnhMb05pR1laYTh6RU0ybzJOR3p4cEc4a3FUWXhGWXNMQm1tdlF3QXJCRHFFZ2YtNEJnNXNMZGdnTk9OeVo3VWtOeVdUYzZQNjFDRUhVemF6d3ZwVGo2WGYySzUyUTY0ck1DeXk2aFRiX2VUNjFzWTFva1RPOEdFYjhybi1wVi10ZUVlbWxvRjZZLVcyZ3ZPSnQ5d2h1dldmdy00aWczV3dsa2JyaHdKbWJUWGhTRWxteEp1NnpaRklCNmlqNWMyWFd3UlJLbXgwU283MXRXcFJrZGNsWGRCVzhmbmFkWW5WcWdiZFJiUm81N2dRdFN6VUpmaHZJb2dKdUdRZ3VJa3VVZ3poYWl0R2RwOA?oc=5" target="_blank" rel="noopener">New OCAN Poll: Over 60% of Older Adults Demand Permanent Medicare Coverage for Obesity Treatments as Knowledge Grows Around the GLP-1 Bridge Program - Business Wire</a></div>
+<div class="article-meta"><span class="src">Business Wire</span> <span>2026-12-01 20:00</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">New OCAN Poll: Over 60% of Older Adults Demand Permanent Medicare Coverage for Obesity Treatments as Knowledge Grows Around the GLP-1 Bridge Program &amp;nbsp;&amp;nbsp; Business Wire</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaEtuXzNYdzB6OG9uZzF6ellEclRHT0ZMeHlIOWxWZjJSLTBfN2xMenZXc0VHS2RmX3lGRV95bkZXUGhzMWJ3ZGk0dGZ1bHExdWhMNW5jQTZKYUhtV212S2FPWTNhOVB2SGxvUE0zM25rcjF4VVRHbmhJWENLM3NON3hPemphbEVyaEFVb2pIWVI5eHF2bVU1ZE11alg3SThvRkkzMndBcU1xa2thTVZIeEgwYVdCa3VtNnZrMlluT1Q3Wmc?oc=5" target="_blank" rel="noopener">Tricare for Life Dropped Your GLP-1. Medicare Could Cover It — Act by Dec. 7 - Military.com</a></div>
+<div class="article-meta"><span class="src">Military.com</span> <span>2026-12-01 06:09</span> <span class="kw">Medicare GLP-1 coverage</span></div>
+<div class="article-summary">Tricare for Life Dropped Your GLP-1. Medicare Could Cover It — Act by Dec. 7 &amp;nbsp;&amp;nbsp; Military.com</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHBpU1k4eUU5bmdrOEhHeEpiNlpIaUhjRFdxX21BYnJKRFJhSVZma1AzUVUzMHBwNkVJYnVWS1FuTmpybWQwMXZtREFIaWtWY0lXellpZFpUbF92a3phNHJzbXdzajE0NURiNTFlbGQwR2dNQ1hNalgtRGN5bFN4OEJKM0tRekhwRmNyNzBxT2cySURwaFIzYk9FTkhpNlJ1QUp5aWEtR3N2TkZiQjNLbVA4cw?oc=5" target="_blank" rel="noopener">GLP-1 Drugs Linked to Lower Breast Cancer Recurrence Risk and Health Benefits Beyond Weight Loss - TODAY.com</a></div>
+<div class="article-meta"><span class="src">TODAY.com</span> <span>2026-12-01 05:50</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">GLP-1 Drugs Linked to Lower Breast Cancer Recurrence Risk and Health Benefits Beyond Weight Loss &amp;nbsp;&amp;nbsp; TODAY.com</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQNG1SLXo4WkZuOUpJX2F3X2EyZ19XWXVjdUhVRXdGTWg5NzcxNjg0ZFlycFNzNmZGY0diSENDRDZtR2JjWUZpTTNlNTdkQXlsTVUtenpSdG81X1pqTkVvNmdBSGpyZ3RlWm9uUjB3RTNzaU16OHc3LVNvMHpESTZLQ3RBUjBLREhiTElCUGg4Nm0weUdDUERZWDZvM29UZDkt?oc=5" target="_blank" rel="noopener">GLP-1 Weight Loss Linked to Increased Breast Density - Medscape</a></div>
+<div class="article-meta"><span class="src">Medscape</span> <span>2026-12-01 05:24</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">GLP-1 Weight Loss Linked to Increased Breast Density &amp;nbsp;&amp;nbsp; Medscape</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBfcThaNUxRdmFpcmZxWnM0bHpNQk1sdGRNbUZKUzRjcHpIXzVwZEdWNXBvekszRVM4NFFuUjlfLXlTbWZhTzZyU0ZJRFFId0ltS1lOSWJmVHVoSERZQXFnaENkZHM0c05LN0tFYlpTYmEzbXBwZWVKZEZyUzJUNEd4UlZKUW1oYjA5SGtpYW9CNnhDcEc3U1JkYzFab1dtTEZHRk1XMGY0amc1NWREYjB3X1pFYW9FV2l6R3pqNDZaMVk?oc=5" target="_blank" rel="noopener">Weight Loss Drugs Linked to Reduced Risk of Death and Cancer Recurrence in Breast Cancer Survivors With Obesity - NYU Langone Health</a></div>
+<div class="article-meta"><span class="src">NYU Langone Health</span> <span>2026-12-01 04:35</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Weight Loss Drugs Linked to Reduced Risk of Death and Cancer Recurrence in Breast Cancer Survivors With Obesity &amp;nbsp;&amp;nbsp; NYU Langone Health</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUNfb0RHdmdUNjlESzJsZVBiUklwVE9tM0UyN0VSUWpadEZhMzlrQnM5QUlFVVpwQy1hRWdBalZNdUhfWmRsOGNnVko5VEg4SXpJVldCNF9rWUctTlBld0dUNkhQOExNUlJ0VWtZNkNsNjVIVURscnA2N1hCVkN1WnQ0TDA2RVpMZXNrQldGU0gxNjcyTTVhVlhsTFFVU2ZRMUx5ZTNjQjdWc3RmZmZZQkZuUWVMclpy?oc=5" target="_blank" rel="noopener">Why ‘Cheap’ GLP-1s Are So Hard to Find – And the Few Ways to Actually Pay Less - US News Health</a></div>
+<div class="article-meta"><span class="src">US News Health</span> <span>2026-11-30 23:51</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Why ‘Cheap’ GLP-1s Are So Hard to Find – And the Few Ways to Actually Pay Less &amp;nbsp;&amp;nbsp; US News Health</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWJJNXpYdnJfbTRhbkZySTh2bUF1M0IwUWt3QnR3VnI2dXNoTDRpejVYZUpMcHFla3dsSFhzejFXa3pINHhaRnBzOS15TnZPNS0zLXJucmxTdl9jYlNJS2ljOU40UU1lUE41aHpkRkdhNFFVYTIzWkhpWTdIdUFMeUV2VGhLaWxSdTlNblk0TzREQlVDQ3J3WUtaRzdHTHdaSlRaaHdTWHAtQkRLVkxObUhUTFo5TjFUTVhB?oc=5" target="_blank" rel="noopener">Keeping pace with the obesity market: what a year of constant change teaches intelligence teams - BioSpace</a></div>
+<div class="article-meta"><span class="src">BioSpace</span> <span>2026-11-30 14:16</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Keeping pace with the obesity market: what a year of constant change teaches intelligence teams &amp;nbsp;&amp;nbsp; BioSpace</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHBSeHVzbzluTHhISHNzTk9JLVdaYVhsTFBlS2doNmtaQzZranJWMGhxUFFlMEJTQWVONWlzbnNmTmN3MncxbTFmcldZQi1fVWFHZ19QTEpiMmpROEZtM3dQazcyM3BRc2VJeFZjWFl5c1FuSGk3MmJJQWN1V3k1MHFycWVGTExzdUQxRg?oc=5" target="_blank" rel="noopener">Vision loss lawsuits target weight-loss drugs - KCRG</a></div>
+<div class="article-meta"><span class="src">KCRG</span> <span>2026-11-30 08:38</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">Vision loss lawsuits target weight-loss drugs &amp;nbsp;&amp;nbsp; KCRG</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEtURU5wN01teDZSM01JeG1nWm15Mnp6UHlyMFdDZklIV1QwRERjWjZ3MC13Zkl5SENqNDNEOFRqbGp3cVlZS1VSU1hpMXdBVXpKLUd1bUJ3ZzI4Yjh4T180enlKMlQ0ZmtVTEhOWXhxVWJZRDhuRU9uUVpOUDlmMGZ0V19YeFJ6TUF3Vy0xVEVjd0JIbkZpVFdtYWQ?oc=5" target="_blank" rel="noopener">3 surprising benefits of GLP-1 drugs — that are just for men - New York Post</a></div>
+<div class="article-meta"><span class="src">New York Post</span> <span>2026-11-30 00:43</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">3 surprising benefits of GLP-1 drugs — that are just for men &amp;nbsp;&amp;nbsp; New York Post</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmpTeS1uLXd2elZaeHJGTFpCODRSRHMxUUlJRVp4d0F0SjFGcnlISVFSWFVNOXpfWkJDMW5UUV9nUDllTmxBTHA5TFJzSjFvVkt1UnRjV3E0RDYzVlExU3p5aW1tODBwdVc5VFhoaEl6T2cwNF92VHRYdDdHZ1FucnFqaG01YTVnTTh0ekQzaEZaaWpxRHBZYzdfUmhTMVFJdHc1RFQ3SGY2UEx0cG9GcFJYYWdIVjRDWXF0WkRyc0tkUQ?oc=5" target="_blank" rel="noopener">How GLP-1s Are Changing the Way We Eat, Work and Spend - Bloomberg</a></div>
+<div class="article-meta"><span class="src">Bloomberg</span> <span>2026-11-29 18:00</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">How GLP-1s Are Changing the Way We Eat, Work and Spend &amp;nbsp;&amp;nbsp; Bloomberg</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHFoNFhKN3Y1QUJDTkhWWkNuZHY5YVk1Z250d3Jwd1pUWjJ4UDhndm9iTHJNSEkwMzFaRXRfczJIRDNWZjJBVGc3UVJ6NzdkODRNQTl2dnZ4OEduN2hjX21KbWpQQmtUd1BLSnJtSUNHa2p5SGxLSER6TkhaU3dKb3dpSmRpUzNqWXMxd1lTVWNiY1ZPZkpnNTNQVEg0dl83S3p3b1lSU1lzLUxpZW1LNEMySzNGc2hfNDYwaXhzbkpCY1RSY0RreWNkYmJ5YnUwRmVCbF9lcU9xRXpTRzJpdkZiSk1ILTVkZFlhZ1kxdklpMktNRnphZTJKNA?oc=5" target="_blank" rel="noopener">FDA Approves Wegovy Weight Loss Pill: What Consumers Need to Know Now - Prefeitura de São José do Rio Preto (SP)</a></div>
+<div class="article-meta"><span class="src">Prefeitura de São José do Rio Preto (SP)</span> <span>2026-11-29 11:13</span> <span class="kw">Wegovy oral pill FDA</span></div>
+<div class="article-summary">FDA Approves Wegovy Weight Loss Pill: What Consumers Need to Know Now &amp;nbsp;&amp;nbsp; Prefeitura de São José do Rio Preto (SP)</div>
+</div>
+<div class="article-card" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9Xb2h3bFE0NkpzRlpMT2Jaek1VQ05KbGxJUGVpVjZzN19IbFFYYVJpYkJoWXZrQTNjMFFLaUdISndxQ25fRDdiTlNzRW9iRmx3RlkwZGRRR2dMTUVrbWFESFZNOUo5eFNtY1F4aTNaSXQ0SUJ2Z0pMamxBeW5pZw?oc=5" target="_blank" rel="noopener">GLP-1 Weight-Loss Drugs Are Quietly Redirecting Billions in U.S. Consumer Spending — From Food to Fashion - Latin Times</a></div>
+<div class="article-meta"><span class="src">Latin Times</span> <span>2026-11-29 04:49</span> <span class="kw">GLP-1 weight loss 2026</span></div>
+<div class="article-summary">GLP-1 Weight-Loss Drugs Are Quietly Redirecting Billions in U.S. Consumer Spending — From Food to Fashion &amp;nbsp;&amp;nbsp; Latin Times</div>
+</div>
+<div class="article-card" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQYm5DUG8tM0lBWVpyODBEdmtqVGpxRDJ1WHRCQlptNzNfWktNVEhMbXRpOEFUUHJsbmZqVE1tclA0YTVBS3pRUlNZR2ZucXZSUXhJaDRGUDRzR056Mlk1UFJPLXM4ODhpMFF0V0hoWWNoUHZTbGZGNzZNTmNIQ3VhdzhTaml1SzVBWWcyQXdseC0xcWE2?oc=5" target="_blank" rel="noopener">The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro - Yahoo Finance</a></div>
+<div class="article-meta"><span class="src">Yahoo Finance</span> <span>2026-11-29 01:37</span> <span class="kw">Mounjaro Zepbound market</span></div>
+<div class="article-summary">The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro &amp;nbsp;&amp;nbsp; Yahoo Finance</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkp3WWI3NWVFeE1kQXJ3NV9OaU52VGMzV3VoMm9vSl9vYTRLM2V3WHZWTUtpcmNyNHlSWGpWLTRBTG9zWVQ1OFR5X3JQblFwOFRja0wteFpucU1DaGdlTUVwLVE2LTJFX3Boc05jQWE3ZlQ1MnV4ejRvZWxIaV9nOE5hVXBuX1RjakZxQVJWNUZOWEhnbmpMdW9CZXRCVDBNQ0tLQzFiUU5EcU5BUzZfOA?oc=5" target="_blank" rel="noopener">The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro - 24/7 Wall St.</a></div>
+<div class="article-meta"><span class="src">24/7 Wall St.</span> <span>2026-11-29 01:37</span> <span class="kw">Mounjaro Zepbound market</span></div>
+<div class="article-summary">The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro &amp;nbsp;&amp;nbsp; 24/7 Wall St.</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-glp1_side">
+<div class="section-header"><span class="badge dom">DOM</span>GLP-1 부작용·임상 리스크<span class="meta">4건 · 신규 3건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZRFpZYURlbDBGQjdnR09pVHFkNEo3SjZha0NTV2dHTXRwUXBGX2VMVHpvajdZbHU4dE9FZ0VFWVZ4dW4wMjFPLXdVZmNwOVNxbFp4NEhXMk1tR1hx?oc=5" target="_blank" rel="noopener">오유경 식약처장 &quot;비만치료제 휴대 반입 후 불법 유통 문제…부작용 안전 사용 알릴 것&quot; - 뉴스핌</a></div>
+<div class="article-meta"><span class="src">뉴스핌</span> <span>2026-12-02 16:00</span> <span class="kw">위고비 부작용</span></div>
+<div class="article-summary">오유경 식약처장 &quot;비만치료제 휴대 반입 후 불법 유통 문제…부작용 안전 사용 알릴 것&quot; &amp;nbsp;&amp;nbsp; 뉴스핌</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSFlicDNpTW9PU2pXNVBsV3psbTBodlluR01PREZjaTI2ckdSQjExaXRseUxEQjFwSlpoRWFNcFhJaVJibkZCVUVMVDdwMjlNbDBYMFlOWm8xckVvVjB2V9IBeEFVX3lxTE1kM2steHd6N0Y1cC1neWc3NWtqZ3o0MmYzOXVtam56Z0pieUhKemFpYmxJdGJDY0dwVGZYQ2FRYXhxczJ2Q3lXNnpCR0p0WDgxMVhZaDRDMEVnXzB6NHM1dzJFcWsyMFB5T251UXNUc3hoWlFGLXRYTg?oc=5" target="_blank" rel="noopener">[기자수첩]&#x27;스시자로&#x27; 광풍…비만약 부작용 간과 않길 - 뉴시스</a></div>
+<div class="article-meta"><span class="src">뉴시스</span> <span>2026-11-30 11:01</span> <span class="kw">위고비 부작용</span></div>
+<div class="article-summary">[기자수첩]&#x27;스시자로&#x27; 광풍…비만약 부작용 간과 않길 &amp;nbsp;&amp;nbsp; 뉴시스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1qWEMwMGFtZmgwcTY3cnhUN1F6cjJueGNDR0MxX0dwM3FvaFlCWkJxVDJMbE9GSjdpajJSM0ZwVjhUb2JxQnNqX3JiUFZlMTNjdmxWaHZPRGEyazJBWHRnUWh1SHhyeE5uZS1z?oc=5" target="_blank" rel="noopener">위고비·마운자로 효과 유전자검사로 분석… 엔젠바이오, 공급 확대 - 현대경제</a></div>
+<div class="article-meta"><span class="src">현대경제</span> <span>2026-11-30 09:53</span> <span class="kw">위고비 부작용</span></div>
+<div class="article-summary">위고비·마운자로 효과 유전자검사로 분석… 엔젠바이오, 공급 확대 &amp;nbsp;&amp;nbsp; 현대경제</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1WVG5BWFJPLThNblRoOGR2NjlWelhkcWRtcGIyejc3d3Q4TllkaVdqYmF5b0lKN3dPMGtrTEJNVDRKZ1pNOWYxYXNWVFA4U1hGQWEzNHd5ZXlxc2dob1VwZFRXa0NrcWxDVHoweQ?oc=5" target="_blank" rel="noopener">엔젠바이오, 비만약 유전자검사 공급 확대···위고비 열풍 속 ‘투약 전 검사’ 정조준 - 바이오타임즈</a></div>
+<div class="article-meta"><span class="src">바이오타임즈</span> <span>2026-11-30 09:50</span> <span class="kw">위고비 부작용</span></div>
+<div class="article-summary">엔젠바이오, 비만약 유전자검사 공급 확대···위고비 열풍 속 ‘투약 전 검사’ 정조준 &amp;nbsp;&amp;nbsp; 바이오타임즈</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-glp1_food_impact">
+<div class="section-header"><span class="badge intl">INTL</span>GLP-1이 식품업계에 미치는 영향<span class="meta">1건 · 신규 0건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5HS0dJR3V4NU1oMTZuZDl3el92bXlkdW9MRjFydklwa3U1Rzl1M1dIYXNORDRfWTJHRVduSkRyT1BGd3EzX1AwMFNYRUprVnpwYXp1aE54ZktTSzdGejE5Ylphd2p3LTM5cndN?oc=5" target="_blank" rel="noopener">식욕 줄이는 비만치료제…식품기업, 영양식에서 돌파구 찾는다 - 대한데일리</a></div>
+<div class="article-meta"><span class="src">대한데일리</span> <span>2026-12-03 07:56</span> <span class="kw">GLP-1 식품업계</span></div>
+<div class="article-summary">식욕 줄이는 비만치료제…식품기업, 영양식에서 돌파구 찾는다 &amp;nbsp;&amp;nbsp; 대한데일리</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-medfood_dom">
+<div class="section-header"><span class="badge dom">DOM</span>메디컬푸드 / 케어푸드 국내<span class="meta">34건 · 신규 16건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5rVzdKQnlCMjdLY0twYmRoNTZRMFJXOXJrN3lyZ0FpQ0xqY0I4dmJTNE5US1FfY0pQXzZ0RU5yVVV5a2J2TTRiV0RDemdaaDNqeWVhT0tLdnJTaldYbmp6RnktVVY5NWFOaWJN0gFvQVVfeXFMUGVkQnBqZXhGeVl0S0E1MHdSSlNNZnpjSUJYTkE3aU1hWlhZOW9ad1RpQTd3TEpDNFIwclphYW9zQnptbnJ5al85VjFMcWZDQVd3eE02U1psV01UZ3A0WXhiSXBDRzEyb0VucmZESW9F?oc=5" target="_blank" rel="noopener">이마트, 980원 ‘노브랜드 프로틴드링크’·4,980원 푸드케어 도시락 3종 출시 - 더퍼블릭</a></div>
+<div class="article-meta"><span class="src">더퍼블릭</span> <span>2026-12-05 09:08</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">이마트, 980원 ‘노브랜드 프로틴드링크’·4,980원 푸드케어 도시락 3종 출시 &amp;nbsp;&amp;nbsp; 더퍼블릭</div>
+</div>
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFA2X2pDUmVnV18ydW1mNF9EYmhJRnJMTzZyMlhNeHFfLWlRckZvcVU0UEJoZFk3RmxUUmVWMk82d2s0M2M2YTdhOWc0S2tsUUZBblNGOWJXZ3lIWkRxQVJwdHBMMDNQcWlkZnFn?oc=5" target="_blank" rel="noopener">CJ, 정기임원인사 단행…제일제당 식품·소재사업 대표 교체 - 시사오늘</a></div>
+<div class="article-meta"><span class="src">시사오늘</span> <span>2026-12-05 07:42</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ, 정기임원인사 단행…제일제당 식품·소재사업 대표 교체 &amp;nbsp;&amp;nbsp; 시사오늘</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1Tdnl3TjJELTRKNGtac3lEZnI5ZlhTRTBNTDNFRFMyYWtzS01rdFRiSDlZbVpDSkk4Q3YyQkZiMEhXckVlbG5EU0w0UHczLVM2bGI0UjMyUVQyUGIybjUyS0ZNQ1huanRIQzhqemdR?oc=5" target="_blank" rel="noopener">CJ제일제당 식품부문 박린·핵심소재부문 김대현 대표 선임 - 세이프머니</a></div>
+<div class="article-meta"><span class="src">세이프머니</span> <span>2026-12-04 20:05</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ제일제당 식품부문 박린·핵심소재부문 김대현 대표 선임 &amp;nbsp;&amp;nbsp; 세이프머니</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9EajYwTjE2U2JjU0I0bEx1c19uQkt3anJ6andzUE1Qd0JGWTR4S2xwOUw3U21HeUl2U0JUaDhhaExFV1IyVk04NDVmTGVGQ2Z2V01WMG5ZVHZNN2pONlNwN0ZROXY2ZlhMOEtF0gFvQVVfeXFMTzhwWjdSajBnTVdwN2FxTkdNeE53TGFVb1NDbTlSM3RnVnFjcjUxNmo4dGtxZmJvRG9Qa3pDc0dQUjU1VGtwa0NoaTNtUFJVNzJ2SURRb0llZmFTZGxZMFZWWW1ibEN5bFJNLXdCbmI4?oc=5" target="_blank" rel="noopener">CJ제일제당, 박린에 K푸드 해외 확장·김대현에 핵심소재 수익성 개선 맡긴다 - 더퍼블릭</a></div>
+<div class="article-meta"><span class="src">더퍼블릭</span> <span>2026-12-04 16:13</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ제일제당, 박린에 K푸드 해외 확장·김대현에 핵심소재 수익성 개선 맡긴다 &amp;nbsp;&amp;nbsp; 더퍼블릭</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkUEc1NzZnNEYzTE16RjRpS0l5NjE0OXB0U0t5M3FKSmRZRjB5OU16Q21vd2RNcUdhX251eEpaTHRDdV9WdWZjcHhveE1XV01FZnh1S2EyeHliWVd2em5QODRSWE0?oc=5" target="_blank" rel="noopener">비비고 키운 박린·재무통 김대현…CJ제일제당 ‘성장·쇄신’ 투트랙 - 디지털데일리</a></div>
+<div class="article-meta"><span class="src">디지털데일리</span> <span>2026-12-04 16:05</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">비비고 키운 박린·재무통 김대현…CJ제일제당 ‘성장·쇄신’ 투트랙 &amp;nbsp;&amp;nbsp; 디지털데일리</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaTFKbVF2WDVJaFRNYWtpZElVU3BmcG9rNFA3Y0J6RGlKUHA2d2Y2TW96REluTFhMR0FNVTBFNWRyakg1RHlqR1ZZNG15VkpTYTh1bzQwb2plaUxCTWhDdWFZTTduT1EzbjlwWkxURDY?oc=5" target="_blank" rel="noopener">박린·김대현 CJ제일제당 부문 대표, K푸드 확산·수익성 강화 ‘쌍두마차’ By FinancialPost - Investing.com 한국어</a></div>
+<div class="article-meta"><span class="src">Investing.com 한국어</span> <span>2026-12-04 16:05</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">박린·김대현 CJ제일제당 부문 대표, K푸드 확산·수익성 강화 ‘쌍두마차’ By FinancialPost &amp;nbsp;&amp;nbsp; Investing.com 한국어</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EUTdUb3dTR2tQcnRsUTlwOGxfN3pCOTNMTGRWOS1xdUZQY1l0QnpxTFJGX1RCZW9VYkRibHFWaHVMOXRDVDFVSHFlS1RQUQ?oc=5" target="_blank" rel="noopener">CJ, K푸드 성장·사업 혁신 승부수…제일제당 박린·김대현 대표 발탁 - 전자신문</a></div>
+<div class="article-meta"><span class="src">전자신문</span> <span>2026-12-04 15:37</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ, K푸드 성장·사업 혁신 승부수…제일제당 박린·김대현 대표 발탁 &amp;nbsp;&amp;nbsp; 전자신문</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFB4bFI2VjlneGpsUkZ4R2dRYUNpb0dZUEgyRmMtOHhtQWpJZExBT1hyYU1xMVVvT1JTLUJEXzZVMVMtNXBkQ2lBaUNISVhmVklQYjIwQ1FDUnJVbEtJd3FBQjR2Njg2cW5tQkHSAW9BVV95cUxPRHE3QjRmQV9hdWVyRXctam9FZDRpMERPRlpYYXRybENXclJDLTdzX3FlTzRPY3gwRDg5WGJ2amg4bFVneGZUM24tbUdlYl8yWGRTZmNyQXhSampqbDc3amRCQ1pRaHI1R2xVdVFFVW8?oc=5" target="_blank" rel="noopener">CJ그룹 정기인사…제일제당 식품사업 박린·핵심소재사업 김대현 선임 - 머니투데이</a></div>
+<div class="article-meta"><span class="src">머니투데이</span> <span>2026-12-04 15:34</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ그룹 정기인사…제일제당 식품사업 박린·핵심소재사업 김대현 선임 &amp;nbsp;&amp;nbsp; 머니투데이</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE51c0xHU21LRmtHMThpNTBoeGI0Q18ycUUxTkp5NWROMXNVNW1vdmtOdXl3eFBJZ01VblptNjdaNzRtVU1zeEwtVjlaV2dKOS04SjVOZTdvV2x4YWdHcVdTQTl0bldMdGxZVG5yRjZvblLSAXRBVV95cUxPbEczUTJhS3Bkekg5aU15bjkzTWw3cUVPaVBNSGNXV1VqcXVUX1dNTGpSaG9wazNONHdENlhFUTZkd3REX2hFV2VQU0htOS1VWVVva1lRQy14bXlSbm12VEVFV1M1cVZlX25oQlRfWHJHRzRadg?oc=5" target="_blank" rel="noopener">이마트, 980원 노브랜드 단백질 음료 출시…케어푸드 상품군 확대 - 주간한국</a></div>
+<div class="article-meta"><span class="src">주간한국</span> <span>2026-12-04 14:20</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">이마트, 980원 노브랜드 단백질 음료 출시…케어푸드 상품군 확대 &amp;nbsp;&amp;nbsp; 주간한국</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE96dktLRHotVzA4a3E5ZEFkRGd0Q1FKMFFuMDBXMXBRZnVDeElQdndnMEZhdXp0VGV1TXFnUVZQZncza1FHNURTV0lDaGFWMFNvOG5qM3pjVkpNeVFxeXE0MlNIN2JLQVJHVWs3VFlqY9IBc0FVX3lxTE13ZXpRMlBsbmNvMUtGZGJXUHltc0FnZkNEZ3FLZjgzeFh4OE5VTFJMcTZYdElnREkwUkhnb05HQUl5TkNITUZSOUlHcnZkc2FpelMzSGpPamhZc0x0eDVidlBVZkZFeWxjYjZubmU1bTlEcjA?oc=5" target="_blank" rel="noopener">이마트, &#x27;케어푸드&#x27;도 초저가…980원 단백질음료부터 4980원 도시락까지 - 뉴스웍스</a></div>
+<div class="article-meta"><span class="src">뉴스웍스</span> <span>2026-12-04 08:16</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">이마트, &#x27;케어푸드&#x27;도 초저가…980원 단백질음료부터 4980원 도시락까지 &amp;nbsp;&amp;nbsp; 뉴스웍스</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE52Z0J2OVAzM2dyM2pmRHF0dldGOU1HQnl5SnRVczFpTVM3T1lPeU0ySW1rN0pTUE1OMnpTTldOa0Zzd3BrdkFoV2pkZ01MLVdsbl9MMjJzZzlYZjB5QkY2OGtCT1hBZkhMNVFyYkxfUGEyMk0?oc=5" target="_blank" rel="noopener">이마트, 초저가 노브랜드 프로틴드링크 출시…케어푸드 라인업 확대 - 스페셜타임스</a></div>
+<div class="article-meta"><span class="src">스페셜타임스</span> <span>2026-12-04 06:22</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">이마트, 초저가 노브랜드 프로틴드링크 출시…케어푸드 라인업 확대 &amp;nbsp;&amp;nbsp; 스페셜타임스</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE95SkJMRjYyOTZ0YXJHMkN0VzRPV3Q2dmpEeTdhVzlFYVhRdjdPTUxvZzJuTjl0VzROMlZKaU84UHBoemFnSzIxT2dFbm5sMG9wQkxJRXBjZzEwSTZB?oc=5" target="_blank" rel="noopener">대구한의대 메디푸드HMR산업학과 메디푸드음료연구회, 짜장면 나눔 봉사활동 펼쳐 - 아시아뉴스통신</a></div>
+<div class="article-meta"><span class="src">아시아뉴스통신</span> <span>2026-12-03 19:26</span> <span class="kw">메디푸드</span></div>
+<div class="article-summary">대구한의대 메디푸드HMR산업학과 메디푸드음료연구회, 짜장면 나눔 봉사활동 펼쳐 &amp;nbsp;&amp;nbsp; 아시아뉴스통신</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaS0swVjNpOE1LYmpMMVZHc3JKcWdPRVFSbTdqX3VROG5zWFgydHFOQ1dnWTdPeTlTTEhrLWwwSHl4RUhmQlV1eFhPWUV5aGhaTlZhQWc3WUJZbTluN2s4LWEzNkdMMk0?oc=5" target="_blank" rel="noopener">대구한의대 메디푸드음료연구회, 연화원서 짜장면 나눔 봉사활동 - 국제i저널</a></div>
+<div class="article-meta"><span class="src">국제i저널</span> <span>2026-12-03 17:00</span> <span class="kw">메디푸드</span></div>
+<div class="article-summary">대구한의대 메디푸드음료연구회, 연화원서 짜장면 나눔 봉사활동 &amp;nbsp;&amp;nbsp; 국제i저널</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5FQk1oWDE2SWZRTG1pR095S19wd2trdndFcUE0RlM5a0lZdC1FanA4Z21WdGR2cy1BUkhvQzNqWVhzUEJSZGg5TDFFM3hoeFF0emdSX29kYlM1Ulk0NzVYZ0V1V21zRk4wQy1YdmdB?oc=5" target="_blank" rel="noopener">[EZ 진단] “당뇨식단 다시 짠” 풀무원, 디자인밀 앞세워 케어푸드 시장 공략 - 이지경제</a></div>
+<div class="article-meta"><span class="src">이지경제</span> <span>2026-12-03 11:33</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">[EZ 진단] “당뇨식단 다시 짠” 풀무원, 디자인밀 앞세워 케어푸드 시장 공략 &amp;nbsp;&amp;nbsp; 이지경제</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9uRktnbHY2WHhYclpLS3RoZUVDaHNma3VUc2x0LXEybWZhOHI0T3VLNlpnSWZRY1N2THBZdURBLWp0Y3R1ZVZ1d3JUQTh4WUVnbEJYanJoSmNDcW9sXzVnWTdib3NVdHNJUU5jbTlwZEYyTkhG?oc=5" target="_blank" rel="noopener">[오늘의식탁] CJ제일제당ㆍ오리온ㆍ풀무원ㆍ남양유업ㆍ대상ㆍ아워홈ㆍ샘표ㆍ현대그린푸드ㆍ농심ㆍ스타벅스ㆍ삼립ㆍ파스쿠찌 - 대한경제</a></div>
+<div class="article-meta"><span class="src">대한경제</span> <span>2026-12-03 10:04</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">[오늘의식탁] CJ제일제당ㆍ오리온ㆍ풀무원ㆍ남양유업ㆍ대상ㆍ아워홈ㆍ샘표ㆍ현대그린푸드ㆍ농심ㆍ스타벅스ㆍ삼립ㆍ파스쿠찌 &amp;nbsp;&amp;nbsp; 대한경제</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUTNnWlVEOXVBVzNrWDVUSHZObFV1NUlWeWVHaE50aG1qWlF4Q1plMzZ6eGxDZ1NzUnNEaktEMHVSZUd0QjBic1A1VUdvM1gtUG94WFlYdDdvY28?oc=5" target="_blank" rel="noopener">[똑똑한한끼] 팀홀튼, 스타벅스, 빽다방, 매드포갈릭, 풀무원, 오리온, 농심, 샘표, 일화, 삼성웰스토리, 현대그린푸드, 컴포즈커피 - 에너지경제신문</a></div>
+<div class="article-meta"><span class="src">에너지경제신문</span> <span>2026-12-03 09:00</span> <span class="kw">풀무원 케어푸드</span></div>
+<div class="article-summary">[똑똑한한끼] 팀홀튼, 스타벅스, 빽다방, 매드포갈릭, 풀무원, 오리온, 농심, 샘표, 일화, 삼성웰스토리, 현대그린푸드, 컴포즈커피 &amp;nbsp;&amp;nbsp; 에너지경제신문</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQmEzSG5oRnVleWRmcVVaaV9TdFVHMXZDYzNEdTBsYUxtUXJoVGtYTURpN19vcGZnMEdwNTdjSVVrVzNTZG9IQTdyT0Rnbk9yZC1FMHVzdmN6QjlFcmZCejJfb21CaTJEemp4WjBzYWswbjjSAXdBVV95cUxPeWl1VVFrRDhzSkstLWdxb19qMUhvOVN0OFNINldybnNSX1pvNXptenZNWHBDVG9UZUlmQXdZR0FNWnJUWXc4MFZJMERuTFI0YVlMb1BuT1Zkc3JWWEpTRDloWl9LY2xqenV6MkkxVUZzM3Nhd2dhNA?oc=5" target="_blank" rel="noopener">K-푸드 수출 확대 기대감… CJ제일제당·농심·오리온도 상승랠리 합류 - 핀포인트뉴스</a></div>
+<div class="article-meta"><span class="src">핀포인트뉴스</span> <span>2026-12-02 15:58</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">K-푸드 수출 확대 기대감… CJ제일제당·농심·오리온도 상승랠리 합류 &amp;nbsp;&amp;nbsp; 핀포인트뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUjJpb0xPNUZnWWx5R05adkEtaU9uYzU2N1FLLUJkSHZuUktzd1VqZTdvM042WkZ6VXRXRThZN2JKal9VblJDMWZ2OVlCZFdnRWpET2FUZlRYRGlR?oc=5" target="_blank" rel="noopener">CJ제일제당, &#x27;2026 대한민국광고대상&#x27; 2개 부문 수상.. 마케팅 경쟁력 증명 - 한국재난안전뉴스</a></div>
+<div class="article-meta"><span class="src">한국재난안전뉴스</span> <span>2026-12-02 14:01</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ제일제당, &#x27;2026 대한민국광고대상&#x27; 2개 부문 수상.. 마케팅 경쟁력 증명 &amp;nbsp;&amp;nbsp; 한국재난안전뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSWdOMm9acmtJeDdoYVpKdHRZSGxsS0U0TTRtY3JmRmEzVUR5X0RJYUJtLTdpaW9pOV9tQ1JQN3JFR0U5dHdhS3doc2VMTWdITExKNG1BV0c3d1hFN3NPYzFZTVp2UE0?oc=5" target="_blank" rel="noopener">CJ푸드빌·CJ제일제당 ‘COMMON EATS’ 1호점 오픈·&#x27;2026 대한민국광고대상’ 2개 부문 수상 - 여성소비자신문</a></div>
+<div class="article-meta"><span class="src">여성소비자신문</span> <span>2026-12-02 13:37</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ푸드빌·CJ제일제당 ‘COMMON EATS’ 1호점 오픈·&#x27;2026 대한민국광고대상’ 2개 부문 수상 &amp;nbsp;&amp;nbsp; 여성소비자신문</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9PbXVkTHVGSHI5QXRzRlZ0NEdreThnX1l1dklHNE1rSExhbjZqYkdsdnlQRGxlZWo1R19nSlhweEZwQmtCcVQ2RlY5cHBmX0RTbmtKU3AzeGxQYlVuVktPQUlpUTFDMlQ4bmFNelA1Y1hWRmpRR3RR0gF3QVVfeXFMT09tdWRMdUZIcjlBdHNGVnQ0R2t5OGdfWXV2SUc0TWtITGFuNmpiR2x2eVBEbGVlajVHX2dKWHB4RnBCa0JxVDZGVjlwcGZfRFNua0pTcDN4bFBiVW5WS09BSWlRMUMyVDhuYU16UDVjWFZGalFHdFE?oc=5" target="_blank" rel="noopener">요양원의 끼니, 마을의 발전소...서비스는 현장에서 완성됐다 - 소셜임팩트뉴스</a></div>
+<div class="article-meta"><span class="src">소셜임팩트뉴스</span> <span>2026-12-02 11:32</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">요양원의 끼니, 마을의 발전소...서비스는 현장에서 완성됐다 &amp;nbsp;&amp;nbsp; 소셜임팩트뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZVR3QWluYU5GZnY3aDRGY21wSWw3UmtHRmtpbmRvMF9XX2RMSWxWRmZzaUN4NjRfLS1MUE02U094Rmp2QUlzM2VONUtYZC1kWlB5ZjZEbE92U2gzRUE?oc=5" target="_blank" rel="noopener">CJ제일제당, &#x27;2026 대한민국광고대상&#x27; 2개 부문 수상.. 마케팅 경쟁력 증명 - 한국재난안전뉴스</a></div>
+<div class="article-meta"><span class="src">한국재난안전뉴스</span> <span>2026-12-02 10:00</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">CJ제일제당, &#x27;2026 대한민국광고대상&#x27; 2개 부문 수상.. 마케팅 경쟁력 증명 &amp;nbsp;&amp;nbsp; 한국재난안전뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9lMnYzWkdZOEhLNWpJV2lpSzVQRkMzbnV5eGh1VmxadXBsVS1OZzFIV296M2ZnRWFBa1NjLUhya1hXcHFLUXA5cEZFdVJuazVGa0xjUVB6d0pqYWVab3JJLU1IOU5xRVdXNTN6Vw?oc=5" target="_blank" rel="noopener">“인삼 재배·약용문화 역사와 전통 이어갈 것” - 한국농어민신문</a></div>
+<div class="article-meta"><span class="src">한국농어민신문</span> <span>2026-12-01 19:38</span> <span class="kw">메디컬푸드</span></div>
+<div class="article-summary">“인삼 재배·약용문화 역사와 전통 이어갈 것” &amp;nbsp;&amp;nbsp; 한국농어민신문</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBFcjVtOTBqNVhMbUlZcGNXck1BdWNuV2ZiUDNZc2p0U2dkNHE3NU9uSXNpeGdjb2FqSmd6OEl3em5WMmlDN0xYb3h1YkI4S1RzOERZRlJmOGUtUE9QbFBqajJWdWlZZXV1LUVBWtIBcEFVX3lxTE5uaDdicXFhbUw1UTlRTUlxMlY1VFFpOS1BWEU0aFRrdXBvMGFYRXQzUVZQU1A0SUdNMXhxdGpzcnNVd2Yxb19JSk1nazU1NjVmSUFZc1BGdmVpR3Q3aGdha3RWMUx3Y1lVTXBaS3Z1RFg?oc=5" target="_blank" rel="noopener">남양유업, 네이버 해피빈과 뇌전증 환아 지원 - 한국금융경제신문</a></div>
+<div class="article-meta"><span class="src">한국금융경제신문</span> <span>2026-12-01 19:01</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">남양유업, 네이버 해피빈과 뇌전증 환아 지원 &amp;nbsp;&amp;nbsp; 한국금융경제신문</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBuZ1duaVp4d25faThRYl96UUZHT08tTmtUR0hoRWJLN1oxUlhOZHZEQnRLSnlNa0FPejV6LUFOWVRkNUh4c2ZsVnlxZ18tTkY0RGl0Z1Y3OGNHRmVzRk1lUVppTWVWenJpNGZDU3NEZw?oc=5" target="_blank" rel="noopener">쿠팡, 크리스마스 푸드 마켓 개최…홈파티·연말 선물 수요 공략 - 이코노미사이언스</a></div>
+<div class="article-meta"><span class="src">이코노미사이언스</span> <span>2026-12-01 15:16</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">쿠팡, 크리스마스 푸드 마켓 개최…홈파티·연말 선물 수요 공략 &amp;nbsp;&amp;nbsp; 이코노미사이언스</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWFV2S2FCeEp4RlFYMzQ1NTY4dVo1SFgtODBkMVd4Q2ZBa3NzbkZVblRYbkhXdjE5Vk1TMlctQ3lsdFQ4ZEI2U0tBOFdHMzhMU0VpTElwVnNtN1lsZDRBWmVGTTREbDZMblI4MQ?oc=5" target="_blank" rel="noopener">쿠팡, ‘크리스마스 푸드 마켓’ 개최 … 연말 홈파티·선물 수요 공략 - 워크투데이</a></div>
+<div class="article-meta"><span class="src">워크투데이</span> <span>2026-12-01 13:23</span> <span class="kw">CJ제일제당 케어푸드</span></div>
+<div class="article-summary">쿠팡, ‘크리스마스 푸드 마켓’ 개최 … 연말 홈파티·선물 수요 공략 &amp;nbsp;&amp;nbsp; 워크투데이</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZWwyY3lwR1dwdC1xQTFVVjlBS000S0RnYzZFMDNzM1REcVA1VXhBQ25iQVZhX2lqMHZzSThab2htQjVKRVZ5Qkg3a2dWekxLSnF6dGJDWVZSVko3ZWRMMHFGS1E?oc=5" target="_blank" rel="noopener">남양유업, 뇌전증 환아 지원 확대…해피빈과 ‘퍼플투게더’ 캠페인 - 매일일보</a></div>
+<div class="article-meta"><span class="src">매일일보</span> <span>2026-12-01 09:42</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">남양유업, 뇌전증 환아 지원 확대…해피빈과 ‘퍼플투게더’ 캠페인 &amp;nbsp;&amp;nbsp; 매일일보</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE8yYV9VS3MwbzlnRVJja1UwQmhmLVlGYV93c202TG1zb0xNczY3ZTVhb1dwYUZMYTdqQUJqOHU1VDAwWXg2c1hxbksyRGRrVnNGbGJfUTNuVDJrOExHWURURmVHNGd3d19SRXJtZU1mWQ?oc=5" target="_blank" rel="noopener">남양유업, 24년째 뇌전증 환아와 동행…&#x27;퍼플투게더&#x27; 캠페인 - 뉴스퀘스트</a></div>
+<div class="article-meta"><span class="src">뉴스퀘스트</span> <span>2026-12-01 09:34</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">남양유업, 24년째 뇌전증 환아와 동행…&#x27;퍼플투게더&#x27; 캠페인 &amp;nbsp;&amp;nbsp; 뉴스퀘스트</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5xRTM1cHdDQlJ2dnFUVkZZSEhDdHhTa3Zvd2tlTXhKRTRfWVljMkhzRGJCZE5pWUN2akI5dHlDSE1rNU1WWlROLU8wMFZDcmxxUVlWVFdkOElvUUZ4UXcwRnlSSUVCcFRLcU40Z9IBcEFVX3lxTE1uRXdxSk4zUzFrV3N2TUprRmlIQm43bDZLOENJanQ2XzduMTlNQ2syVDZvZjRmU2t0M2JwQUQ5Z1ZIcS1HUVRVMy01SFIxU29hci1GZXMyTjRKWmVhZkhlU3kybExmQzhqd2E4aF9rUzI?oc=5" target="_blank" rel="noopener">인삼 문화 유네스코 등재 본격화…“고려인삼 가치 세계로” - 한국농업신문</a></div>
+<div class="article-meta"><span class="src">한국농업신문</span> <span>2026-11-30 18:27</span> <span class="kw">메디컬푸드</span></div>
+<div class="article-summary">인삼 문화 유네스코 등재 본격화…“고려인삼 가치 세계로” &amp;nbsp;&amp;nbsp; 한국농업신문</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSlVGMld2WW00TVFMS1lWR0hPd0xJcGlOOXBCSURhNkhPWUVleWJWaUI5cndMWmxSWWR3bXFpZWpnMXQ1QW83OHFLQkdVS0lCYmc2SWo2OXM3OTJjeXE3WFpZQXVpOF9FelI3RmZrOA?oc=5" target="_blank" rel="noopener">신성장식품 ‘성숙기·인식 확산 품목’ 양분 - 식품음료신문</a></div>
+<div class="article-meta"><span class="src">식품음료신문</span> <span>2026-11-30 14:29</span> <span class="kw">고령친화식품</span></div>
+<div class="article-summary">신성장식품 ‘성숙기·인식 확산 품목’ 양분 &amp;nbsp;&amp;nbsp; 식품음료신문</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE81TkZvajdLQUh0TWoyU1ZLYmx4N1FFZGQzVGpkWUhCSmlEaE5KczBTUnRXMG1JdWVfYmVBZ0N5VHM4WXVkRGZBb2JSU1NndlZDd204LWpLVzVfdGR5aHI2cmVZOWhwd19DR3JvTXdBbE81RzjSAXdBVV95cUxNZjBtV1JwUjAtRnlLMFVTQlZDem9MR256ajFQYTJnTkRhdHlNMnFwdEdyMnlfb3FYMGhDcnZpNFp0cHBwNlR3bGtETjNRLUJMWjZzOFBfeEJNU202OWdhMGpvSElrUzJKdVZ0RDhZTzd3ZU5FU1ZhWQ?oc=5" target="_blank" rel="noopener">대구한의대 메디푸드HMR산업학과 메디푸드음료연구회, 지역사회에 따뜻한 나눔 실천 - 소믈리에타임즈</a></div>
+<div class="article-meta"><span class="src">소믈리에타임즈</span> <span>2026-11-30 12:43</span> <span class="kw">메디푸드</span></div>
+<div class="article-summary">대구한의대 메디푸드HMR산업학과 메디푸드음료연구회, 지역사회에 따뜻한 나눔 실천 &amp;nbsp;&amp;nbsp; 소믈리에타임즈</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wTm9udzhLaVlfaUNEM09JUkJrRVRST2ROckU4UVc3dUNEQjhIdUgzd1VLOURfSHZUYzhGVTFUdFdRSFpUNWtJVVZJamlOVVpTbm9CTjNvaDBsQXpvX0NVTl9lUGI?oc=5" target="_blank" rel="noopener">특수의료용도식품 제조 전 신고…기존 업체엔 6개월 경과조치 - 메디포뉴스</a></div>
+<div class="article-meta"><span class="src">메디포뉴스</span> <span>2026-11-30 01:03</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">특수의료용도식품 제조 전 신고…기존 업체엔 6개월 경과조치 &amp;nbsp;&amp;nbsp; 메디포뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBEMkhKMFY0eWwwdGJIaVlkdEtQOHREYVM5WUV6XzhSVHM2RmgwMXdTbWhXY1BUc0VWTU5OVmhMOHhINDJKQTB4aVpPQW1HOFdFTmpsR29lY1JhM0RyckVjcThMekV2NV9WR3kxUV9B?oc=5" target="_blank" rel="noopener">식약처·해썹인증원, 면류·레토르트식품 등 HACCP 관리 지침 제공 - 한국영농신문</a></div>
+<div class="article-meta"><span class="src">한국영농신문</span> <span>2026-11-29 21:59</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">식약처·해썹인증원, 면류·레토르트식품 등 HACCP 관리 지침 제공 &amp;nbsp;&amp;nbsp; 한국영농신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9RSm9QZXkyX3VRX3V1SGZzTldBM3p1ZU5veVNxTUhQWGJVQXd2SGhWZUZySy05ZmxGRDlRZkgtTDVzeEhRcUkyeEZuZ2t6a0FRQ3M0NExLZzB2X2FZOFdSYlpQcW9zMkNhLWNmT2NkVdIBb0FVX3lxTE9RSm9QZXkyX3VRX3V1SGZzTldBM3p1ZU5veVNxTUhQWGJVQXd2SGhWZUZySy05ZmxGRDlRZkgtTDVzeEhRcUkyeEZuZ2t6a0FRQ3M0NExLZzB2X2FZOFdSYlpQcW9zMkNhLWNmT2NkVQ?oc=5" target="_blank" rel="noopener">한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화 - 더퍼블릭</a></div>
+<div class="article-meta"><span class="src">더퍼블릭</span> <span>2026-11-29 09:21</span> <span class="kw">케어푸드</span></div>
+<div class="article-summary">한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화 &amp;nbsp;&amp;nbsp; 더퍼블릭</div>
+</div>
+<div class="article-card" data-date="2026-11-28">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5DRmVZRXlEdElmUUw4UzkxWHl4NXBJLVVTeFpfZ1RXSTE5TFJPRXVjR0luejZ5c2l4WFlJTlpTUVlBOVE2X2N0a2NNdWJfUzBKN0JTei1XY0JtZmNOdXFFUmJkSTU0aHZHd2ZN?oc=5" target="_blank" rel="noopener">식약처, 특수의료용도식품 관리 강화 - 농어업경제귀농신문</a></div>
+<div class="article-meta"><span class="src">농어업경제귀농신문</span> <span>2026-11-28 22:24</span> <span class="kw">특수의료용도식품</span></div>
+<div class="article-summary">식약처, 특수의료용도식품 관리 강화 &amp;nbsp;&amp;nbsp; 농어업경제귀농신문</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-medfood_intl">
+<div class="section-header"><span class="badge intl">INTL</span>메디컬푸드 글로벌<span class="meta">6건 · 신규 3건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmFlUF93RkxCM05tcXVWLWo5V1ZMTUhobjVrSUFrelBQQ1VKZFpMNEFocTUzZ3YtUTR1WVI1MDFrVklUT3EwbExFVXNNdExXVkdRcTdvYk1xMmFibFZCZ1dKZ0NGNm1BMF9xVjgtRVY3U2VhRF9FM1loVUdpaDcwdGdGazVob0l1eFVqeEotdzJJRHZJTnRN?oc=5" target="_blank" rel="noopener">Cat Longevity Therapeutics Market Size Report, 2027-2035 - Grand View Research</a></div>
+<div class="article-meta"><span class="src">Grand View Research</span> <span>2026-12-03 17:27</span> <span class="kw">therapeutic nutrition market</span></div>
+<div class="article-summary">Cat Longevity Therapeutics Market Size Report, 2027-2035 &amp;nbsp;&amp;nbsp; Grand View Research</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE8yTmUwb1JZNjJJdzczNGVwdGxRaW0zbGFSSDFvMldKV25LNDJQSzBxWk8wc2xRSnh0UF94QzFlNXRPOW12aGxEVi1EWm1udWphWWQzcmF6LUlwUGF5QzVEVDBxUEZCNFlDcXFoTElrT2E0ZzEx?oc=5" target="_blank" rel="noopener">Nutraceutical Market Size, Forecasts Report 2026-2035 - Global Market Insights Inc.</a></div>
+<div class="article-meta"><span class="src">Global Market Insights Inc.</span> <span>2026-12-01 17:18</span> <span class="kw">medical food market 2026</span></div>
+<div class="article-summary">Nutraceutical Market Size, Forecasts Report 2026-2035 &amp;nbsp;&amp;nbsp; Global Market Insights Inc.</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWwyZ01RUkJqS1dPbkpnR2syaXFiTXg0cEw3MUQ0a29UbktDM3MzTG80YVNjWlNkQV9rUjlLZzh1Z00tSENZekV2N1Q5VTJ6Zm1MQ0d3U1N6LXpwbnF3c1QycFoyVWhLMkJuYmo3TngtT1JnRXVPN2dNYUpDWW80OTdBTktiUXFwbkR2WDUwUWNWM25GamE0ZUdkRFk0TGZZOWJXNnl0b3hLUFpkNGFZM3otZWJvVnNFaUVSSndiQVNocmxhcTBXS2JEd0ZBZndVR0tvY2QwV1Y3Vk0?oc=5" target="_blank" rel="noopener">Clinical Nutrition Market Outlook Report Including Segment Evaluation and Strategic Industry Insights - EIN News</a></div>
+<div class="article-meta"><span class="src">EIN News</span> <span>2026-11-30 09:00</span> <span class="kw">therapeutic nutrition market</span></div>
+<div class="article-summary">Clinical Nutrition Market Outlook Report Including Segment Evaluation and Strategic Industry Insights &amp;nbsp;&amp;nbsp; EIN News</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVhobURkQ05GRU5TNzZIcmdlTHNjbHlvYkdsc21uUFZDSE1EWkY4NG9iSE1mZlhpbVhyOEdFdnlZbVYxQzdmYmIyaG82Mm81T0tOMW9pRkw4ZGN0UzI3d0N5UmR2c1hiV19ibXRZY1NsaGhGNnJBOEhQWUhwTFNOOFlrMlZaNFJQNHk5YkFQd0ktSkRGTC0tQXl3c2Y5LVhBSnctc2xzWjdpNjZTQ1E?oc=5" target="_blank" rel="noopener">Milk Protein Hydrolysate Market Forecast to 2035 on Clinical Nutrition Demand - News and Statistics - IndexBox</a></div>
+<div class="article-meta"><span class="src">IndexBox</span> <span>2026-11-30 05:36</span> <span class="kw">therapeutic nutrition market</span></div>
+<div class="article-summary">Milk Protein Hydrolysate Market Forecast to 2035 on Clinical Nutrition Demand - News and Statistics &amp;nbsp;&amp;nbsp; IndexBox</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE44SnJsLVQyb28wXzRmX19xZ2hHQ2FGVXh0U1NWMHhyVlBDbXdBYmxxczhDZ3dFdV9uUlIyTkMzUjN0YzZ6SUJrQVd6TjFBTVIzUkNyVThpbk5kZDBETzNoT0hEd3I1QUl2WmVOeGVxU3A?oc=5" target="_blank" rel="noopener">We fed our pups popular fresh dog food brands, and these 3 are the ones worth keeping in rotation - Business Insider</a></div>
+<div class="article-meta"><span class="src">Business Insider</span> <span>2026-11-30 03:35</span> <span class="kw">medical food market 2026</span></div>
+<div class="article-summary">We fed our pups popular fresh dog food brands, and these 3 are the ones worth keeping in rotation &amp;nbsp;&amp;nbsp; Business Insider</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEZKYW9LR2M3dHRhQmFZUEpqaWZKZ0RRWGcxT3kwckhPZzFzSDFUd01lQW9MX1hOQzZwX0pQd2pORll3d2I1Q0xhUFAycXdwUXVwMkQyWVFNbk11QWVXVElBbDVhYzcydHEtQVBmeE9sbTVRYXJXeTNDbXc5NFptSTNCTHFTVGJPaDBSbkZWWE9naEprV2NjdXFMZDZnUUxRV1o4Y3Z4UkdpYVRFS3NjNDBEakdOVkE?oc=5" target="_blank" rel="noopener">Quinoa Protein Hydrolysate Market To 2035: Clinical Nutrition Demand Drives Growth - News and Statistics - IndexBox</a></div>
+<div class="article-meta"><span class="src">IndexBox</span> <span>2026-11-29 03:16</span> <span class="kw">therapeutic nutrition market</span></div>
+<div class="article-summary">Quinoa Protein Hydrolysate Market To 2035: Clinical Nutrition Demand Drives Growth - News and Statistics &amp;nbsp;&amp;nbsp; IndexBox</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-pharm_dispute">
+<div class="section-header"><span class="badge policy">POLICY</span>약사 vs 한약사 분쟁<span class="meta">20건 · 신규 6건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE13anRLeGtSalUxOUZzN0gxZ2ZHYzhfeWhPdjFUeHdUWFc1QkRONFg1S1hweTFZLVQ5UUhjdG9TWC1CajJGcm1Mb19TZTlXaWd6?oc=5" target="_blank" rel="noopener">교차고용 제한법 법안소위 넘자 약사-한약사 협의체 가동 주목 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-05 13:35</span> <span class="kw">한약사 일반의약품</span></div>
+<div class="article-summary">교차고용 제한법 법안소위 넘자 약사-한약사 협의체 가동 주목 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-05">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLdkxLc09RRHRneDlUeVp1UWpUWFZtY1NVQlVLRGwxS1YzRTdEOGRzTDRfRERZXzNZRjRUeXpES2FXUnZmSmlsZTlMZzJWUW4xeWQxMHdn?oc=5" target="_blank" rel="noopener">교차고용법 후폭풍…&#x27;약사·한약사·국회·정부 논의기구&#x27; 삐걱 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-05 06:05</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">교차고용법 후폭풍…&#x27;약사·한약사·국회·정부 논의기구&#x27; 삐걱 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5VLVhrcGcyd1ZvdkdrcE9yLUVNY0I0Zk9xTnByVE1TUk56eVFDSTdPZkJjWDE3b1lKOHN5RncyQzRHWGNQbHZvNVJhVnBFcFY5UTk1MWh0VHprUUJodnVlZmgzcjRKejByOEpENA?oc=5" target="_blank" rel="noopener">일반약 중점관리 법안 &quot;진열 포함 판매방식도 준수사항에 반영&quot; - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-04 05:52</span> <span class="kw">한약사 일반의약품</span></div>
+<div class="article-summary">일반약 중점관리 법안 &quot;진열 포함 판매방식도 준수사항에 반영&quot; &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5TbWNoT09raUZiZ1FQOFBmUWFDS0JLNjlWRWxvY01KU1FGREpXUEVyWkNBSmtkTWsyZThKZUs4cXU1UnZ5WjdRMFZZYWdCNVhWcHVFVzVzVDlVOU40b083eUVDcldpMmJZLVE?oc=5" target="_blank" rel="noopener">약사회, 한약사 후속입법 ‘고삐’-상비약 완화 최소화 ‘총력’ - 의학신문</a></div>
+<div class="article-meta"><span class="src">의학신문</span> <span>2026-12-03 17:03</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">약사회, 한약사 후속입법 ‘고삐’-상비약 완화 최소화 ‘총력’ &amp;nbsp;&amp;nbsp; 의학신문</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5tbjBwN2s2Q2ZqeHNCMkV3ejB1SjVLRmVaak9EZi1VcU9sMU1ZVDNXbVcxb3c1MXlZaFBmc292bmZ6TE9fY0hBWEp4SC0yX3RINnpmLWNJTVZpZDBxV1hoMDc0TmZ3ZzFXXzRVUWJqSTVDbzEyZ0E?oc=5" target="_blank" rel="noopener">약사회, 자체 마약퇴치운동본부 신설…100주년 특별회비 1만원 책정 - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-03 16:20</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">약사회, 자체 마약퇴치운동본부 신설…100주년 특별회비 1만원 책정 &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fNzlPX3pjQzl2YVpzNklXbkkwVXBlSll4MTBJUTIxRVB5bzliNmplOF9aN3lwNTVBWDFqOW5GVENueTk2Q1kwR3JJNXpWOTRqM2ZYRmlR?oc=5" target="_blank" rel="noopener">권영희 “439일 집회 마무리…한약사 문제 해결은 새 단계” - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-03 15:01</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">권영희 “439일 집회 마무리…한약사 문제 해결은 새 단계” &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbURDLWJ3ZldFNGVfd2N6bE9HdTVNc2ZBMlNTTEtlRms1TXoyeTIwRE5KSHJUTFhRaS1LWW5ZcHg5WlRtZzAtVWR4ZFIwWUF3c2xkTHpCbjVZazVtMXd4bEJRaW14SnB4dFl5cg?oc=5" target="_blank" rel="noopener">한약사법 후속 입법·상비약 판매처 최소화…약사회 대응 &#x27;본격화&#x27; - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-03 14:59</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">한약사법 후속 입법·상비약 판매처 최소화…약사회 대응 &#x27;본격화&#x27; &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZjNraHQ2VG8ybmttbWRJd25mR05NOXN5NUJHV0FNQS1mQURkUUVHVkFMczNMQ0FvZ29pZG01c3VIUzhyTTRhUFNOdWptd3ZRSkdILURn?oc=5" target="_blank" rel="noopener">439일 집회 마침표…한약사법은 국회에, 상비약은 복지부에 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-02 11:50</span> <span class="kw">한약사 일반의약품</span></div>
+<div class="article-summary">439일 집회 마침표…한약사법은 국회에, 상비약은 복지부에 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE8td2ZDVGlMYVVfTXhZMjJGQ2ExMmJwX0RGb3h0a1gtLVBGTmVPZkVtRWdJRDRSNnJBcnhCamVoeENWajNicUJpdDJZbzRlNF8xVGNGZ0hR?oc=5" target="_blank" rel="noopener">[기자의 눈] 약사회 최장 릴레이 집회가 남긴 숙제들 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-02 06:00</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">[기자의 눈] 약사회 최장 릴레이 집회가 남긴 숙제들 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMU55OVlwRnl3Z0FOQUVLVWhtX0xJdVBMT3lpX2k3anY4bjZ4dURTek0wdzhFck9VVXR5NlJLdU9kckRud0tIWmJhUS0zLWFkQWNqeFZRYVhfZ0xIR3VBT2wxa1hQZzgxZ0phTQ?oc=5" target="_blank" rel="noopener">439일 집회 끝났지만 한약사 논란은 현재진행형…&quot;입법까지 대응 이어갈 것&quot; - 매경헬스</a></div>
+<div class="article-meta"><span class="src">매경헬스</span> <span>2026-12-01 12:43</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">439일 집회 끝났지만 한약사 논란은 현재진행형…&quot;입법까지 대응 이어갈 것&quot; &amp;nbsp;&amp;nbsp; 매경헬스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE42WEJpSGVTUk1XT0UzdktkVWRJd3l4Z3ZpaGE4Yk9mOEU2NEZxRWphUWp4RXR5Q3cyeUFCOEo2Vm90RHdmZWJ5cDhNOC03QUpF?oc=5" target="_blank" rel="noopener">439일 집회 마침표…한약사법은 국회에, 상비약은 복지부에 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-01 06:00</span> <span class="kw">한약사 일반의약품</span></div>
+<div class="article-summary">439일 집회 마침표…한약사법은 국회에, 상비약은 복지부에 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE44Zk1tSDR3MGl6eWhYS0pyMHlHSWg1cGJQeHlXVHlxbGdrcjlVNkI5SWttdUxnNThxS1NxeWxhTnNjdjRPYVAyemRDYk5MWEV5WmJSUVl1RDBxTkotSkxKUVpUdGRkZGlkZTV5ZQ?oc=5" target="_blank" rel="noopener">439일 릴레이 시위 마침표 찍은 약사회...한약사 문제 &#x27;2막&#x27; 연다 - 팜뉴스</a></div>
+<div class="article-meta"><span class="src">팜뉴스</span> <span>2026-12-01 05:58</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">439일 릴레이 시위 마침표 찍은 약사회...한약사 문제 &#x27;2막&#x27; 연다 &amp;nbsp;&amp;nbsp; 팜뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5fM0RxN3N4RGNKM3B2Q2pfd3l6b0tYQ1ZLdWo4QXhaQ3dEd09DN0lRUWFIc0QwRGI3bzhzaWUtYlF0Sl90X1hwemVEM1c0TzRJMXl1cnBxS0FZdUhUNWRiUVRiTFp0U3dYY29BaA?oc=5" target="_blank" rel="noopener">[초점] 439일의 뚝심, 30년 한약사 문제 해결의 물꼬를 트다 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-01 05:54</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">[초점] 439일의 뚝심, 30년 한약사 문제 해결의 물꼬를 트다 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9UbU9feGRPdWNISVg1elgtcDhUUGZ1TVdOUlF2VzZrR2J0dWpDV1o1S2RYZFJseHFsQ2dWeGJPNXE5ell5a045VFdQLS1mLUl4M2g1c0t3dmxmZkpkRDNxUUpPUmxONjJSSjBB?oc=5" target="_blank" rel="noopener">약사회, 약사 현안 관련 릴레이 집회 439일 만에 마무리 - 메디파나뉴스</a></div>
+<div class="article-meta"><span class="src">메디파나뉴스</span> <span>2026-11-30 14:59</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">약사회, 약사 현안 관련 릴레이 집회 439일 만에 마무리 &amp;nbsp;&amp;nbsp; 메디파나뉴스</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5SZVFUSjI0b1ZramRrUjVFdVpzZHd0bEVldEUwbER5ZlhXUE01cDFfd2dkWHdDM0hLWklwdE0xTG9fYkZPNnV4QmNhclo2a242eTZweG9TY2hvQkpFbF9EVm9iN3EzWG5kc0hJ?oc=5" target="_blank" rel="noopener">대한약사회, 439일간의 한약사 문제 해결 촉구 릴레이 집회 공식 마무리 - 한국의약통신</a></div>
+<div class="article-meta"><span class="src">한국의약통신</span> <span>2026-11-30 14:34</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">대한약사회, 439일간의 한약사 문제 해결 촉구 릴레이 집회 공식 마무리 &amp;nbsp;&amp;nbsp; 한국의약통신</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRWlPZEZ0OG5XVTZQSmFhSWdqZWdUbWxuWXdnNzVRWmZ3R21YLU5LWDdWM2ZTMWlYdlNnN3RyZmZFdWVZYzBRb2RsTWw2bDEtWmxfa1JFYTVqN2NwYldUTlI5bHpValZxM1FEZA?oc=5" target="_blank" rel="noopener">[영상] 439일간의 외침, 약사회 릴레이 집회 마무리 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 14:19</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">[영상] 439일간의 외침, 약사회 릴레이 집회 마무리 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE16cDFQZEx6bmlkVnBXWmhxOFpQY2EtQXVCTHRXNFRScERUOHlBc1BxTDZlUGxPeXlsbXk4a3ZJaDVVSUlTNmhPSktfSVJYaWtzZzdLN09mTkVIYTR1cXRLQlFndkF1QnRyQmc?oc=5" target="_blank" rel="noopener">439일간 릴레이 집회 마친 약사회…&quot;한약사 문제 대응 전환&quot; - 의학신문</a></div>
+<div class="article-meta"><span class="src">의학신문</span> <span>2026-11-30 13:57</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">439일간 릴레이 집회 마친 약사회…&quot;한약사 문제 대응 전환&quot; &amp;nbsp;&amp;nbsp; 의학신문</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBjUzQ3ZE5Fc3Fjcm9TcjZtcmRPczhJdEhnTDJWeDBEUE42NXRjTDhlb3RuWFRjVnRsTkw4Q0loY0VMbnZJSFNUa05CdG91NGQ3a3k3V0ZhN2N6R0VZTnVMbkdWSHRqS2xvSXlNTw?oc=5" target="_blank" rel="noopener">439일간의 외침, 끝이 아닌 새로운 시작…약사회 릴레이 집회 마무리 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 12:30</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">439일간의 외침, 끝이 아닌 새로운 시작…약사회 릴레이 집회 마무리 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1CWVlHRDRrZXNBcmZkX2V4V3dJcE1iQmR6T292eHF2WlE5Q1lrbXQtWnZpMjM3QU84WU54TlM5RnlNZzV3QnM4aUZkVFVzZEhqRURITzRUdHhUWmZKOXBEUXpJQWVlYXVOMFQxWA?oc=5" target="_blank" rel="noopener">[릴레이집회-436일차] 약료취약지역 해법은 &#x27;공공약국 확충&#x27; - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 10:33</span> <span class="kw">대한약사회 집회</span></div>
+<div class="article-summary">[릴레이집회-436일차] 약료취약지역 해법은 &#x27;공공약국 확충&#x27; &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBVR2g1ZktpZ3B6NW5HNi1kLUNFQTVoNktCX0hWN3hRT2NWZ1ZWZ0lpUnVaelVTUkpGWXpMbGRoWjY3cG1ham9JQlVmbGtLWmV2WDFCdUd6YUF4Sk15bTAteVA1anBDSG9qcEgtMw?oc=5" target="_blank" rel="noopener">작년 전국 약국 2만5497곳 운영…약사·한약사 4만4320명 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 10:00</span> <span class="kw">약사회 한약사</span></div>
+<div class="article-summary">작년 전국 약국 2만5497곳 운영…약사·한약사 4만4320명 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+</div>
+</div></div>
+<div class="section" id="sec-pharm_policy">
+<div class="section-header"><span class="badge policy">POLICY</span>약사회 정책 (비대면진료·약 배송)<span class="meta">54건 · 신규 35건</span></div>
+<div class="section-body">
+<div class="articles">
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRGt0cUU0SG40Zms0MWNoX05WYnVwWnNfZGprUDhpdURJMlV1SE0yTE9pVmNNMDVSS2d1NExwSFY3OHpCckdiaFYzRFkwWk1CVml2NjJjaFhEck5leW1ZVjVuX1o?oc=5" target="_blank" rel="noopener">[화촉] 박근희 대한약사회 감사 아들 - 메디포뉴스</a></div>
+<div class="article-meta"><span class="src">메디포뉴스</span> <span>2026-12-04 23:24</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">[화촉] 박근희 대한약사회 감사 아들 &amp;nbsp;&amp;nbsp; 메디포뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QV3NOU1pUdG9xYmxyVDMxcnV6T25IbHZoTjVkei00NFVBQjh1MW5FSkNTRVMwTFVKT082bFB6Sk1PendyaHlRVEdGc2Q1NE9yc25DcENPcFA4dw?oc=5" target="_blank" rel="noopener">비대면진료 코앞인데…해킹 공격 손놓은 정부 - 한국경제</a></div>
+<div class="article-meta"><span class="src">한국경제</span> <span>2026-12-04 17:27</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 코앞인데…해킹 공격 손놓은 정부 &amp;nbsp;&amp;nbsp; 한국경제</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BRWVPTUtwOXJXNkt4d0haVnZXVkVpdFhRdFROWFNlenVzOUFqSkRMTkF1bHhxcTBFeUxrNmF6ZGxiT1YwZlh0RGMxaWJnR1ZOelliYWFYNA?oc=5" target="_blank" rel="noopener">비대면진료 제도화 앞두고 굿닥 9만명 정보 유출…플랫폼 보안 우려 커져 - MEDI:GATE NEWS</a></div>
+<div class="article-meta"><span class="src">MEDI:GATE NEWS</span> <span>2026-12-04 16:33</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 제도화 앞두고 굿닥 9만명 정보 유출…플랫폼 보안 우려 커져 &amp;nbsp;&amp;nbsp; MEDI:GATE NEWS</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE01Y1ZXNDN6TkxzcHM5SnlZTEU0RUhFVk5rRzhlWF9TazFvTi1fREVtVFdqWnlyajVjUnZrcnlueFB4UWlOSjNNVG1tNEtGSmoycVE4OGhn?oc=5" target="_blank" rel="noopener">비대면진료 D-20…약사회 &quot;자격 확인 안되면 약 배송 보류&quot; - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-04 12:50</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">비대면진료 D-20…약사회 &quot;자격 확인 안되면 약 배송 보류&quot; &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1QMXd5ZXEtVFVYSGV0d3JKb1o5bXRBVldVNTBBUFNDeU0xaFV2ZEZMZk1DZHVGQlBLNUxfekkxMnVIaHY0Qi1jbmRqNDF6cDZtRm5NUW1vbmRacUF1M0s0TjdRenRXem1NVHg3S1B4SkFyekxNZ1dBeUpB?oc=5" target="_blank" rel="noopener">[국회입법]이만희의원 등 11인, 약사법 일부개정법률안 발의 - 로이슈</a></div>
+<div class="article-meta"><span class="src">로이슈</span> <span>2026-12-04 12:26</span> <span class="kw">약사법 개정</span></div>
+<div class="article-summary">[국회입법]이만희의원 등 11인, 약사법 일부개정법률안 발의 &amp;nbsp;&amp;nbsp; 로이슈</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZalpWaVdhcVJKUEFGaXVBdWhWU3F6ZHhrQ004LWlKQUg1ZGtyY2QyamNETFk5NVJlZ0MzeWM2cTNVNy15LURiRFc1djI0NDIxYlhYdy1NRmNCdFBqWGU3SGpYRkNUWlZxVGZxWHh0OTZSQmc?oc=5" target="_blank" rel="noopener">비대면진료 제도화 코앞인데…플랫폼 정보 유출 도마 위 - 메디칼타임즈</a></div>
+<div class="article-meta"><span class="src">메디칼타임즈</span> <span>2026-12-04 12:00</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 제도화 코앞인데…플랫폼 정보 유출 도마 위 &amp;nbsp;&amp;nbsp; 메디칼타임즈</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9CZmc2VGhEb3hDdmFoMUE4enVPakgtWVFSOUgyYTlySVdBcnBPQVc3RjFoNzY5aVo3LWs1NVJGNWJNRGtUZXdVektJOUpzbmRISFIwdFFKTF9XbTFKVlJtUjRKZWYzSkEzdUJN?oc=5" target="_blank" rel="noopener">비대면진료 개정 의료법 24일 시행…약사회 “자격 확인 시스템 미비 시 약국 외 인도 보류 검토” - 한국의약통신</a></div>
+<div class="article-meta"><span class="src">한국의약통신</span> <span>2026-12-04 09:01</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">비대면진료 개정 의료법 24일 시행…약사회 “자격 확인 시스템 미비 시 약국 외 인도 보류 검토” &amp;nbsp;&amp;nbsp; 한국의약통신</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHllcUJnejZ3bnVqQ3pfQ3EwZ2R0bEVRdmkxcC0xXzFVbHk5SXM5YXpDVXpuM2JCOFVOTXN0S3RiUEJWSzhORzlLVW5admJIVFlIQVF3?oc=5" target="_blank" rel="noopener">약사회, 내년 연회비 동결…100주년 특별회비 1만원 신설 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-04 07:35</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약사회, 내년 연회비 동결…100주년 특별회비 1만원 신설 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hLXNPTHpXOUw4aWlVWkp0WXVaNjl2dVFnQkw3dThvVzMxLWJfckszdzEwRmtqN3pCR2Y0bS1CTnhqdldNcnRKQ01TUFhSVHhuZGt2Nnp3?oc=5" target="_blank" rel="noopener">약사회, 대한마약퇴치운동본부 출범...초대 본부장에 이애형 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-04 07:31</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약사회, 대한마약퇴치운동본부 출범...초대 본부장에 이애형 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzRjJpdTVhX1dFNXlNZnBnUk8tQ0xDYWJiV0ZweHVONkwtRVdCUTM0aFNiUklid04wMGtJczVtYUVqM3hSRElEdGcwaklyVTZCWXU0TzNB?oc=5" target="_blank" rel="noopener">비대면진료 예산 43억 증액…&#x27;공공 플랫폼·전자처방전&#x27; 탄력 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-04 07:20</span> <span class="kw">공적 전자처방전</span></div>
+<div class="article-summary">비대면진료 예산 43억 증액…&#x27;공공 플랫폼·전자처방전&#x27; 탄력 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRWw1M1VTY0NOcjZ6bE5ROW1sc2EtX2ozNVExRnlfcTFfQlNGSHlEMmNYczVlVllxalpPRWtNT2dxM0ZCWDVRdHBXWHlmZEdZcGNRd2xzY1ZuRE1E?oc=5" target="_blank" rel="noopener">&quot;처방 일수·지역 제한&quot;…비대면진료 제도화 D-20, 플랫폼업계 &#x27;한숨&#x27; - 뉴스1</a></div>
+<div class="article-meta"><span class="src">뉴스1</span> <span>2026-12-04 06:10</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">&quot;처방 일수·지역 제한&quot;…비대면진료 제도화 D-20, 플랫폼업계 &#x27;한숨&#x27; &amp;nbsp;&amp;nbsp; 뉴스1</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGVFb3pKU3daOWs3bzFvU25rcUIyQnI5MDRCX1BOVDIxd3JrU3Rpd21NY0E1am5wcU9iYnowV0wyMlFsaUl1TUpBdEhBazltdm56aFkxd2pXMWh1OXdETW1yOVl0ai13RjVKX0FnN1haNHhnVGcxU3FwV3JncGdpVm8xYkJiUVVXM3poOHJXVQ?oc=5" target="_blank" rel="noopener">비대면진료 제도화 눈앞…약 배송 제한·약사 재량권 보장, 대상 확인은 &#x27;공백&#x27; - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-04 06:01</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 제도화 눈앞…약 배송 제한·약사 재량권 보장, 대상 확인은 &#x27;공백&#x27; &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1aFVLanZadENWTmZRRmt2Rm9BOERpZjd6MUxfMkFFUmU0LUZvc09LZVVBdVhlNkZCdXVhbVFaT0FoM0Jyc3VrRHEwR3pySmlyWUJqQjlVQnhhNGF2cFpQZkJJTnpnUQ?oc=5" target="_blank" rel="noopener">비대면진료 제도화 눈앞…약 배송 제한·약사 재량권 보장, 대상 확인은 &#x27;공백&#x27; - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-04 06:01</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 제도화 눈앞…약 배송 제한·약사 재량권 보장, 대상 확인은 &#x27;공백&#x27; &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card new" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE95WVBidUJpaUNoYjJuR3ltRmQyVWFZT1FKYTAtWldNLW92eGxDM0hPd1dYUWtsMzZhTGk3SGhCdTFFNDZOQWNZME9YRmdQd0ozY2RJSlV4bXNtQ1ZRMHRCaU5ncHA4b1VoVDFj?oc=5" target="_blank" rel="noopener">비대면진료 24일 제도화…약국 외 인도 대상 확인 과제 - 메디파나뉴스</a></div>
+<div class="article-meta"><span class="src">메디파나뉴스</span> <span>2026-12-04 06:00</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료 24일 제도화…약국 외 인도 대상 확인 과제 &amp;nbsp;&amp;nbsp; 메디파나뉴스</div>
+</div>
+<div class="article-card" data-date="2026-12-04">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9rcFJwX2VPUVhDcU5SYWR0ekd1SVM1LXFPRkt0OGROMEFHR0hLWUZkQVJ0dlZRUkVQSXQyeDFTaG8xOXg2WmVRdjMwa0VoLUlOWG4zYy1UNVRaRXNHSlRsRkpnSXEtelNTRGZLXw?oc=5" target="_blank" rel="noopener">비대면진료 제도화 코앞…약국은 무엇을 준비해야 하나 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-04 05:53</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">비대면진료 제도화 코앞…약국은 무엇을 준비해야 하나 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE4wcGlQX3lvNzBzNGVmcTl4bWVQclhnNUxVY1RsYlpyVWNINjlJc0xTblJUNDZFd29IZGpINWVycTVJZDA5VGIxblhsdzUtaGozYVE0N1doVlkzWm5qZGN1T2JlM2xMTEwwWEJQdw?oc=5" target="_blank" rel="noopener">대한약사회, 2026년도 제3차 이사회 개최 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-03 16:42</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, 2026년도 제3차 이사회 개최 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5VWEpOSUhReHVpVHJNY0ZDallqLXh3U1I5cWx3TVNMWGdHZ0VVSGFNak5KbkdicFhwRW90WUZjenhmeFp5V0R4c3NrSHREX2lpeDZKd1NHS2ZwNVFCTG56N1FXOS1KQ2RDSWxmQ1UtclVyRkk?oc=5" target="_blank" rel="noopener">약사회, 자체 마약퇴치운동본부 신설…100주년 특별회비 1만원 책정 - 약업닷컴</a></div>
+<div class="article-meta"><span class="src">약업닷컴</span> <span>2026-12-03 16:20</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약사회, 자체 마약퇴치운동본부 신설…100주년 특별회비 1만원 책정 &amp;nbsp;&amp;nbsp; 약업닷컴</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2tnem52S3BBNi1OSWZoU21qU29kX19IaTEzLThKd2tzY2pDN244X2RORmZWbHRBdUFWeVFSaWYyaXZEU3J3NnZxYUxqREhtUTNwZm5BcVJjbmJHaF9xS25ndkNYeVp6Q0xHMEpCZmt3eXB2TkJVS0RnZmF2VldmUmVPQTdTTUllZnRMdF9VTQ?oc=5" target="_blank" rel="noopener">‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출 - 조선일보</a></div>
+<div class="article-meta"><span class="src">조선일보</span> <span>2026-12-03 14:57</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출 &amp;nbsp;&amp;nbsp; 조선일보</div>
+</div>
+<div class="article-card new" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBtUUZPV2JVc0xNZTRNZWZ1aGZDcDdfOE40azRXaFZnenA2SDhjdC1FNXRwWXFYOFdNQjRmMnVUQklOQjE3M2NqTFQ5OHhRVzl1aHdsNGZlejJsQzBpcFp6RWhkZkxNSktCeHdBUg?oc=5" target="_blank" rel="noopener">환자 대신 전화 섬뜩한 &#x27;AI 비서&#x27;…약국 복약지도 뚫리면 어쩌나 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-03 05:55</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">환자 대신 전화 섬뜩한 &#x27;AI 비서&#x27;…약국 복약지도 뚫리면 어쩌나 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-12-03">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9jVFJYWVhvVXRVZmhMWFNTeWkyVTJjak9VU2FIUjRva3d1Mi1LUGt4Rm51SzRpN2Nvc0dNeTRYREdJY0RRT3dLclBUb0NCczdwYmFubi11ck5SWkQ2Qi1IX0ZRal81T0FFU1owOA?oc=5" target="_blank" rel="noopener">중점 관리 일반약 지정해 관리하는 &#x27;약사법 개정안&#x27; 나왔다 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-03 05:50</span> <span class="kw">약사법 개정</span></div>
+<div class="article-summary">중점 관리 일반약 지정해 관리하는 &#x27;약사법 개정안&#x27; 나왔다 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNHIzR05nazJuc09zcVVZU3RPVnVadFc1NHo2YWtFM05yVjVYTjhrMUxHY2F5LVdyem5tSEZiUlNtcVZEZ2pwbkszVlRfaWtickNZbVpRZVBEMHFDNmY1cHkwbm1LUGFH?oc=5" target="_blank" rel="noopener">한국병원약사회, 대한내분비학회와 업무협약 체결 外 - 의약뉴스</a></div>
+<div class="article-meta"><span class="src">의약뉴스</span> <span>2026-12-02 19:28</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">한국병원약사회, 대한내분비학회와 업무협약 체결 外 &amp;nbsp;&amp;nbsp; 의약뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE13Nm5DVHZVRTltM0ZYYWlfbll1clpuRkdLQV9HeGVxam5uVDVfejlTZ0VOdjBYMUFDRWRjbndTUGJKbnRQd1J6dXZSdHNGZnl1RFE?oc=5" target="_blank" rel="noopener">비대면 진료 제도화 코앞인데…규제 문턱에 스타트업 ‘한숨’ [스타트업 스트리트] - 서울경제</a></div>
+<div class="article-meta"><span class="src">서울경제</span> <span>2026-12-02 17:56</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면 진료 제도화 코앞인데…규제 문턱에 스타트업 ‘한숨’ [스타트업 스트리트] &amp;nbsp;&amp;nbsp; 서울경제</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE13Nm5DVHZVRTltM0ZYYWlfbll1clpuRkdLQV9HeGVxam5uVDVfejlTZ0VOdjBYMUFDRWRjbndTUGJKbnRQd1J6dXZSdHNGZnl1RFHSAVNBVV95cUxPYWxOX0IxcXUtWFNWY2dwdWoxZ01vQ3plTGN4Wk1LcXdLTDFLOWxtTXN0eHBPc3dxZXRlVmJ4VUFOaFBGSmNZc25lZzJXQ29wUTBkdw?oc=5" target="_blank" rel="noopener">비대면 진료 제도화 코앞인데…규제 문턱에 스타트업 ‘한숨’ [스타트업 스트리트] - 서울경제</a></div>
+<div class="article-meta"><span class="src">서울경제</span> <span>2026-12-02 17:56</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면 진료 제도화 코앞인데…규제 문턱에 스타트업 ‘한숨’ [스타트업 스트리트] &amp;nbsp;&amp;nbsp; 서울경제</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnUV9GRndncEFqYmRJTHFtV0hxTFBDQTNPdWJYZjEwVUhOdmRRWmZkcWtTbFRJalRGbkhfVmZYRlhuUGZZLXhnUWlpVjROSmkt?oc=5" target="_blank" rel="noopener">수가 가산 30% 폐지에 약 배송도 제한…&quot;의료기관 유인 약화&quot; - 톱데일리</a></div>
+<div class="article-meta"><span class="src">톱데일리</span> <span>2026-12-02 17:00</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">수가 가산 30% 폐지에 약 배송도 제한…&quot;의료기관 유인 약화&quot; &amp;nbsp;&amp;nbsp; 톱데일리</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBLczZkVkhVQXM0OWZpZTAtRUpRTHFPVGxUaXdUZjB1bXBCOWs5aExVZGw5aTcwYVdqaUdiSk56RmZCMlM0ZmxUR21DS0RLZEJlMWlGd040allTWnI3cWpTQ2pyUm1tV3RCMHlwODZR?oc=5" target="_blank" rel="noopener">창고형 약국·청소년 과다복용 제동… ‘약사법 개정안’ 발의 - 간호사신문</a></div>
+<div class="article-meta"><span class="src">간호사신문</span> <span>2026-12-02 16:14</span> <span class="kw">약사법 개정</span></div>
+<div class="article-summary">창고형 약국·청소년 과다복용 제동… ‘약사법 개정안’ 발의 &amp;nbsp;&amp;nbsp; 간호사신문</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zazYxb3FkSzByZGtQOEhqYkY0bWM0TVdFcUlyVnFDSXVyUHRPOGU5dnBKU25SLVlfZUI1ZXRjejZzZXFZQmNXYTNRRnFrN3hsS1JFSVdOMFRTX1JDakVFNA?oc=5" target="_blank" rel="noopener">악천후 속 열린 2026 건강서울페스티벌… 약 배송 확대 반대·공공약료 강화 촉구 - 보건신문</a></div>
+<div class="article-meta"><span class="src">보건신문</span> <span>2026-12-02 12:05</span> <span class="kw">약 배달 약사회</span></div>
+<div class="article-summary">악천후 속 열린 2026 건강서울페스티벌… 약 배송 확대 반대·공공약료 강화 촉구 &amp;nbsp;&amp;nbsp; 보건신문</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5Vc24wY3pNanBaM21YNEQxcFIxUjlzalZiQ0JtdWF4ell4LVBwTWtiU0NpRU44VFFrVVlwak1tZ3dhbmFKVmRnTGNHejlqaFRuUTByU0tHX2tMb3dJa0ZtY0lWMFFodUxIS0Fj?oc=5" target="_blank" rel="noopener">대한약사회 합창단, 창단 19주년 정기연주회 성황리 개최 - 한국의약통신</a></div>
+<div class="article-meta"><span class="src">한국의약통신</span> <span>2026-12-02 12:00</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회 합창단, 창단 19주년 정기연주회 성황리 개최 &amp;nbsp;&amp;nbsp; 한국의약통신</div>
+</div>
+<div class="article-card" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSWNpRGhqOTZFUjhJT2RPamZad0g4LVotcXI4SmduTU9iV1ZSLXhkSjVzbmFZTmQxRWM3TEEyUjJlNXpxX0NUOXZlbFRQNkZ0MU5Iem5HZFJOMmNnZFgzWDJNZVNHS29hXzJEcA?oc=5" target="_blank" rel="noopener">대한약사회 합창단, 창단 19주년 정기 연주회 개최 - 팜뉴스</a></div>
+<div class="article-meta"><span class="src">팜뉴스</span> <span>2026-12-02 12:00</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회 합창단, 창단 19주년 정기 연주회 개최 &amp;nbsp;&amp;nbsp; 팜뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-02">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFAxcHlWdkYzVFFjQnRpcFpOeTlVbUZLMWwzekh6SFFlUmFwNmN5Y29FS2V2TnJ3QkJjZ2c5U0JmVEZRcWtLanBLX1Y0ek5tdzFJbDJqR3RYeGNXTU9rVUJVREVBRGUzUzFwVVU3dQ?oc=5" target="_blank" rel="noopener">대한약사회 합창단, 창단 19주년 정기연주회 성료 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-02 12:00</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회 합창단, 창단 19주년 정기연주회 성료 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0zSUstM2pZckdJU0NvZjlpU1RISFhBYU5DRjE4SGozVWRWbk9DVG4xWjRDR0ptcHdUQVNydnF0ZTJGU3JWaFVCTHRXRlF3eUppc3ZGWC1zUjF5Vy1kRkszczUwSEp4QmtHbXZF?oc=5" target="_blank" rel="noopener">‘환자·약물안전 및 피해구제’ 캠페인 약봉투 할인 이벤트 실시 - 한국의약통신</a></div>
+<div class="article-meta"><span class="src">한국의약통신</span> <span>2026-12-01 21:30</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">‘환자·약물안전 및 피해구제’ 캠페인 약봉투 할인 이벤트 실시 &amp;nbsp;&amp;nbsp; 한국의약통신</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9vc2pmOWVGd09LM2F5MUlGQVN4SVF0OTVrbzgwSUQ3U0Z3R1VDUGhiVENXcXR5cy1tY3pGZVpkakVHLVoxX254QlI5Q1MteFA1a0FBQlZGQTNLWEVVeU4yUm9yd0ZIbXdGLWJv?oc=5" target="_blank" rel="noopener">비대면진료·창고형 약국·개국…휴베이스, 약국 현안 짚었다 - 히트뉴스</a></div>
+<div class="article-meta"><span class="src">히트뉴스</span> <span>2026-12-01 16:54</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면진료·창고형 약국·개국…휴베이스, 약국 현안 짚었다 &amp;nbsp;&amp;nbsp; 히트뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBZT0hCdVNYbUotYngxeWRkNTJQc0VaSDcxVVNpOHp4Z281TldTdkFzRXdBcm1aRmJRSU1SZVZJeE9vOWxWV3hwUmNPSkQtNHVoUE5KMnQ5RldFdDE1c3Q5UHFxRXdNVllMMFZRbQ?oc=5" target="_blank" rel="noopener">서울시약사회, &#x27;2026 서울시약사회장배 백제약품 탁구대회&#x27; 개최 - 팜뉴스</a></div>
+<div class="article-meta"><span class="src">팜뉴스</span> <span>2026-12-01 16:02</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">서울시약사회, &#x27;2026 서울시약사회장배 백제약품 탁구대회&#x27; 개최 &amp;nbsp;&amp;nbsp; 팜뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE42c0lnODBrTDItcDFuQ3o0dmZScHE0MnFuTHBKdzNkN0l5cWdiYXBGQXJUUFVDejJqMHJwVmphUGgybkdiN3F6dUlNUGlGTkp1VkRfamlzc1RZMmNiMTJncmpEMXZBdlk1Tm1yVA?oc=5" target="_blank" rel="noopener">&quot;마약류 진통제, 가족과도 나눠 먹지 마세요&quot;…약국 복약지도 강화 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-01 12:00</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">&quot;마약류 진통제, 가족과도 나눠 먹지 마세요&quot;…약국 복약지도 강화 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5anRZaUI0ZHlWZXZzUkU3UE54SGJNa0xhekZlTkc1TmdudVlweWt4TWpac0VFLXlocUpYVXFkSjIxbHhoQ0MzeDJJUG5hcUpmZFk4TXV3?oc=5" target="_blank" rel="noopener">약사회, ‘부작용 피해구제 안내’ 캠페인…약봉투 할인 이벤트 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-12-01 10:44</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약사회, ‘부작용 피해구제 안내’ 캠페인…약봉투 할인 이벤트 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE83VWZWU3g3NFpIV05XOTZHVWxJTzVtU1VEUURZSllJUnNObnlhNVdSTjltaHJlMWFSRWFOMUlrZ3BVeG1KVzFRWklKUnYwQUotOWRhRm9Ub0xleEpUY1ZEZ1dlb3ZmZ1FuQlFJcUJUZi0?oc=5" target="_blank" rel="noopener">비대면 진료 본 수가 내년 1월 시행…일률 30% 가산 없애고 야간·공휴 가산 적용 - https://www.medicalworldnews.co.kr/</a></div>
+<div class="article-meta"><span class="src">https://www.medicalworldnews.co.kr/</span> <span>2026-12-01 08:17</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면 진료 본 수가 내년 1월 시행…일률 30% 가산 없애고 야간·공휴 가산 적용 &amp;nbsp;&amp;nbsp; https://www.medicalworldnews.co.kr/</div>
+</div>
+<div class="article-card new" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBpV3JpZ1dEc3F6bkJWZW55bGdITlozc1RzQWpTUl9mRnYyZXNsNUNkWmVVcFJJVjZzbl9COXNibGphUm1CcFl3RlVUZFJDd3VTSlpGdllFbGlaQWZ1cFJhYUZCQ09paG1CYnNlT0NzYU9xblVlMUNxZ1lB?oc=5" target="_blank" rel="noopener">비대면 진료 본 수가 내년 1월 시행…일률 30% 가산 없애고 야간·공휴 가산 적용 - https://www.medicalworldnews.co.kr/</a></div>
+<div class="article-meta"><span class="src">https://www.medicalworldnews.co.kr/</span> <span>2026-12-01 08:15</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">비대면 진료 본 수가 내년 1월 시행…일률 30% 가산 없애고 야간·공휴 가산 적용 &amp;nbsp;&amp;nbsp; https://www.medicalworldnews.co.kr/</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1wRUJjLXFRTnNsQkpRWG5xOTVHclJVdHViUW0xSzlaWV9XWW95c2xValNsSVQzb19GMk5EUVMwS2xVU3Z3TlJ5bGJwSXdYR0xkYXRCZ2FPNEdKQ1EwMEpGaHJPb2U0Qm45bWJF?oc=5" target="_blank" rel="noopener">태아여성보호국민연합, 약사법 개정안 철회 촉구 - 고신뉴스 KNC</a></div>
+<div class="article-meta"><span class="src">고신뉴스 KNC</span> <span>2026-12-01 06:08</span> <span class="kw">약사법 개정</span></div>
+<div class="article-summary">태아여성보호국민연합, 약사법 개정안 철회 촉구 &amp;nbsp;&amp;nbsp; 고신뉴스 KNC</div>
+</div>
+<div class="article-card" data-date="2026-12-01">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYnV4LXRseVM2U1YwSTQtd296N3Uyb08wUloxVmltUmVnUmFUaHhNMl9rOHozWk9iWUJOSnNaQXg0OTlDV3JzQ3B5Wk1xS0FLM2hiWUVqaFh2Q3I0M0hvT0xyOHc5Z1hUbHRmOQ?oc=5" target="_blank" rel="noopener">[기고] 12월 24일 비대면진료법 시행, 약 배송은 &#x27;예외&#x27;일 뿐 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-12-01 05:51</span> <span class="kw">약 배달 약사회</span></div>
+<div class="article-summary">[기고] 12월 24일 비대면진료법 시행, 약 배송은 &#x27;예외&#x27;일 뿐 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yQ2p0UDFvM3lsUlhNbHozcWJvTmhkRTlaOWVQZm1xVzluSjhHRUFOay1VQlE3elRpOU5MVVhBcHcxTFhmN1BCRk5JbE9GajY4cUo5YmZnZEpCX0tIcHNkRDJhdw?oc=5" target="_blank" rel="noopener">대한약사회, &#x27;2026 환자안전약물관리원 심포지엄&#x27; 내달 13일 개최 - 보건신문</a></div>
+<div class="article-meta"><span class="src">보건신문</span> <span>2026-11-30 22:19</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, &#x27;2026 환자안전약물관리원 심포지엄&#x27; 내달 13일 개최 &amp;nbsp;&amp;nbsp; 보건신문</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kOXpFbTFqeGlQenpfajdTU3RKS053ejVCSE83SkZXa3E2T2Ywdm5RTU4zV3pFbUxwSHQ0YnB2WkszaE4zS0l4MURjb3BIZ3hnMVVueDZjY0pGZDBoSUtrYjc5TWhNM3lK?oc=5" target="_blank" rel="noopener">대한약사회, 환자ㆍ약물안전 및 피해구제 안내 약봉투 할인 이벤트 실시 外 - 의약뉴스</a></div>
+<div class="article-meta"><span class="src">의약뉴스</span> <span>2026-11-30 17:00</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, 환자ㆍ약물안전 및 피해구제 안내 약봉투 할인 이벤트 실시 外 &amp;nbsp;&amp;nbsp; 의약뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mVmxDR0NfdnBZZmVNYWpuQjJBVU9MRmt4VjdPb25yR2pLczZhOFhkX01GbW5XaVhJSUdLUkg4R3BZWU43Mi12MzNhb2NIbWNxU0dSNkN3?oc=5" target="_blank" rel="noopener">약국 전문약사, 넉 달째 수련 지연…&#x27;본인 약국 실습&#x27;도 쟁점 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-11-30 13:50</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약국 전문약사, 넉 달째 수련 지연…&#x27;본인 약국 실습&#x27;도 쟁점 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tdm12V2NDaGQ5d1Bad1pQdS1uaS12MDNpUUNQTWRLdHYtUXpiRXRMUTBjVm9uM0ZCMHQ3SFNxTnduYTlucm1hMk9ZREg3ejBlVTFXZWN3?oc=5" target="_blank" rel="noopener">“AI 시대, 약사 전문성 어떻게 키울까”…약사 학술제 개막 - 데일리팜</a></div>
+<div class="article-meta"><span class="src">데일리팜</span> <span>2026-11-30 10:35</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">“AI 시대, 약사 전문성 어떻게 키울까”…약사 학술제 개막 &amp;nbsp;&amp;nbsp; 데일리팜</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMS01TXpscXk3RTd3NEJaQ1VmTUhkaDgwQVBDdFRrMF96djR4YUJvWkU3QkRKSU1qWHFGXzhZVmd1TTA2ZlVGQVlOUmNWNGZYZjZrbWtSeHRUUQ?oc=5" target="_blank" rel="noopener">의료법엔 ‘진료 비율 제한’만 있는데…복지부, 시행규칙에 ‘500건 상한’ 신설 - 한국경제</a></div>
+<div class="article-meta"><span class="src">한국경제</span> <span>2026-11-30 10:05</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">의료법엔 ‘진료 비율 제한’만 있는데…복지부, 시행규칙에 ‘500건 상한’ 신설 &amp;nbsp;&amp;nbsp; 한국경제</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lckNTUDgtYW5PaEl2TlpleXlyZzBwQTQ5RGQwR0p1SkZWTGJPV1NxWDJwRW1IcmhXVUZBbG9pRE5YS1MtZ01GcW5XZ0NKWW9CR3plSnRWeUxlWjJGYmQwYTJnV3laUEk?oc=5" target="_blank" rel="noopener">이소영 중기부 장관, 비대면진료 &#x27;규제 중재&#x27; 나서…&quot;제도화가 신산업 발목 잡아선 안 돼&quot; - 남북경협뉴스</a></div>
+<div class="article-meta"><span class="src">남북경협뉴스</span> <span>2026-11-30 09:12</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">이소영 중기부 장관, 비대면진료 &#x27;규제 중재&#x27; 나서…&quot;제도화가 신산업 발목 잡아선 안 돼&quot; &amp;nbsp;&amp;nbsp; 남북경협뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE54ellEZDc4MlZmWUt0OXpSWDJHOTFLUTBzMTFBNTBvWVgtZElIQVBXakhsdnNBWU1iOHJ2bnl0M0psTXdyV01DUmhJNWxBdG9pSVJkY3JDMzU4N2x0ajdTNXQxUzFidw?oc=5" target="_blank" rel="noopener">이소영 중기부 장관, 비대면진료 &#x27;규제 중재&#x27; 나서…&quot;제도화가 신산업 발목 잡아선 안 돼&quot; - 남북경협뉴스</a></div>
+<div class="article-meta"><span class="src">남북경협뉴스</span> <span>2026-11-30 09:12</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">이소영 중기부 장관, 비대면진료 &#x27;규제 중재&#x27; 나서…&quot;제도화가 신산업 발목 잡아선 안 돼&quot; &amp;nbsp;&amp;nbsp; 남북경협뉴스</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFaV8wVlVXZnRjaEhmNEQ5ckNYUnRlYTdJcEVZaGFMQzRsZFgzVWVib0daNWVnSm1YeHdubDhOU0FkcHplSnc?oc=5" target="_blank" rel="noopener">`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 - 뉴스맥</a></div>
+<div class="article-meta"><span class="src">뉴스맥</span> <span>2026-11-30 06:32</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 &amp;nbsp;&amp;nbsp; 뉴스맥</div>
+</div>
+<div class="article-card" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMiREFVX3lxTFBpdkNvbGd5eDUyU3d1djdEWmVxQms4VmM0UGdsMTlIRkZJMGFHTnc2NFVseG5OZjR1OE56bUtINmJod1ha?oc=5" target="_blank" rel="noopener">`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 - 뉴스맥</a></div>
+<div class="article-meta"><span class="src">뉴스맥</span> <span>2026-11-30 06:32</span> <span class="kw">비대면진료 제도화</span></div>
+<div class="article-summary">`비대면진료 本수가` 내년초 적용…환자당 동일 병원 월 최대 2회 급여 &amp;nbsp;&amp;nbsp; 뉴스맥</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJROG01RzNLR2l3bGYyWWh5WlZOalZ2Q2l5VzViSGpHX0RNa2dmQkVKRjU2bE56WUxIMEhTRVlqRU44bnBnbWNjVDR6bEdJejVMUmFLa1ZtalcyYlZCRDU5cmtfWnRzSjRvTA?oc=5" target="_blank" rel="noopener">[영상] AX 시대, 의료의 미래와 기회를 조망하다 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-30 05:50</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">[영상] AX 시대, 의료의 미래와 기회를 조망하다 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-30">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHcyeGUxcmtYcVRJYlh3Yk9NTlV4MmpBUGlNN29lNHNXZzJNTU53SWs1ZG9rSlctQy1mWGR6M2VTQ0FVNEJmUFhYVzJmQ3F4dGd1RmNwOExuSWJHaVN1eVoxcGxUM05FRTZlYi1hVHk2WWdFcDQ3V3lMZXdqX1I5V0dXTHo4YkRFLXM1OUx4ZlBpaEdSOTZWUnEwYw?oc=5" target="_blank" rel="noopener">대한약사회, 부정·불량의약품 신고 활성화…의약품 안전망 강화 - 약업신문</a></div>
+<div class="article-meta"><span class="src">약업신문</span> <span>2026-11-30 01:44</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, 부정·불량의약품 신고 활성화…의약품 안전망 강화 &amp;nbsp;&amp;nbsp; 약업신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNemFmNzJOWTBEeFZ4RVdtUC1SblJ6XzFDbURqcW9XNV9hc0t6V1oyaGtEZU5XNmRMVVBBa1hPR3p2d2dUNGMwMXV0ejFNSVc0Yl8wb1NDbENJT0ZMMEh2bWNsMW9Ka0p6TVN3NC1BbnBJVlpRRTBZcldkeGtLTFhIbjB5ZEYwVVBfa0lhRWxQRlNKNGtDNDFZZmtsd2JJdw?oc=5" target="_blank" rel="noopener">대한약사회, AI 역량강화 교육…&quot;약사 대체 아닌 전문성 넓히는 도구&quot; - 약업신문</a></div>
+<div class="article-meta"><span class="src">약업신문</span> <span>2026-11-29 18:45</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, AI 역량강화 교육…&quot;약사 대체 아닌 전문성 넓히는 도구&quot; &amp;nbsp;&amp;nbsp; 약업신문</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9hM0tYbUg4Q0xxbzJkWG1ScEFjNW5oclhfQVdOR09OTXRyYlhqS2xuYlhOT2RDX1h4WUk4bnhTYXhkVV9va2xuc2FXV3FOQ2t6YXJUdE5sOHJqeUhzbHNrN053WE9VT1lSM3licg?oc=5" target="_blank" rel="noopener">약사회, ‘9만 약사의 함성’ 포토월에 담았다 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-29 14:32</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">약사회, ‘9만 약사의 함성’ 포토월에 담았다 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE56TG1XYWlpTmYyT0Zwd1lUQTRLcU1tSmU5aGNIX2xweDhEeDd0cHVVX1ZyNkdnV3lQSGFyMFNybUNhNFpXM1NvZmZRU28xWDcxZ1dMY0Q1a2pYM1VkZXdPeUdzREJRT1BZMnlpMw?oc=5" target="_blank" rel="noopener">조제 넘어 통합약물관리까지…전문약사 역할 필요성 부각 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-29 13:10</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">조제 넘어 통합약물관리까지…전문약사 역할 필요성 부각 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card new" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcnlRUVUwT2JMY0N0STd4azYzQW9jdGlnalJGU2JCX1NTeV9pZ0JuVFRXNWgzeHNQY3lPVGR0WnJ2WTlfRERlalVoYThPcFVxR1lPMTZlN0RnZmw4WEt3NExTbF9HT1BZYmxwRw?oc=5" target="_blank" rel="noopener">[영상] AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로 - 약사공론</a></div>
+<div class="article-meta"><span class="src">약사공론</span> <span>2026-11-29 12:22</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">[영상] AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로 &amp;nbsp;&amp;nbsp; 약사공론</div>
+</div>
+<div class="article-card" data-date="2026-11-29">
+<div class="article-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1maGlTZmJpZ3IxdDQ1WHJ0ZnBFLXpobUt2QTNjYkRMeE5uZTBvQTZLdnBRUGhtNXMwMnl6SjE1bXREbWxWVmFhUXdCZFA0cWU5Mmw4cllzajdyMnRVZS1YaXJDbzduSFVZblFF?oc=5" target="_blank" rel="noopener">대한약사회, 오늘(29일) &#x27;제11회 대한민국 약사 학술제&#x27; 개막… AI 기반 미래 약국 경영·임상 패러다임 제시 - 한국의약통신</a></div>
+<div class="article-meta"><span class="src">한국의약통신</span> <span>2026-11-29 08:23</span> <span class="kw">대한약사회</span></div>
+<div class="article-summary">대한약사회, 오늘(29일) &#x27;제11회 대한민국 약사 학술제&#x27; 개막… AI 기반 미래 약국 경영·임상 패러다임 제시 &amp;nbsp;&amp;nbsp; 한국의약통신</div>
+</div>
+</div>
+</div></div>
+
+<div class="footer">
+  GLP-1 Trend · 자동 생성 2026-12-05 15:59:05 KST<br>
+  키워드 편집: 우측 하단 ⚙️ 버튼 클릭 · 설정: <code>config.json</code>
+</div>
+</div>
+
+<!-- 키워드 편집 FAB -->
+<button class="edit-fab" id="editFab">⚙️ 키워드 편집</button>
+
+<!-- 키워드 편집 모달 -->
+<div class="modal-backdrop" id="editModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h2>⚙️ 키워드 편집</h2>
+      <button class="modal-close" id="modalClose">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="notice">
+        <strong>적용 방법:</strong> 편집 후 <strong>"💾 JSON 다운로드"</strong> 클릭 →
+        브라우저가 <code>research_keywords.json</code>을 받음 →
+        그 파일을 <code>GLP-1 Trend</code> 폴더에 덮어쓰기 →
+        다음 크롤(또는 <code>run_once.bat</code> 재실행)부터 새 키워드로 수집됩니다.<br>
+        <small style="opacity:.8;">※ HTML만으로는 PC 파일을 직접 수정할 수 없어 이 방식을 씁니다.</small>
+      </div>
+      <div id="groupsContainer"></div>
+      <button class="btn primary" id="addGroupBtn" style="margin-top:8px;">+ 새 그룹 추가</button>
+    </div>
+    <div class="modal-footer">
+      <span id="changeStatus" style="font-size:11px; color:#888; margin-right:auto;"></span>
+      <button class="btn" id="resetBtn">처음 상태로</button>
+      <button class="btn primary" id="downloadBtn">💾 JSON 다운로드</button>
+    </div>
+  </div>
+</div>
+
+<!-- 임베디드 키워드 데이터 -->
+<script type="application/json" id="kwData">{"_comment": "크롤링할 키워드를 그룹별로 등록하세요. 그룹·키워드 자유롭게 추가/수정 가능합니다.", "_format": {"group_id": "리포트에 섹션 ID로 사용 (영문/숫자/_만 권장)", "label": "리포트에 표시될 한글 제목", "badge": "dom(국내 빨강) / intl(해외 파랑) / policy(정책 주황)", "keywords": "Google News RSS 검색에 사용할 키워드 리스트", "lang": "ko(한국어) / en(영어). 영어로 검색하면 해외 기사 위주로 수집", "max_per_keyword": "키워드당 최대 수집 개수 (기본 10)"}, "groups": [{"group_id": "glp1_dom", "label": "GLP-1 비만치료제 국내", "badge": "dom", "lang": "ko", "max_per_keyword": 10, "keywords": ["GLP-1 비만치료제", "위고비 처방", "마운자로 처방", "오남용 우려 의약품 비만치료제", "한미약품 비만 신약", "동아ST DA-1726"]}, {"group_id": "glp1_intl", "label": "GLP-1 글로벌 트렌드", "badge": "intl", "lang": "en", "max_per_keyword": 10, "keywords": ["GLP-1 weight loss 2026", "Wegovy oral pill FDA", "Mounjaro Zepbound market", "orforglipron Foundayo", "retatrutide Eli Lilly", "Medicare GLP-1 coverage"]}, {"group_id": "glp1_side", "label": "GLP-1 부작용·임상 리스크", "badge": "dom", "lang": "ko", "max_per_keyword": 8, "keywords": ["GLP-1 근감소증", "위고비 부작용", "세마글루타이드 췌장염", "비만치료제 위마비"]}, {"group_id": "glp1_food_impact", "label": "GLP-1이 식품업계에 미치는 영향", "badge": "intl", "lang": "ko", "max_per_keyword": 8, "keywords": ["GLP-1 식품업계", "GLP-1 단백질 식품", "비만치료제 식품 트렌드", "GLP-1 friendly food"]}, {"group_id": "medfood_dom", "label": "메디컬푸드 / 케어푸드 국내", "badge": "dom", "lang": "ko", "max_per_keyword": 10, "keywords": ["메디컬푸드", "메디푸드", "케어푸드", "특수의료용도식품", "환자식 시장", "고령친화식품", "CJ제일제당 케어푸드", "풀무원 케어푸드"]}, {"group_id": "medfood_intl", "label": "메디컬푸드 글로벌", "badge": "intl", "lang": "en", "max_per_keyword": 8, "keywords": ["medical food market 2026", "FSMP food special medical purposes", "FDA medical food regulation", "therapeutic nutrition market"]}, {"group_id": "pharm_dispute", "label": "약사 vs 한약사 분쟁", "badge": "policy", "lang": "ko", "max_per_keyword": 10, "keywords": ["한약사협회", "한약사 일반의약품", "한약사 약국 개설", "약사회 한약사", "대한약사회 집회", "한약사 면허 범위"]}, {"group_id": "pharm_policy", "label": "약사회 정책 (비대면진료·약 배송)", "badge": "policy", "lang": "ko", "max_per_keyword": 10, "keywords": ["대한약사회", "비대면진료 제도화", "약 배달 약사회", "성분명 처방", "공적 전자처방전", "약사법 개정"]}]}</script>
+
+<script>
+// ─── TOC 스무스 스크롤 ───
+document.querySelectorAll('.toc a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    const t = document.querySelector(this.getAttribute('href'));
+    if (t) t.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+});
+
+// ─── 날짜 필터 ───
+function applyDateFilter(targetDate) {
+  // 탭 활성화 상태
+  document.querySelectorAll('.date-tab').forEach(b => {
+    b.classList.toggle('active', b.dataset.date === targetDate);
+  });
+
+  // 카드 표시/숨김
+  document.querySelectorAll('.article-card').forEach(card => {
+    const cardDate = card.dataset.date || '';
+    const visible = (targetDate === 'all') || (cardDate === targetDate);
+    card.style.display = visible ? '' : 'none';
+  });
+
+  // 섹션별 카운트와 빈 상태 갱신
+  document.querySelectorAll('.section').forEach(section => {
+    const cards = section.querySelectorAll('.article-card');
+    const visibleCards = Array.from(cards).filter(c => c.style.display !== 'none');
+    const newCount = visibleCards.filter(c => c.classList.contains('new')).length;
+
+    // section-header 메타 카운트
+    const meta = section.querySelector('.section-header .meta');
+    if (meta) {
+      meta.textContent = `${visibleCards.length}건 · 신규 ${newCount}건`;
+    }
+
+    // 빈 상태 메시지
+    const articlesDiv = section.querySelector('.articles');
+    if (!articlesDiv) return;
+    let emptyMsg = section.querySelector('.empty-filter');
+    if (visibleCards.length === 0) {
+      if (!emptyMsg) {
+        emptyMsg = document.createElement('div');
+        emptyMsg.className = 'empty empty-filter';
+        articlesDiv.parentNode.insertBefore(emptyMsg, articlesDiv);
+      }
+      emptyMsg.textContent = (targetDate === 'all')
+        ? '최근 기간 내 수집된 기사가 없습니다.'
+        : `${targetDate} 발행 기사가 없습니다.`;
+      emptyMsg.style.display = '';
+      articlesDiv.style.display = 'none';
+    } else {
+      articlesDiv.style.display = '';
+      if (emptyMsg) emptyMsg.style.display = 'none';
+    }
+  });
+
+  // TOC 카운트 갱신
+  document.querySelectorAll('.toc li a').forEach(link => {
+    const href = link.getAttribute('href');
+    if (!href || !href.startsWith('#sec-')) return;
+    const section = document.querySelector(href);
+    if (!section) return;
+    const cards = section.querySelectorAll('.article-card');
+    const count = Array.from(cards).filter(c => c.style.display !== 'none').length;
+    const cntEl = link.querySelector('.cnt');
+    if (cntEl) cntEl.textContent = count;
+  });
+}
+
+document.querySelectorAll('.date-tab').forEach(btn => {
+  btn.addEventListener('click', () => applyDateFilter(btn.dataset.date));
+});
+
+// ─── 키워드 편집기 ───
+const KW_INITIAL = JSON.parse(document.getElementById('kwData').textContent);
+let kwState = JSON.parse(JSON.stringify(KW_INITIAL));  // deep clone
+
+const fab = document.getElementById('editFab');
+const modal = document.getElementById('editModal');
+const closeBtn = document.getElementById('modalClose');
+const container = document.getElementById('groupsContainer');
+const addGroupBtn = document.getElementById('addGroupBtn');
+const downloadBtn = document.getElementById('downloadBtn');
+const resetBtn = document.getElementById('resetBtn');
+const statusEl = document.getElementById('changeStatus');
+
+const BADGES = [
+  {value:'dom', label:'국내(빨강)'},
+  {value:'intl', label:'해외(파랑)'},
+  {value:'policy', label:'정책(주황)'}
+];
+const LANGS = [{value:'ko', label:'한국어'}, {value:'en', label:'영어'}];
+
+function escapeHtml(s) {
+  return String(s||'').replace(/[&<>"']/g, c => (
+    {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]
+  ));
+}
+
+function render() {
+  container.innerHTML = '';
+  (kwState.groups || []).forEach((g, gi) => {
+    const card = document.createElement('div');
+    card.className = 'group-card open';
+    const totalKw = (g.keywords || []).length;
+    card.innerHTML = `
+      <div class="group-head open" data-toggle="${gi}">
+        <span class="toggle">▶</span>
+        <span class="gname">${escapeHtml(g.label || g.group_id || '(이름 없음)')}</span>
+        <span class="gmeta">${escapeHtml(g.badge||'dom')} · ${escapeHtml(g.lang||'ko')} · ${totalKw}개 키워드</span>
+        <button class="btn small danger" data-del-group="${gi}">🗑 삭제</button>
+      </div>
+      <div class="group-body">
+        <div class="field-row">
+          <div class="field">
+            <label>그룹 ID (영문/숫자/_)</label>
+            <input type="text" data-gi="${gi}" data-field="group_id" value="${escapeHtml(g.group_id||'')}">
+          </div>
+          <div class="field">
+            <label>표시 라벨</label>
+            <input type="text" data-gi="${gi}" data-field="label" value="${escapeHtml(g.label||'')}">
+          </div>
+          <div class="field">
+            <label>뱃지 색상</label>
+            <select data-gi="${gi}" data-field="badge">
+              ${BADGES.map(b=>`<option value="${b.value}" ${g.badge===b.value?'selected':''}>${b.label}</option>`).join('')}
+            </select>
+          </div>
+          <div class="field">
+            <label>언어</label>
+            <select data-gi="${gi}" data-field="lang">
+              ${LANGS.map(l=>`<option value="${l.value}" ${g.lang===l.value?'selected':''}>${l.label}</option>`).join('')}
+            </select>
+          </div>
+          <div class="field">
+            <label>키워드당 최대 수집</label>
+            <input type="number" min="1" max="50" data-gi="${gi}" data-field="max_per_keyword" value="${g.max_per_keyword||10}">
+          </div>
+        </div>
+        <div class="field">
+          <label>키워드 목록</label>
+          <div class="kw-list">
+            ${(g.keywords||[]).map((k,ki)=>`
+              <div class="kw-item">
+                <input type="text" data-gi="${gi}" data-ki="${ki}" data-field="keyword" value="${escapeHtml(k)}">
+                <button data-del-kw="${gi}_${ki}">×</button>
+              </div>
+            `).join('')}
+          </div>
+          <button class="btn small" data-add-kw="${gi}">+ 키워드 추가</button>
+        </div>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+  bindEvents();
+  updateStatus();
+}
+
+function bindEvents() {
+  // 그룹 헤더 토글
+  container.querySelectorAll('[data-toggle]').forEach(el => {
+    el.addEventListener('click', e => {
+      if (e.target.tagName === 'BUTTON') return;
+      el.parentElement.classList.toggle('open');
+      el.classList.toggle('open');
+    });
+  });
+  // 필드 변경
+  container.querySelectorAll('input[data-field], select[data-field]').forEach(el => {
+    el.addEventListener('input', e => {
+      const gi = parseInt(el.dataset.gi);
+      const field = el.dataset.field;
+      if (field === 'keyword') {
+        const ki = parseInt(el.dataset.ki);
+        kwState.groups[gi].keywords[ki] = el.value;
+      } else if (field === 'max_per_keyword') {
+        kwState.groups[gi][field] = parseInt(el.value) || 10;
+      } else {
+        kwState.groups[gi][field] = el.value;
+      }
+      updateStatus();
+    });
+  });
+  // 키워드 추가
+  container.querySelectorAll('[data-add-kw]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const gi = parseInt(btn.dataset.addKw);
+      kwState.groups[gi].keywords.push('');
+      render();
+    });
+  });
+  // 키워드 삭제
+  container.querySelectorAll('[data-del-kw]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [gi, ki] = btn.dataset.delKw.split('_').map(Number);
+      kwState.groups[gi].keywords.splice(ki, 1);
+      render();
+    });
+  });
+  // 그룹 삭제
+  container.querySelectorAll('[data-del-group]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const gi = parseInt(btn.dataset.delGroup);
+      const name = kwState.groups[gi].label || kwState.groups[gi].group_id;
+      if (confirm(`그룹 "${name}" 을 삭제하시겠습니까?`)) {
+        kwState.groups.splice(gi, 1);
+        render();
+      }
+    });
+  });
+}
+
+function updateStatus() {
+  const changed = JSON.stringify(kwState) !== JSON.stringify(KW_INITIAL);
+  statusEl.textContent = changed ? '● 변경사항 있음 — 다운로드 필요' : '저장된 상태와 동일';
+  statusEl.style.color = changed ? '#e53935' : '#888';
+}
+
+addGroupBtn.addEventListener('click', () => {
+  const id = prompt('새 그룹 ID (영문/숫자/_만):', 'new_group');
+  if (!id || !/^[a-zA-Z0-9_]+$/.test(id)) {
+    if (id !== null) alert('영문/숫자/_ 만 사용 가능합니다.');
+    return;
+  }
+  if (kwState.groups.some(g => g.group_id === id)) {
+    alert('이미 존재하는 ID 입니다.');
+    return;
+  }
+  kwState.groups.push({
+    group_id: id,
+    label: id,
+    badge: 'dom',
+    lang: 'ko',
+    max_per_keyword: 10,
+    keywords: ['']
+  });
+  render();
+});
+
+resetBtn.addEventListener('click', () => {
+  if (confirm('모든 변경사항을 버리고 처음 상태로 되돌릴까요?')) {
+    kwState = JSON.parse(JSON.stringify(KW_INITIAL));
+    render();
+  }
+});
+
+downloadBtn.addEventListener('click', () => {
+  // 빈 키워드 자동 정리
+  kwState.groups.forEach(g => {
+    g.keywords = (g.keywords||[]).map(k => k.trim()).filter(k => k.length > 0);
+  });
+  // 검증
+  const ids = kwState.groups.map(g => g.group_id);
+  const dupId = ids.find((id, i) => ids.indexOf(id) !== i);
+  if (dupId) {
+    alert('중복된 그룹 ID: ' + dupId);
+    return;
+  }
+  for (const g of kwState.groups) {
+    if (!/^[a-zA-Z0-9_]+$/.test(g.group_id)) {
+      alert('그룹 ID는 영문/숫자/_만 가능: ' + g.group_id);
+      return;
+    }
+    if (g.keywords.length === 0) {
+      if (!confirm(`그룹 "${g.label}"에 키워드가 없습니다. 그래도 다운로드할까요?`)) return;
+    }
+  }
+  // 메타 보존
+  const out = Object.assign({}, KW_INITIAL, {groups: kwState.groups});
+  const json = JSON.stringify(out, null, 2);
+  const blob = new Blob([json], {type: 'application/json;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'research_keywords.json';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  alert('다운로드 완료!\n\nGLP-1 Trend 폴더의 research_keywords.json 을 방금 받은 파일로 교체하세요.\n그 다음 run_once.bat 을 실행하면 새 키워드로 수집됩니다.');
+});
+
+fab.addEventListener('click', () => {
+  modal.classList.add('show');
+  if (container.children.length === 0) render();
+});
+closeBtn.addEventListener('click', () => modal.classList.remove('show'));
+modal.addEventListener('click', e => {
+  if (e.target === modal) modal.classList.remove('show');
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') modal.classList.remove('show');
+});
+</script>
+</body>
+</html>
